@@ -58,3 +58,8 @@ fusion:
   epochs: 10
   batch_size: 32
   seeds: [1, 2, 3, 4, 5]
+
+features:                    # cache des représentations des encodeurs gelés (étape DVC `features`)
+  batch_size: 32
+  max_text_tokens: 77
+  splits: [train, val, test]

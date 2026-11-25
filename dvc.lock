@@ -260,3 +260,39 @@ stages:
       hash: md5
       md5: a72b54aef186e6407f186a9cbcc19c44
       size: 384
+  features:
+    cmd: python -m src.features
+    deps:
+    - path: data/processed/manifest.parquet
+      hash: md5
+      md5: b72d5cc2b7b8346485a43babc889d326
+      size: 15364122
+    - path: data/raw/hateful_memes
+      hash: md5
+      md5: 703fcee6a0a567486aed69ff380b6888.dir
+      size: 7206318699
+      nfiles: 10007
+    - path: src/features.py
+      hash: md5
+      md5: 320aae987168f53d10b7e9e8a5bd1402
+      size: 5044
+    - path: src/fusion/encoders.py
+      hash: md5
+      md5: 4469bdcae269396dd0e8b9ba18cf86ad
+      size: 958
+    params:
+      configs/params.yaml:
+        features:
+          batch_size: 32
+          max_text_tokens: 77
+          splits:
+          - train
+          - val
+          - test
+        fusion.encoder: openai/clip-vit-base-patch32
+    outs:
+    - path: data/features
+      hash: md5
+      md5: 59db27b0c9137052f7fa7e8999f6dfe7.dir
+      size: 1402046275
+      nfiles: 13
