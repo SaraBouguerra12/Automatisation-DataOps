@@ -1,0 +1,9 @@
+# Configuration des modèles (Tâche 4). Lue par src/data, puis par src/train.py et src/evaluate.py.
+modalities: [image, text]
+
+data:
+  features_dir: data/features        # cache produit par l'étape DVC `features`
+  batch_size: 32
+  augment:                           # entraînement uniquement ; masquage de tokens sur les représentations en cache
+    patch_dropout: 0.10              # patchs image (le jeton de classe est toujours conservé)
+    token_dropout: 0.10              # tokens texte (le premier et le dernier sont toujours conservés)
