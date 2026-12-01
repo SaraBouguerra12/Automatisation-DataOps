@@ -1,5 +1,16 @@
-# Configuration des modèles (Tâche 4). Lue par src/data, puis par src/train.py et src/evaluate.py.
+# Configuration des modèles (Tâche 4). Lue par src/data, src/models, src/train.py et src/evaluate.py.
 modalities: [image, text]
+encoders: {image: clip_image, text: clip_text}   # tokens CLIP ViT-B/32 (768) et texte (512), calculés par l'étape `features`
+freeze_encoders: true                            # encodeurs CLIP gelés : seules les projections et la fusion sont entraînées
+fusion: {name: cross_attention, dim: 256, heads: 4, layers: 2, dropout: 0.1}
+modality_dropout: 0.15
+lambda_aux: 0.3                                  # poids des pertes unimodales auxiliaires
+
+variants:                                        # les 4 modèles comparés = surcharges de la configuration par défaut
+  unimodal_image: {modalities: [image], fusion: {name: single}, modality_dropout: 0.0, lambda_aux: 0.0}
+  unimodal_text:  {modalities: [text],  fusion: {name: single}, modality_dropout: 0.0, lambda_aux: 0.0}
+  fusion_simple:  {fusion: {name: concat}, modality_dropout: 0.0, lambda_aux: 0.0}
+  fusion_retenue: {}
 
 data:
   features_dir: data/features        # cache produit par l'étape DVC `features`
