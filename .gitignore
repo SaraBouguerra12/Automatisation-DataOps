@@ -10,3 +10,8 @@ __pycache__/
 data/logs/ingest_*
 mlruns/
 models/*.pt
+data_smoke/
+reports_smoke/
+models_smoke/
+mlflow.db
+mlartifacts/

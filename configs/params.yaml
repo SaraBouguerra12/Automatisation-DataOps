@@ -43,7 +43,8 @@ ci:
 
 # --- Partie B : fusion multimodale (étapes à brancher sur le pipeline) ---
 experiment:
-  tracking_uri: file:./mlruns
+  tracking_uri: sqlite:///mlflow.db
+  artifact_location: mlartifacts
   name: moderation-multimodale
 
 fusion:
@@ -63,3 +64,12 @@ features:                    # cache des représentations des encodeurs gelés (
   batch_size: 32
   max_text_tokens: 77
   splits: [train, val, test]
+
+train:                       # entraînement des 4 modèles (étape DVC `train`)
+  variants: [unimodal_image, unimodal_text, fusion_simple, fusion_retenue]
+  seeds: [1, 2, 3]
+  epochs: 20
+  patience: 5                # arrêt anticipé sur l'AUROC de validation
+  lr: 0.0003
+  weight_decay: 0.01
+  grad_clip: 1.0

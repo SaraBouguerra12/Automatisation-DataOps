@@ -59,14 +59,15 @@ stages:
     params: [{configs/params.yaml: [fusion.encoder, features]}]
     outs: [data/features]
 
-  # --- Étapes à brancher (Partie B), modules dans src/fusion/ ---
-  # train_fusion:          # suivi MLflow (src/fusion/tracking.py), 5 graines
-  #   cmd: python -m src.fusion.train
-  #   deps: [data/processed/features, src/fusion/model.py]
-  #   params: [{configs/params.yaml: [seed, fusion]}]
-  #   outs: [models/fusion.pt]
-  #   metrics: [{reports/metrics.json: {cache: false}}]
-  # evaluate:              # AUROC, F1, ablations, contribution des modalités
-  #   cmd: python -m src.fusion.evaluate
-  #   deps: [models/fusion.pt, data/processed/features]
-  #   metrics: [{reports/eval.json: {cache: false}}]
+  train:                   # entraîne les 4 modèles x graines ; chaque exécution est tracée dans MLflow
+    cmd: python -m src.train --all
+    deps: [data/features, src/train.py, src/models, src/data, src/fusion/model.py, src/fusion/tracking.py]
+    params: [{configs/params.yaml: [seed, train]}, {configs/model.yaml: [modalities, encoders, freeze_encoders, fusion, modality_dropout, lambda_aux, variants, data]}]
+    outs: [models, reports/train_logs]
+
+  evaluate:                # le test n'est évalué qu'ici, une fois par modèle final ; métriques suivies par DVC
+    cmd: python -m src.evaluate
+    deps: [models, reports/train_logs, data/features, src/evaluate.py, src/metrics.py]
+    outs: [reports/results_table.csv, reports/results_table.md, reports/details.json]
+    metrics: [{reports/metrics.json: {cache: false}}]
+    plots: [reports/plots]

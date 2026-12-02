@@ -1,4 +1,6 @@
-# Partie B (fusion) : à installer en plus de requirements.txt
+# Partie B et Tâche 4 : à installer en plus de requirements.txt
 torch
 transformers
 mlflow
+matplotlib
+psutil
