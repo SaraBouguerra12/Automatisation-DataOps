@@ -15,3 +15,4 @@ reports_smoke/
 models_smoke/
 mlflow.db
 mlartifacts/
+/models

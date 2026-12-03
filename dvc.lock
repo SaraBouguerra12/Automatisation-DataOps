@@ -47,9 +47,9 @@ stages:
       nfiles: 3
     - path: src/common
       hash: md5
-      md5: 0f65aeb7ac4d5f717e3e755240a99595.dir
-      size: 21896
-      nfiles: 10
+      md5: 5b0760f3ab14d2df4e75f34ed5ccd7bb.dir
+      size: 26931
+      nfiles: 12
     - path: src/preprocessing
       hash: md5
       md5: 0f164c2e0e97c815bb4a1ef3aa8bb1b7.dir
@@ -296,3 +296,153 @@ stages:
       md5: 59db27b0c9137052f7fa7e8999f6dfe7.dir
       size: 1402046275
       nfiles: 13
+  train:
+    cmd: python -m src.train --all
+    deps:
+    - path: data/features
+      hash: md5
+      md5: 59db27b0c9137052f7fa7e8999f6dfe7.dir
+      size: 1402046275
+      nfiles: 13
+    - path: src/data
+      hash: md5
+      md5: 6ff14eb4d6e9da177bba37215074682d.dir
+      size: 28477
+      nfiles: 6
+    - path: src/fusion/model.py
+      hash: md5
+      md5: 515a6dc8310ddb6e3a14c15fad4740f6
+      size: 6466
+    - path: src/fusion/tracking.py
+      hash: md5
+      md5: bc847ad7ac0c11a005d6390e8215d47b
+      size: 2465
+    - path: src/models
+      hash: md5
+      md5: 5dbc3e6cef38da41118cb74d90ded087.dir
+      size: 36003
+      nfiles: 20
+    - path: src/train.py
+      hash: md5
+      md5: 549e943d7f1bf6e461a3c14344ade161
+      size: 8808
+    params:
+      configs/model.yaml:
+        data:
+          features_dir: data/features
+          batch_size: 32
+          augment:
+            patch_dropout: 0.1
+            token_dropout: 0.1
+        encoders:
+          image: clip_image
+          text: clip_text
+        freeze_encoders: true
+        fusion:
+          name: cross_attention
+          dim: 256
+          heads: 4
+          layers: 2
+          dropout: 0.1
+        lambda_aux: 0.3
+        modalities:
+        - image
+        - text
+        modality_dropout: 0.15
+        variants:
+          unimodal_image:
+            modalities:
+            - image
+            fusion:
+              name: single
+            modality_dropout: 0.0
+            lambda_aux: 0.0
+          unimodal_text:
+            modalities:
+            - text
+            fusion:
+              name: single
+            modality_dropout: 0.0
+            lambda_aux: 0.0
+          fusion_simple:
+            fusion:
+              name: concat
+            modality_dropout: 0.0
+            lambda_aux: 0.0
+          fusion_retenue: {}
+      configs/params.yaml:
+        seed: 42
+        train:
+          variants:
+          - unimodal_image
+          - unimodal_text
+          - fusion_simple
+          - fusion_retenue
+          seeds:
+          - 1
+          - 2
+          - 3
+          epochs: 15
+          patience: 5
+          lr: 0.0003
+          weight_decay: 0.01
+          grad_clip: 1.0
+    outs:
+    - path: models
+      hash: md5
+      md5: 5d186ec1e8e3f47fdaf6e7b74436e390.dir
+      size: 45245970
+      nfiles: 12
+    - path: reports/train_logs
+      hash: md5
+      md5: 263d1e51c03c95267753cce41c558da0.dir
+      size: 40195
+      nfiles: 12
+  evaluate:
+    cmd: python -m src.evaluate
+    deps:
+    - path: data/features
+      hash: md5
+      md5: 59db27b0c9137052f7fa7e8999f6dfe7.dir
+      size: 1402046275
+      nfiles: 13
+    - path: models
+      hash: md5
+      md5: 5d186ec1e8e3f47fdaf6e7b74436e390.dir
+      size: 45245970
+      nfiles: 12
+    - path: reports/train_logs
+      hash: md5
+      md5: 263d1e51c03c95267753cce41c558da0.dir
+      size: 40195
+      nfiles: 12
+    - path: src/evaluate.py
+      hash: md5
+      md5: e3cf8cc148980cfe7834b91f15691f9f
+      size: 6170
+    - path: src/metrics.py
+      hash: md5
+      md5: 4efd1f16b13dd65f4408967a381d64b6
+      size: 7851
+    outs:
+    - path: reports/details.json
+      hash: md5
+      md5: 7915beafc2bef443bc957ca5275421cf
+      size: 1286
+    - path: reports/metrics.json
+      hash: md5
+      md5: 057efd2c2351be460802a93ed14b445b
+      size: 5516
+    - path: reports/plots
+      hash: md5
+      md5: 466dce6ce4118db9e27004b8216ca8c0.dir
+      size: 150944
+      nfiles: 2
+    - path: reports/results_table.csv
+      hash: md5
+      md5: 95231511f6e1d7d6864d686eecd0ffe1
+      size: 598
+    - path: reports/results_table.md
+      hash: md5
+      md5: 80c2af311dbe7ab2e53b3672c3967e6f
+      size: 739

@@ -68,7 +68,7 @@ features:                    # cache des représentations des encodeurs gelés (
 train:                       # entraînement des 4 modèles (étape DVC `train`)
   variants: [unimodal_image, unimodal_text, fusion_simple, fusion_retenue]
   seeds: [1, 2, 3]
-  epochs: 20
+  epochs: 15
   patience: 5                # arrêt anticipé sur l'AUROC de validation
   lr: 0.0003
   weight_decay: 0.01
