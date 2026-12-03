@@ -75,3 +75,32 @@ def test_evaluate_all_end_to_end_on_the_synthetic_cache(feats, tmp_path, cfg):
     assert len(table) == 5 and (tmp_path / "reports" / "metrics.json").exists() and (tmp_path / "reports" / "results_table.md").exists()
     assert set(details["masking"]) == {"fusion_simple", "fusion_retenue"}
     assert set(json.loads((tmp_path / "reports" / "metrics.json").read_text())) >= {"unimodal_image", "fusion_retenue", "masking"}
+
+
+def test_cli_train_then_evaluate_with_mlflow_tracking(feats, tmp_path, monkeypatch, cfg):
+    """Même chemin que `python -m src.train` puis `python -m src.evaluate`, suivi MLflow activé (régression KeyError)."""
+    import shutil
+    mlflow = pytest.importorskip("mlflow")
+    from src import evaluate as evaluate_mod
+    from src import train as train_mod
+    from src.common.config import load_config as real_load
+    shutil.copytree(feats[0], tmp_path / "data" / "features")
+    monkeypatch.setenv("DATA_BASE", str(tmp_path / "data"))
+    monkeypatch.setenv("REPORTS_DIR", str(tmp_path / "reports"))
+    monkeypatch.setenv("MODELS_DIR", str(tmp_path / "models"))
+    uri = "sqlite:///" + (tmp_path / "mlflow.db").as_posix()
+    params = real_load()
+    params["train"].update(epochs=1, patience=2, lr=1e-3, variants=["unimodal_text"], seeds=[1])
+    params["experiment"] = {"tracking_uri": uri, "artifact_location": str(tmp_path / "artifacts"), "name": "cli"}
+
+    def fake_load(path="configs/params.yaml"):
+        return cfg if path.endswith("model.yaml") else params
+
+    monkeypatch.setattr(train_mod, "load_config", fake_load)
+    monkeypatch.setattr(evaluate_mod, "load_config", fake_load)
+    train_mod.main(["--variant", "unimodal_text", "--seed", "1", "--epochs", "1"])
+    evaluate_mod.main([])
+    assert (tmp_path / "models" / "unimodal_text_seed1.pt").exists() and (tmp_path / "reports" / "metrics.json").exists()
+    client = mlflow.tracking.MlflowClient(tracking_uri=uri)
+    names = {r.info.run_name for r in client.search_runs([client.get_experiment_by_name("cli").experiment_id])}
+    assert names == {"unimodal_text_seed1", "evaluation"}

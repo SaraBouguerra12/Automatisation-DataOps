@@ -35,3 +35,14 @@ def test_tracked_run_logs_everything_with_a_sqlite_backend(tmp_path):
     assert r.data.params["fusion.name"] == "cross_attention" and r.data.metrics["val_auroc"] == 0.75
     assert "note.txt" in [a.path for a in client.list_artifacts(r.info.run_id)]
     assert len(client.get_metric_history(r.info.run_id, "val_auroc")) == 2
+
+
+def test_tracked_run_accepts_the_experiment_block_alone(tmp_path):
+    """Régression : train.py et evaluate.py passent cfg["experiment"] (sans clé englobante)."""
+    mlflow = pytest.importorskip("mlflow")
+    uri = "sqlite:///" + (tmp_path / "mlflow.db").as_posix()
+    exp = {"tracking_uri": uri, "artifact_location": str(tmp_path / "artifacts"), "name": "t-inner"}
+    with tracked_run(exp, "run-inner", {"a": 1}) as mlf:
+        mlf.log_metric("m", 1.0)
+    client = mlflow.tracking.MlflowClient(tracking_uri=uri)
+    assert len(client.search_runs([client.get_experiment_by_name("t-inner").experiment_id])) == 1

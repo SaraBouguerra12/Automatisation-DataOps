@@ -48,8 +48,9 @@ def tracked_run(cfg, run_name, params=None, tags=None):
     except ImportError:
         yield None
         return
-    uri, art = resolve_tracking(cfg["experiment"])
-    name = cfg["experiment"]["name"]
+    exp = cfg.get("experiment", cfg)      # accepte la configuration complète (params.yaml) ou son seul bloc `experiment`
+    uri, art = resolve_tracking(exp)
+    name = exp["name"]
     mlflow.set_tracking_uri(uri)
     if mlflow.get_experiment_by_name(name) is None:
         mlflow.create_experiment(name, artifact_location=art)
