@@ -39,3 +39,15 @@ pytest -q tests/test_fusion.py
 python -m src.fusion.demo_forward    # passe avant sur un batch réel (télécharge CLIP, environ 600 Mo)
 ```
 Fiche de données : `docs/DATA_CARD.md`. Suivi d'expériences : MLflow (`src/fusion/tracking.py`).
+## Tâche : entraînement et suivi d'expériences
+
+```bash
+pip install -r requirements-fusion.txt
+dvc pull                                # données et cache de représentations
+dvc repro                               # entraîne les 4 modèles (3 graines) puis évalue
+python -m src.train --variant fusion_retenue --seed 1 --epochs 2    # entraînement d'un seul modèle
+python -m src.evaluate                  # tableau comparatif sur le test
+python -m mlflow ui --backend-store-uri sqlite:///mlflow.db        # interface MLflow : http://127.0.0.1:5000
+pytest -q                               # tests du modèle, de l'entraînement et du suivi
+```
+Résultats : `reports/results_table.md`, `reports/metrics.json`. Configuration : `configs/params.yaml` (section `train`) et `configs/model.yaml`. Rapport : `docs/Rapport_Tache4.pdf`.
