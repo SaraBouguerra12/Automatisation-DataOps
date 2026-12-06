@@ -16,3 +16,8 @@ models_smoke/
 mlflow.db
 mlartifacts/
 /models
+
+# Donnees locales de Moderation Studio
+backend_api/moderation.db
+backend_api/uploads/
+
