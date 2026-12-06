@@ -1,53 +1,739 @@
-# Modération de contenu multimodale (image + texte) — Pipeline DataOps
+# 🛡️ Modération de contenu multimodale (Image + Texte)
+### Pipeline DataOps · Deep Learning · MLOps · Moderation Studio
 
-Pipeline reproductible de collecte et de préparation des données (Hateful Memes, Sentiment140, Reddit optionnel).
+<p align="center">
+  <strong>Une plateforme intelligente de détection et de modération des contenus potentiellement haineux sur les réseaux sociaux.</strong>
+</p>
 
-## Installation
-```bash
-python -m venv .venv
-.venv\Scripts\activate        # Windows ; Linux/macOS : source .venv/bin/activate
-pip install -r requirements.txt
+<p align="center">
+  <img src="moderation-studio/src/assets/hero.png" alt="Moderation Studio" width="700">
+</p>
+
+---
+
+## 📌 Présentation du projet
+
+Ce projet consiste à concevoir et développer une solution complète de **modération multimodale** capable d'analyser conjointement une image et le texte qui l'accompagne afin d'identifier les contenus potentiellement haineux ou inappropriés.
+
+Contrairement à une approche reposant uniquement sur le texte ou l'image, notre solution exploite les deux modalités pour mieux comprendre le contexte d'une publication.
+
+Le projet couvre l'ensemble du cycle de vie d'une solution de Machine Learning :
+
+- Collecte et préparation des données.
+- Gestion et versionnement des données avec DVC.
+- Contrôle automatisé de la qualité des données.
+- Entraînement et évaluation de modèles de Deep Learning.
+- Fusion multimodale image–texte.
+- Suivi des expériences avec MLflow.
+- Déploiement d'une API d'inférence avec FastAPI.
+- Développement d'une interface web de modération avec React.
+- Gestion des décisions et révisions humaines.
+
+## 🎯 Objectifs
+
+1. Développer un pipeline de données reproductible et automatisé.
+2. Exploiter les informations visuelles et textuelles d'une publication.
+3. Étudier et comparer différentes architectures de fusion multimodale.
+4. Identifier les contenus nécessitant une modération.
+5. Mettre à disposition une interface professionnelle pour les modérateurs.
+6. Assurer la traçabilité des prédictions et des décisions humaines.
+7. Suivre les performances des modèles et la qualité des données.
+
+---
+
+## 🏗️ Architecture globale
+
+La solution est organisée en quatre grandes couches :
+
+| Couche | Responsabilité | Technologies |
+|---|---|---|
+| Data Engineering | Collecte, préparation, alignement et contrôle qualité | Python, DVC |
+| Deep Learning | Encodage image/texte, fusion et classification | PyTorch, CLIP |
+| Backend | API, inférence, historique et révision | FastAPI, SQLite |
+| Frontend | Interface de modération et visualisation | React, TypeScript, TanStack Router |
+
+### Architecture fonctionnelle
+
+```mermaid
+flowchart TD
+    A["Sources de données"] --> B["Pipeline DataOps"]
+    B --> C["Prétraitement et alignement"]
+    C --> D["Contrôle qualité"]
+    D --> E["Dataset multimodal"]
+    E --> F["Entraînement Deep Learning"]
+    F --> G["Modèle multimodal retenu"]
+    G --> H["API FastAPI"]
+    H --> I["Interface Moderation Studio"]
+    I --> J["Analyse et prédiction"]
+    J --> K["Révision humaine"]
+    H --> L["Historique et stockage"]
+    F --> M["MLflow"]
+    H --> N["Suivi de la qualité des données"]
 ```
 
-## Récupérer les données (DVC)
-Les données ne sont pas dans Git : elles sont versionnées avec DVC (remote `storage`).
-1. Cloner le dépôt et installer les dépendances.
-2. Indiquer le dossier de stockage (propre à chaque machine, non versionné) :
-   `dvc remote modify --local storage url CHEMIN_DU_DOSSIER_PARTAGE`
-3. Récupérer les données : `dvc pull`
-4. Vérifier : `dvc status` doit répondre « Data and pipelines are up to date ».
+---
 
-## Exécuter le pipeline
-```bash
-dvc repro      # pipeline réel (la première fois : token Kaggle requis)
-make sample    # démo complète sur données synthétiques, sans Kaggle
-make test      # tests unitaires, bout en bout et échec contrôlé du contrôle qualité
+## 🧰 Technologies utilisées
+
+### Data Engineering & DataOps
+
+- Python
+- Pandas
+- NumPy
+- DVC
+- PyYAML
+- Make
+- Pytest
+
+### Deep Learning & IA
+
+- PyTorch
+- Hugging Face Transformers
+- OpenAI CLIP
+- Vision Transformer (ViT)
+- NLP
+- Fusion multimodale
+- Cross-Attention
+- Gated Multimodal Unit (GMU)
+
+### MLOps
+
+- MLflow
+- DVC
+- Suivi des expériences
+- Versionnement des données et des configurations
+- Tests automatisés
+
+### Backend
+
+- Python
+- FastAPI
+- Uvicorn
+- SQLite
+- Pydantic
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- TanStack Router
+- TanStack Query
+- Tailwind CSS
+- shadcn/ui
+- Lucide Icons
+
+### Outils
+
+- Git / GitHub
+- Visual Studio Code
+- PowerShell
+- Docker (environnement du projet)
+
+---
+
+## 📂 Structure du dépôt
+
+```text
+Automatisation-DataOps/
+│
+├── backend_api/
+│   ├── main.py
+│   ├── storage.py
+│   ├── review_routes.py
+│   ├── mlflow_routes.py
+│   └── data_routes.py
+│
+├── moderation-studio/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── app/
+│   │   │   └── ui/
+│   │   ├── hooks/
+│   │   ├── lib/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   └── test/
+│   ├── package.json
+│   └── vite.config.ts
+│
+├── configs/
+│   ├── params.yaml
+│   └── model.yaml
+│
+├── data/
+│
+├── docs/
+│   ├── DATA_CARD.md
+│   └── Rapport_Tache4.pdf
+│
+├── models/
+│
+├── reports/
+│   ├── results_table.md
+│   ├── metrics.json
+│   └── validation_fusion_retenue_seed2.json
+│
+├── scripts/
+│   ├── evaluate_validation.py
+│   ├── test_inference.py
+│   └── test_live_encoding.py
+│
+├── src/
+│   ├── fusion/
+│   ├── train.py
+│   └── evaluate.py
+│
+├── tests/
+│
+├── dvc.yaml
+├── requirements.txt
+├── requirements-fusion.txt
+├── .gitignore
+└── README.md
 ```
-Token Kaggle (Settings → API → Generate New Token) : `$env:KAGGLE_API_TOKEN="..."` sous Windows, `export KAGGLE_API_TOKEN=...` sous Linux/macOS.
 
-## Configuration
-Tous les chemins et seuils sont dans `configs/params.yaml`. Les variables `DATA_BASE` et `REPORTS_DIR` permettent de rediriger les sorties.
+*Remarque : les dossiers `data/` et `models/` peuvent contenir des ressources locales ou versionnées séparément avec DVC. Leur contenu n'est pas nécessairement présent dans Git.*
 
-## Étapes du pipeline (dvc.yaml)
-`ingest_*` → `preprocess` → `align` → `split` → `build_manifest` → `quality_gate` → `report`.
-Le `quality_gate` termine avec le code 1 si un contrôle critique échoue : le pipeline s'arrête.
+---
 
-## Partie B : module de fusion (prototype)
-```bash
+# 1. 📊 Pipeline DataOps
+
+## Sources de données
+
+Le pipeline prend en charge plusieurs sources destinées à l'étude de la modération multimodale :
+
+- **Hateful Memes** : données multimodales associant images et textes, utilisées pour la détection de contenus haineux.
+- **Sentiment140** : données textuelles permettant des expérimentations complémentaires en NLP.
+- **Reddit** : source optionnelle pour des expérimentations complémentaires.
+
+La fiche descriptive des données est disponible dans `docs/DATA_CARD.md`.
+
+## Gestion des données avec DVC
+
+Les données volumineuses ne sont pas stockées directement dans Git. Elles sont versionnées avec DVC et associées à un remote nommé `storage`.
+
+Configuration locale du stockage :
+
+```powershell
+dvc remote modify --local storage url CHEMIN_DU_DOSSIER_PARTAGE
+```
+
+Récupération des données :
+
+```powershell
+dvc pull
+```
+
+Vérification :
+
+```powershell
+dvc status
+```
+
+Le résultat attendu lorsque les données et pipelines sont synchronisés est :
+
+```text
+Data and pipelines are up to date.
+```
+
+## Étapes du pipeline
+
+Le pipeline défini dans `dvc.yaml` comprend les étapes suivantes :
+
+| Étape | Description |
+|---|---|
+| `ingest_*` | Collecte et ingestion des différentes sources |
+| `preprocess` | Nettoyage et préparation des données |
+| `align` | Alignement des informations image et texte |
+| `split` | Création des ensembles d'entraînement, validation et test |
+| `build_manifest` | Construction du manifeste des données |
+| `quality_gate` | Vérification des critères de qualité |
+| `report` | Génération des rapports |
+
+Le `quality_gate` constitue une étape bloquante : lorsqu'un contrôle critique échoue, le pipeline retourne un code d'erreur et interrompt l'exécution.
+
+## Exécution du pipeline
+
+```powershell
+# Exécution du pipeline complet
+dvc repro
+
+# Démonstration sur données synthétiques
+make sample
+
+# Tests automatisés
+make test
+```
+
+### Configuration
+
+Les paramètres du pipeline sont centralisés dans :
+
+- `configs/params.yaml`
+- `configs/model.yaml`
+
+Les variables `DATA_BASE` et `REPORTS_DIR` permettent notamment de rediriger les répertoires de données et de rapports.
+
+---
+
+# 2. 🧠 Deep Learning : classification multimodale
+
+## Principe
+
+Le modèle exploite deux modalités :
+
+- **Image** : représentation visuelle de la publication.
+- **Texte** : contenu textuel associé à l'image.
+
+Chaque modalité est encodée séparément avant d'être combinée par une architecture de fusion multimodale.
+
+## Encodage avec CLIP
+
+Le projet utilise :
+
+`openai/clip-vit-base-patch32`
+
+CLIP permet d'obtenir des représentations compatibles entre les informations visuelles et textuelles.
+
+Les représentations sont ensuite exploitées par les différentes architectures de fusion.
+
+## Architectures étudiées
+
+Plusieurs stratégies de fusion ont été étudiées :
+
+| Architecture | Principe |
+|---|---|
+| Single modality | Classification à partir d'une seule modalité |
+| Concatenation | Concaténation des représentations image et texte |
+| Late Fusion | Combinaison des prédictions des modalités |
+| Cross-Attention | Interaction entre les représentations visuelles et textuelles |
+
+### Architecture retenue
+
+L'architecture sélectionnée repose sur une **fusion Cross-Attention bidirectionnelle avec GMU**.
+
+Ses principales caractéristiques :
+
+- Cross-Attention bidirectionnelle.
+- Deux couches d'attention.
+- Quatre têtes d'attention.
+- GMU (Gated Multimodal Unit) pour le mécanisme de fusion.
+- Encoders CLIP gelés pendant l'utilisation des représentations mises en cache.
+
+La GMU permet de contrôler la contribution des modalités dans la représentation multimodale finale.
+
+## Entraînement et évaluation
+
+Installation des dépendances :
+
+```powershell
 pip install -r requirements-fusion.txt
+```
+
+Exécution des tests spécifiques à la fusion :
+
+```powershell
 pytest -q tests/test_fusion.py
-python -m src.fusion.demo_forward    # passe avant sur un batch réel (télécharge CLIP, environ 600 Mo)
 ```
-Fiche de données : `docs/DATA_CARD.md`. Suivi d'expériences : MLflow (`src/fusion/tracking.py`).
-## Tâche : entraînement et suivi d'expériences
 
-```bash
-pip install -r requirements-fusion.txt
-dvc pull                                # données et cache de représentations
-dvc repro                               # entraîne les 4 modèles (3 graines) puis évalue
-python -m src.train --variant fusion_retenue --seed 1 --epochs 2    # entraînement d'un seul modèle
-python -m src.evaluate                  # tableau comparatif sur le test
-python -m mlflow ui --backend-store-uri sqlite:///mlflow.db        # interface MLflow : http://127.0.0.1:5000
-pytest -q                               # tests du modèle, de l'entraînement et du suivi
+Démonstration du forward pass :
+
+```powershell
+python -m src.fusion.demo_forward
 ```
-Résultats : `reports/results_table.md`, `reports/metrics.json`. Configuration : `configs/params.yaml` (section `train`) et `configs/model.yaml`. Rapport : `docs/Rapport_Tache4.pdf`.
+
+Cette démonstration peut nécessiter le téléchargement du modèle CLIP, d'environ 600 Mo.
+
+### Entraînement
+
+Récupération des données et représentations :
+
+```powershell
+dvc pull
+```
+
+Exécution du pipeline d'entraînement :
+
+```powershell
+dvc repro
+```
+
+Entraînement individuel :
+
+```powershell
+python -m src.train --variant fusion_retenue --seed 1 --epochs 2
+```
+
+Évaluation :
+
+```powershell
+python -m src.evaluate
+```
+
+Les expériences sont réalisées avec plusieurs graines aléatoires afin d'étudier la stabilité des résultats.
+
+### Suivi avec MLflow
+
+Lancement de l'interface MLflow :
+
+```powershell
+python -m mlflow ui --backend-store-uri sqlite:///mlflow.db
+```
+
+Interface :
+
+[http://127.0.0.1:5000](http://127.0.0.1:5000)
+
+Les résultats sont également disponibles dans :
+
+- `reports/results_table.md`
+- `reports/metrics.json`
+- `reports/validation_fusion_retenue_seed2.json`
+
+Le rapport de la tâche d'entraînement est disponible dans `docs/Rapport_Tache4.pdf`.
+
+Tests :
+
+```powershell
+pytest -q
+```
+
+---
+
+# 3. ⚙️ Backend : API FastAPI
+
+Le backend expose le modèle multimodal sous forme d'une API REST.
+
+Il assure :
+
+- Le chargement du modèle entraîné.
+- La réception des images et du texte.
+- Le prétraitement des entrées.
+- L'exécution de l'inférence.
+- Le retour des résultats de classification.
+- La persistance des analyses.
+- La gestion des demandes de révision humaine.
+- L'accès aux informations MLflow.
+- L'accès aux indicateurs de qualité des données.
+
+## Endpoints principaux
+
+| Méthode | Endpoint | Description |
+|---|---|---|
+| GET | `/health` | État de l'API et du modèle |
+| POST | `/predict` | Analyse multimodale d'une publication |
+| GET | `/dashboard/stats` | Statistiques du tableau de bord |
+| GET | `/reviews` | Liste des éléments à réviser |
+| GET | `/reviews/{analysis_id}` | Détail d'une analyse |
+| PATCH | `/reviews/{analysis_id}` | Mise à jour d'une décision humaine |
+| GET | `/history` | Historique des analyses |
+| GET | `/uploads/{filename}` | Accès aux images stockées |
+| GET | `/mlflow/experiments` | Informations sur les expériences MLflow |
+| GET | `/data/quality` | Indicateurs de qualité des données |
+
+## Vérification de l'API
+
+Une fois le backend démarré :
+
+```powershell
+Invoke-RestMethod "http://127.0.0.1:8000/health"
+```
+
+La réponse expose notamment :
+
+- `status`
+- `model_loaded`
+- `model_name`
+- `model_version`
+- `threshold`
+- `device`
+
+Documentation interactive :
+
+[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+
+### Configuration du modèle utilisé par l'API
+
+Le modèle configuré pour l'inférence est :
+
+- Architecture : `fusion_retenue`
+- Version : `fusion_retenue_seed2`
+- Seuil de décision : `0.28`
+- Périphérique utilisé dans la configuration validée : CPU
+
+Le seuil de décision est un paramètre configurable du backend.
+
+---
+
+# 4. 🖥️ Frontend : Moderation Studio
+
+**Moderation Studio** est l'interface web destinée aux modérateurs.
+
+Elle permet d'interagir avec le modèle, de consulter les analyses, de suivre les performances et de gérer les décisions humaines.
+
+## Fonctionnalités
+
+### 1. Tableau de bord
+
+- État de connexion au backend.
+- État de chargement du modèle.
+- Statistiques des analyses.
+- Nombre de contenus signalés.
+- Nombre de contenus non signalés.
+- Nombre de contenus en attente de révision.
+- Dernières analyses enregistrées.
+
+### 2. Modération
+
+- Importation d'une image.
+- Saisie du texte associé.
+- Validation des entrées.
+- Envoi des données à l'API.
+- Affichage de la prédiction du modèle.
+- Analyse du contenu multimodal.
+
+### 3. Révision humaine
+
+- Consultation des analyses à examiner.
+- Accès aux détails d'une publication.
+- Validation ou rejet d'une décision.
+- Demande de vérification complémentaire.
+- Conservation de l'historique des décisions.
+
+### 4. Expériences ML
+
+- Consultation des expériences MLflow.
+- Affichage des variantes de modèles disponibles.
+- Consultation des métriques enregistrées.
+- Suivi des expériences d'entraînement.
+
+Les informations affichées proviennent du backend et de MLflow ; aucune métrique n'est inventée lorsque les données correspondantes ne sont pas disponibles.
+
+### 5. Données et qualité
+
+- Consultation des informations de qualité.
+- Accès aux indicateurs disponibles.
+- Visualisation des résultats des contrôles de données.
+- Consultation des rapports associés.
+
+### 6. Paramètres
+
+- État de connexion à l'API.
+- Informations sur le modèle actif.
+- Version du modèle.
+- Seuil de décision.
+- Périphérique d'exécution.
+- État opérationnel du modèle.
+
+## Aperçu de l'interface
+
+Les six espaces fonctionnels sont accessibles depuis la navigation principale :
+
+| Page | Route |
+|---|---|
+| Tableau de bord | `/` |
+| Modération | `/moderation` |
+| Révision humaine | `/revision` |
+| Expériences ML | `/experiences` |
+| Données et qualité | `/donnees` |
+| Paramètres | `/parametres` |
+
+---
+
+# 5. 🚀 Installation et lancement
+
+## Prérequis
+
+- Python 3.11 recommandé pour l'environnement utilisé dans le projet.
+- Node.js et npm.
+- Git.
+- DVC.
+- Accès au stockage des données versionnées.
+- Les checkpoints du modèle nécessaires à l'inférence.
+
+## Cloner le dépôt
+
+```powershell
+git clone https://github.com/SaraBouguerra12/Automatisation-DataOps.git
+
+cd Automatisation-DataOps
+```
+
+## Créer l'environnement Python
+
+```powershell
+python -m venv .venv
+
+.venv\Scripts\Activate.ps1
+```
+
+Installation des dépendances :
+
+```powershell
+pip install -r requirements.txt
+
+pip install -r requirements-fusion.txt
+```
+
+Récupérer les ressources nécessaires avec DVC :
+
+```powershell
+dvc pull
+```
+
+Vérifier la disponibilité des fichiers du modèle avant de lancer l'API.
+
+## Lancer le backend
+
+Depuis la racine du projet, avec l'environnement Python activé :
+
+```powershell
+python -m uvicorn backend_api.main:app --reload --host 127.0.0.1 --port 8000
+```
+
+Le backend sera disponible à :
+
+[http://127.0.0.1:8000](http://127.0.0.1:8000)
+
+## Lancer le frontend
+
+Ouvrir un deuxième terminal PowerShell :
+
+```powershell
+cd moderation-studio
+
+npm ci
+```
+
+Configurer l'URL du backend dans la variable d'environnement `VITE_API_BASE_URL` si nécessaire.
+
+Pour le développement local :
+
+```powershell
+$env:VITE_API_BASE_URL="http://127.0.0.1:8000"
+```
+
+Lancer le frontend :
+
+```powershell
+npm run dev -- --host 127.0.0.1 --port 8080
+```
+
+Interface :
+
+[http://localhost:8080](http://localhost:8080)
+
+Les deux services doivent être démarrés pour utiliser toutes les fonctionnalités connectées.
+
+---
+
+# 6. 🧪 Tests et validation
+
+Le projet comprend plusieurs niveaux de validation.
+
+### Tests du pipeline
+
+```powershell
+make test
+```
+
+### Tests du modèle
+
+```powershell
+pytest -q tests/test_fusion.py
+```
+
+### Tests Python
+
+```powershell
+pytest -q
+```
+
+### Vérification de l'API
+
+```powershell
+Invoke-RestMethod "http://127.0.0.1:8000/health"
+```
+
+### Vérification TypeScript du frontend
+
+Depuis `moderation-studio` :
+
+```powershell
+npx tsc --noEmit
+```
+
+### Tests frontend
+
+```powershell
+npm test
+```
+
+Les rapports et résultats de validation sont conservés dans le répertoire `reports/`.
+
+---
+
+# 7. 🔐 Gestion des données et sécurité
+
+Quelques principes importants sont appliqués :
+
+- Les données volumineuses ne sont pas stockées directement dans Git.
+- DVC est utilisé pour le versionnement des données.
+- La base SQLite locale `moderation.db` n'est pas destinée à être publiée.
+- Les images importées sont conservées dans un répertoire local exclu de Git.
+- Les fichiers de configuration contenant des secrets ne doivent pas être versionnés.
+- L'API doit être protégée et configurée correctement avant toute exposition publique.
+- Les décisions du modèle constituent une aide à la modération et ne remplacent pas nécessairement une décision humaine.
+
+---
+
+# 8. 📈 Résultats et livrables
+
+Les principaux livrables du projet comprennent :
+
+| Livrable | Emplacement |
+|---|---|
+| Pipeline DataOps | `dvc.yaml` |
+| Configuration des paramètres | `configs/params.yaml` |
+| Configuration des modèles | `configs/model.yaml` |
+| Fiche descriptive des données | `docs/DATA_CARD.md` |
+| Rapport d'entraînement | `docs/Rapport_Tache4.pdf` |
+| Résultats comparatifs | `reports/results_table.md` |
+| Métriques | `reports/metrics.json` |
+| Validation du modèle retenu | `reports/validation_fusion_retenue_seed2.json` |
+| API de modération | `backend_api/` |
+| Interface web | `moderation-studio/` |
+
+---
+
+## 🔮 Perspectives d'amélioration
+
+Plusieurs évolutions peuvent être envisagées :
+
+- Déploiement sur une infrastructure cloud.
+- Authentification et gestion des rôles des utilisateurs.
+- Amélioration de la traçabilité des décisions de modération.
+- Ajout de nouvelles sources de données.
+- Évaluation de la robustesse du modèle sur des données réelles supplémentaires.
+- Optimisation des performances d'inférence.
+- Ajout de mécanismes d'explicabilité multimodale.
+- Automatisation du déploiement et du monitoring.
+
+---
+
+## 👩‍💻 Équipe projet
+
+Projet réalisé dans le cadre du cycle ingénieur AI & Data Science à l'Université SESAME.
+
+**Dépôt GitHub :**  
+[ SaraBouguerra12 / Automatisation-DataOps ](https://github.com/SaraBouguerra12/Automatisation-DataOps)
+
+---
+
+<p align="center">
+  <strong>DataOps · Deep Learning · Multimodal AI · MLOps</strong>
+  <br>
+  <em>From data pipelines to an intelligent moderation platform.</em>
+</p>
