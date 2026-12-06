@@ -1,0 +1,46 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { Layers, History, LineChart, GitCompare, FileSearch } from "lucide-react";
+import { PageHeader } from "@/components/app/PageHeader";
+import { SectionCard } from "@/components/app/SectionCard";
+import { EmptyState } from "@/components/app/EmptyState";
+import { StatusBadge } from "@/components/app/StatusBadge";
+import { pageHead } from "@/lib/page-head";
+
+export const Route = createFileRoute("/experiences")({
+  head: () => pageHead("Expériences ML", "Variantes de modèle, entraînements et métriques de validation."),
+  component: ExperimentsPage,
+});
+
+const VARIANTS = [
+  { id: "unimodal_image", d: "Encodeur d'image CLIP seul." },
+  { id: "unimodal_text", d: "Encodeur de texte CLIP seul." },
+  { id: "fusion_simple", d: "Fusion simple des représentations image et texte." },
+  { id: "fusion_retenue", d: "Architecture de fusion retenue pour le projet." },
+];
+
+function ExperimentsPage() {
+  return (
+    <>
+      <PageHeader title="Expériences ML" description="Les résultats réels seront chargés depuis le backend ou MLflow. Aucune métrique n'est affichée sans source." />
+      <div className="space-y-5">
+        <SectionCard title="Variantes de modèle" icon={Layers}>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {VARIANTS.map((v) => (
+              <div key={v.id} className="rounded-lg border bg-muted/30 p-4">
+                <p className="font-mono text-sm font-semibold">{v.id}</p>
+                <p className="mt-1 text-sm text-muted-foreground">{v.d}</p>
+                <StatusBadge className="mt-3">Métriques non chargées</StatusBadge>
+              </div>
+            ))}
+          </div>
+        </SectionCard>
+        <div className="grid gap-5 lg:grid-cols-2">
+          <SectionCard title="Entraînements" icon={History}><EmptyState title="Aucun entraînement chargé" description="L'historique des runs proviendra de MLflow." /></SectionCard>
+          <SectionCard title="Métriques de validation" icon={LineChart}><EmptyState title="Aucune métrique disponible" description="Accuracy, F1 et AUROC seront affichés après connexion." /></SectionCard>
+          <SectionCard title="Comparaison des modèles" icon={GitCompare}><EmptyState title="Comparaison indisponible" description="Nécessite des résultats d'au moins deux variantes." /></SectionCard>
+          <SectionCard title="Détails de l'expérience" icon={FileSearch}><EmptyState title="Aucune expérience sélectionnée" description="Hyperparamètres et artefacts s'afficheront ici." /></SectionCard>
+        </div>
+      </div>
+    </>
+  );
+}
