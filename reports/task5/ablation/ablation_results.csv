@@ -1,0 +1,13 @@
+﻿ablation,seed,best_val_auroc,best_epoch,epochs_run,n_params,duration_seconds,fusion,modality_dropout,lambda_aux
+baseline,1,0.7996305156831472,3,8,2768131,646.04,cross_attention,0.15,0.3
+baseline,2,0.8059941520467836,5,10,2768131,639.43,cross_attention,0.15,0.3
+baseline,3,0.8006034024455078,4,9,2768131,594.73,cross_attention,0.15,0.3
+sans_cross_attention,1,0.7748936735778841,12,15,528131,150.45,concat,0.15,0.3
+sans_cross_attention,2,0.7735273790536947,10,15,528131,152.38,concat,0.15,0.3
+sans_cross_attention,3,0.774144072301967,9,14,528131,143.05,concat,0.15,0.3
+sans_modality_dropout,1,0.808317384370016,4,9,2768131,596.42,cross_attention,0.0,0.3
+sans_modality_dropout,2,0.8077698032961191,3,8,2768131,561.03,cross_attention,0.0,0.3
+sans_modality_dropout,3,0.8024269005847954,2,7,2768131,463.16,cross_attention,0.0,0.3
+sans_perte_auxiliaire,1,0.8061855396065924,5,10,2768131,689.53,cross_attention,0.15,0.0
+sans_perte_auxiliaire,2,0.8014114832535885,4,9,2768131,603.97,cross_attention,0.15,0.0
+sans_perte_auxiliaire,3,0.8035273790536948,4,9,2768131,572.64,cross_attention,0.15,0.0

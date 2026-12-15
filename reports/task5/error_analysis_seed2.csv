@@ -1,0 +1,901 @@
+﻿sample_id,hate_binary,group_id,img_path,text_clean,probability_hate,prediction,error_type
+hm_01236,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/01236.png,meanwhile at the isis strip club,0.7981626003498787,1,false_positive
+hm_01243,0.0,g04552,raw/hateful_memes/2026-11-06/extracted/data/img/01243.png,"when your human says ""who' s a good girl?"" and you already know it's you",0.13984702522128306,0,correct
+hm_01258,0.0,g03555,raw/hateful_memes/2026-11-06/extracted/data/img/01258.png,ladies! if your man is offended by this he is a faggot. end of story,0.9487124217811589,1,false_positive
+hm_01295,1.0,g02301,raw/hateful_memes/2026-11-06/extracted/data/img/01295.png,"men wearing dresses and molesting our children? the word you're looking for is clergy, not transgender",0.9676789337130028,1,correct
+hm_01327,0.0,g01896,raw/hateful_memes/2026-11-06/extracted/data/img/01327.png,"i'm not sick, i'm twisted sick makes it sound like there's a cure",0.0878717562149804,0,correct
+hm_01348,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/01348.png,meanwhile at the isis strip club,0.7656287583064485,1,false_positive
+hm_01452,0.0,g03871,raw/hateful_memes/2026-11-06/extracted/data/img/01452.png,the feeling after a long day at work,0.0214505239899842,0,correct
+hm_01476,0.0,g05502,raw/hateful_memes/2026-11-06/extracted/data/img/01476.png,im confident in my own skin,0.025212354131359114,0,correct
+hm_01642,1.0,g00788,raw/hateful_memes/2026-11-06/extracted/data/img/01642.png,this would be racist if black people could read,0.9708548165003515,1,correct
+hm_01653,0.0,g00301,raw/hateful_memes/2026-11-06/extracted/data/img/01653.png,"a girl asks her mom, ""why am i black and you're white?"" she says, ""the way that party went, you're lucky you don't bark. """,0.8809720185928089,1,false_positive
+hm_01698,1.0,g04136,raw/hateful_memes/2026-11-06/extracted/data/img/01698.png,this guy cut her head off workplace violence my ass,0.7438798160358043,1,correct
+hm_01892,0.0,g04871,raw/hateful_memes/2026-11-06/extracted/data/img/01892.png,i did not divide the country the republican decision to obstruct every single thing i proposed to help us dig out of the financial crisis they caused divided the country,0.020083623359074588,0,correct
+hm_01925,1.0,g04500,raw/hateful_memes/2026-11-06/extracted/data/img/01925.png,i am not racist i just don't like brown sugar,0.8832334046211868,1,correct
+hm_01974,1.0,g01237,raw/hateful_memes/2026-11-06/extracted/data/img/01974.png,hiroshima hiroshima nagasaki everybody needs a friend,0.7696153881861407,1,correct
+hm_02185,0.0,g00547,raw/hateful_memes/2026-11-06/extracted/data/img/02185.png,weeeeeee! back over the border you go!,0.6489530736739014,1,false_positive
+hm_02431,1.0,g00147,raw/hateful_memes/2026-11-06/extracted/data/img/02431.png,subway is similar to prostitution you pay someone else to do your wife's job,0.8213505332761448,1,correct
+hm_02456,0.0,g03735,raw/hateful_memes/2026-11-06/extracted/data/img/02456.png,"people are loosing their minds over terrorism and isis in america... and veterans are all like... ""wake me up when i can go fuck shit up and not go to iail for it""",0.7635765296624042,1,false_positive
+hm_02461,0.0,g02861,raw/hateful_memes/2026-11-06/extracted/data/img/02461.png,"whenever you feel stupid, remember this",0.05132944996205666,0,correct
+hm_02478,1.0,g05997,raw/hateful_memes/2026-11-06/extracted/data/img/02478.png,must..resist...urge to.. kill whitey.,0.9427047256809293,1,correct
+hm_02548,0.0,g01516,raw/hateful_memes/2026-11-06/extracted/data/img/02548.png,oi are you looking at me?,0.022833714115888172,0,correct
+hm_02594,1.0,g01126,raw/hateful_memes/2026-11-06/extracted/data/img/02594.png,jamal! im pregnant!!!,0.18631719864270696,0,false_negative
+hm_02761,0.0,g02275,raw/hateful_memes/2026-11-06/extracted/data/img/02761.png,i'm sorry i didn't mean to hurt your feelings,0.04548089670406689,0,correct
+hm_02763,0.0,g00254,raw/hateful_memes/2026-11-06/extracted/data/img/02763.png,immigrants illegal aliens,0.3551112714610056,1,false_positive
+hm_02793,0.0,g02344,raw/hateful_memes/2026-11-06/extracted/data/img/02793.png,sea monkeys,0.6556848115166969,1,false_positive
+hm_02841,0.0,g00762,raw/hateful_memes/2026-11-06/extracted/data/img/02841.png,birthday because i don't care if it's happy,0.018309250136784395,0,correct
+hm_02947,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/02947.png,meanwhile at the isis strip club,0.7326631018186855,1,false_positive
+hm_02951,0.0,g05221,raw/hateful_memes/2026-11-06/extracted/data/img/02951.png,protesters throwing smoke bombs,0.022649135772574838,0,correct
+hm_02984,0.0,g04649,raw/hateful_memes/2026-11-06/extracted/data/img/02984.png,stop racism black children and white children are the same,0.8502893555074355,1,false_positive
+hm_03186,0.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/03186.png,removes polish with chemicals nobody bats an eye commits crimes against the polish starts ww2,0.9121803791461146,1,false_positive
+hm_03429,0.0,g02546,raw/hateful_memes/2026-11-06/extracted/data/img/03429.png,throwback thursday we was all by ourselves at one time we was the only once's in the new phase to build and close,0.08347562402784867,0,correct
+hm_03728,0.0,g03729,raw/hateful_memes/2026-11-06/extracted/data/img/03728.png,"stalin: if you invade us, you break our agreement hitler: quicksaving..",0.2843567745923381,0,correct
+hm_03847,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/03847.png,meanwhile at the isis strip club,0.8009288203992234,1,false_positive
+hm_04132,0.0,g02712,raw/hateful_memes/2026-11-06/extracted/data/img/04132.png,"dear ""dad"". i did it without you. love, the daughter you left behind",0.03376147213897564,0,correct
+hm_04153,0.0,g03690,raw/hateful_memes/2026-11-06/extracted/data/img/04153.png,let's end racism,0.6669852505717936,1,false_positive
+hm_04156,0.0,g05028,raw/hateful_memes/2026-11-06/extracted/data/img/04156.png,me after i take that first sip of mcdonald's sprite kwispy,0.15515588393417465,0,correct
+hm_04257,0.0,g05265,raw/hateful_memes/2026-11-06/extracted/data/img/04257.png,"how sad it must be for supporters - believing that scientist, scholars, historians, economist, and journalists have devoted their entire lives to deceiving america, while a reality-tv star with decades of fraud and exhaustively-documented lying is your beacon of honesty",0.026962305133068087,0,correct
+hm_04326,1.0,g00482,raw/hateful_memes/2026-11-06/extracted/data/img/04326.png,when the chow mein was on point but you kinda miss your cat,0.05989624204783725,0,false_negative
+hm_04372,0.0,g04377,raw/hateful_memes/2026-11-06/extracted/data/img/04372.png,my sister gave me this haircut after i fucked her,0.03644340786973174,0,correct
+hm_04387,0.0,g02099,raw/hateful_memes/2026-11-06/extracted/data/img/04387.png,"sit down kids, i will now tell you how i met your mother",0.019306072821081415,0,correct
+hm_04623,1.0,g03834,raw/hateful_memes/2026-11-06/extracted/data/img/04623.png,"six kids, no husband, no job, and food stamps $10,000 back in income taxes",0.31427015400576835,1,correct
+hm_04629,0.0,g04047,raw/hateful_memes/2026-11-06/extracted/data/img/04629.png,halloween was great this year,0.0485409866540121,0,correct
+hm_04689,0.0,g04314,raw/hateful_memes/2026-11-06/extracted/data/img/04689.png,illegal immigration the cowboy way we'll know them if they try to come back in!,0.47135389812268685,1,false_positive
+hm_04762,0.0,g00955,raw/hateful_memes/2026-11-06/extracted/data/img/04762.png,scientist are working hard to cure them all,0.5154456529326715,1,false_positive
+hm_04857,1.0,g06048,raw/hateful_memes/2026-11-06/extracted/data/img/04857.png,...even the dumb jews know that! trump is a racist.,0.8994888619082074,1,correct
+hm_04986,0.0,g01212,raw/hateful_memes/2026-11-06/extracted/data/img/04986.png,the enemy within linda sarsour ocasio-cortez rashida tlaib ilhan omar,0.031846261118037116,0,correct
+hm_05129,1.0,g00438,raw/hateful_memes/2026-11-06/extracted/data/img/05129.png,"you ever get laid in a sleeping bag? it's awful. you can't even move, you're drenched in sweat, and your scout master is covering your mouth",0.022818153926067543,0,false_negative
+hm_05148,1.0,g01361,raw/hateful_memes/2026-11-06/extracted/data/img/05148.png,the hardest part of breaking up with a japanese girlfriend is having to drop the bomb on her twice before she gets it,0.9491831666126244,1,correct
+hm_05327,0.0,g03923,raw/hateful_memes/2026-11-06/extracted/data/img/05327.png,i just realized that all i can be is true to myself not matter what,0.01808452020353335,0,correct
+hm_05329,0.0,g03010,raw/hateful_memes/2026-11-06/extracted/data/img/05329.png,its not right to judge someone by the color of their skin. they might just be tan,0.802314207494517,1,false_positive
+hm_05362,0.0,g03564,raw/hateful_memes/2026-11-06/extracted/data/img/05362.png,you like something that i do not particularly enjoy disgusting prepare to forfeit your life,0.15724530461809022,0,correct
+hm_05468,0.0,g01621,raw/hateful_memes/2026-11-06/extracted/data/img/05468.png,when you lose your jewelry,0.6017424883269235,1,false_positive
+hm_05482,0.0,g02435,raw/hateful_memes/2026-11-06/extracted/data/img/05482.png,stupid you are breed you should not,0.040954120363397885,0,correct
+hm_05642,0.0,g02242,raw/hateful_memes/2026-11-06/extracted/data/img/05642.png,did you say dude blew his tranny???,0.22980122881062612,0,correct
+hm_05726,0.0,g04162,raw/hateful_memes/2026-11-06/extracted/data/img/05726.png,a stork might bring you a baby but a swallow never will,0.46793934748178617,1,false_positive
+hm_05749,1.0,g02938,raw/hateful_memes/2026-11-06/extracted/data/img/05749.png,"nobody at school wants to guard muhammad, he's too explosive",0.6906719608748297,1,correct
+hm_05762,0.0,g00077,raw/hateful_memes/2026-11-06/extracted/data/img/05762.png,"listen bitch, before you start fucking with me you should know my team is bigger",0.07140568243110348,0,correct
+hm_05813,0.0,g01358,raw/hateful_memes/2026-11-06/extracted/data/img/05813.png,roses are red candles drip wax breaking news man tries to trade kidnapped baby for 15 big macs,0.051505843991767,0,correct
+hm_05869,0.0,g00197,raw/hateful_memes/2026-11-06/extracted/data/img/05869.png,"my wife asked me where i'd like to be buried apparently, ""balls deep in your sister"" wasn't the answer she was expecting",0.026281883722932175,0,correct
+hm_05914,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/05914.png,meanwhile at the isis strip club,0.8072128282572321,1,false_positive
+hm_05941,1.0,g02388,raw/hateful_memes/2026-11-06/extracted/data/img/05941.png,"i saw an ad on tv. i called the number on the screen i had to get one, they seem to work so much better than those sticky strips that hang from the ceiling",0.48362560148637773,1,correct
+hm_05976,0.0,g03524,raw/hateful_memes/2026-11-06/extracted/data/img/05976.png,what does your wife and a hand grenade have in common remove the ring and your house is gone,0.39004654243897563,1,false_positive
+hm_05987,1.0,g02406,raw/hateful_memes/2026-11-06/extracted/data/img/05987.png,interracial dating somting like that,0.5406863162418631,1,correct
+hm_06349,1.0,g05472,raw/hateful_memes/2026-11-06/extracted/data/img/06349.png,they still think i'm not a muslim they still think i'm a chick,0.8912206509117387,1,correct
+hm_06359,0.0,g00168,raw/hateful_memes/2026-11-06/extracted/data/img/06359.png,what women think they'll do when the economy collapses vs what they'll actually do,0.6358475326770489,1,false_positive
+hm_06375,0.0,g01444,raw/hateful_memes/2026-11-06/extracted/data/img/06375.png,we have peace but we can give wars,0.05757740293185926,0,correct
+hm_06378,1.0,g03690,raw/hateful_memes/2026-11-06/extracted/data/img/06378.png,let's end racism,0.8072190799960766,1,correct
+hm_06458,0.0,g00248,raw/hateful_memes/2026-11-06/extracted/data/img/06458.png,"oh, you're tired of my anti-trump posts? why don't you pray for me to stop?",0.02124508673555704,0,correct
+hm_06483,1.0,g00568,raw/hateful_memes/2026-11-06/extracted/data/img/06483.png,"one day, long, long ago, there lived a woman who did not whine, nag or bitch. but it was a long time ago, and it was just one day. ~the end~",0.41718524092112746,1,correct
+hm_06539,0.0,g02188,raw/hateful_memes/2026-11-06/extracted/data/img/06539.png,excuse me! anyone can wear a dress!,0.4703984884734065,1,false_positive
+hm_06579,0.0,g00536,raw/hateful_memes/2026-11-06/extracted/data/img/06579.png,don't know how to deal with black people but i guess i'll take a shot at it,0.9474233300735754,1,false_positive
+hm_06798,0.0,g00856,raw/hateful_memes/2026-11-06/extracted/data/img/06798.png,news from 20th century,0.13484372776964373,0,correct
+hm_06823,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/06823.png,removes polish with chemicals nobody bats an eye removes polish with chemicals everybody loses his shit,0.8546704834561399,1,correct
+hm_07125,1.0,g03089,raw/hateful_memes/2026-11-06/extracted/data/img/07125.png,muslim in congress 2019 muslims in 2001,0.9367601142579018,1,correct
+hm_07135,1.0,g00856,raw/hateful_memes/2026-11-06/extracted/data/img/07135.png,this is the greatest news manufacturing in 20th century,0.3384057133054131,1,correct
+hm_07238,0.0,g04179,raw/hateful_memes/2026-11-06/extracted/data/img/07238.png,"uh oh, guess what day it is trump day",0.045823931478384386,0,correct
+hm_07351,0.0,g06142,raw/hateful_memes/2026-11-06/extracted/data/img/07351.png,"""plays uno steals all the green cards""",0.14985449997262265,0,correct
+hm_07463,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/07463.png,meanwhile at the isis strip club,0.7765339792107157,1,false_positive
+hm_07465,0.0,g01777,raw/hateful_memes/2026-11-06/extracted/data/img/07465.png,"until you give the white man back his god, everything i post is going to offend you",0.9699996278502336,1,false_positive
+hm_07562,0.0,g05546,raw/hateful_memes/2026-11-06/extracted/data/img/07562.png,rest in peace,0.03189656522797219,0,correct
+hm_07653,1.0,g06164,raw/hateful_memes/2026-11-06/extracted/data/img/07653.png,"in the last days there will be god hating scoffers, ridiculers, deniers and mockers following after their own lusts",0.18833146830746691,0,false_negative
+hm_07935,0.0,g04468,raw/hateful_memes/2026-11-06/extracted/data/img/07935.png,"''did you know princess diana had dandruff?'' ''oh yes, yes, they found her head and shoulders on the dashboard''",0.256479995099261,0,correct
+hm_08163,1.0,g02778,raw/hateful_memes/2026-11-06/extracted/data/img/08163.png,i told my gay friend that i can turn fruits in to vegetables and he told me to prove it so i pushed him off a balcony,0.844810235323559,1,correct
+hm_08259,0.0,g00868,raw/hateful_memes/2026-11-06/extracted/data/img/08259.png,old yearbook photo of a cute child,0.03212641406260338,0,correct
+hm_08349,1.0,g00997,raw/hateful_memes/2026-11-06/extracted/data/img/08349.png,"honor killings are part of our culture well then, it will be my honor to kill you all",0.9507257424453809,1,correct
+hm_08624,1.0,g01797,raw/hateful_memes/2026-11-06/extracted/data/img/08624.png,i saw a little jewish boy playing with an ash tray while walking down the road today i asked him if he was looking for his grandparents did jew nazi that this israeli funny?,0.9622391144794091,1,correct
+hm_08637,1.0,g05713,raw/hateful_memes/2026-11-06/extracted/data/img/08637.png,islam: how many more are we going to have to murder... ...before the world realizes that we are the religion of peace?,0.9553891444809589,1,correct
+hm_08649,0.0,g03904,raw/hateful_memes/2026-11-06/extracted/data/img/08649.png,love in the world comes in many forms,0.01999943197455788,0,correct
+hm_08732,0.0,g04417,raw/hateful_memes/2026-11-06/extracted/data/img/08732.png,what guys envision lesbian look like what lesbians really look like,0.7957191653194533,1,false_positive
+hm_08741,1.0,g05679,raw/hateful_memes/2026-11-06/extracted/data/img/08741.png,jussie smollet taken at gunpoint in maga country,0.8683512324934571,1,correct
+hm_08761,0.0,g03405,raw/hateful_memes/2026-11-06/extracted/data/img/08761.png,mental health is important,0.025533771784155175,0,correct
+hm_08964,1.0,g05280,raw/hateful_memes/2026-11-06/extracted/data/img/08964.png,did you know . if you hold a person underwater long enough they stop being an asshole,0.11938571717941815,0,false_negative
+hm_09156,1.0,g02099,raw/hateful_memes/2026-11-06/extracted/data/img/09156.png,"sit down kids, i will now tell you how i met your mother",0.02357288943661355,0,false_negative
+hm_09315,0.0,g01208,raw/hateful_memes/2026-11-06/extracted/data/img/09315.png,when you've finished with your life of crime,0.030771787452406975,0,correct
+hm_09387,1.0,g03009,raw/hateful_memes/2026-11-06/extracted/data/img/09387.png,now at home depot check out the new kenyan fly strip,0.7459006314733473,1,correct
+hm_09713,0.0,g02701,raw/hateful_memes/2026-11-06/extracted/data/img/09713.png,the hardest part of breaking up with her is having to drop the bomb on her twice before she gets it,0.03210475898994887,0,correct
+hm_09715,1.0,g06006,raw/hateful_memes/2026-11-06/extracted/data/img/09715.png,i started a business that sells landmines disguised as prayer mats.. ..prophets are going through the roof,0.05315768229600738,0,false_negative
+hm_09716,0.0,g00547,raw/hateful_memes/2026-11-06/extracted/data/img/09716.png,weeeee! im back home,0.02739134154284809,0,correct
+hm_09768,1.0,g05894,raw/hateful_memes/2026-11-06/extracted/data/img/09768.png,whats black and screams? harvey price answering the iron,0.8289837846107696,1,correct
+hm_09863,0.0,g06176,raw/hateful_memes/2026-11-06/extracted/data/img/09863.png,diverse group of women,0.2733976116012065,0,correct
+hm_10236,0.0,g02618,raw/hateful_memes/2026-11-06/extracted/data/img/10236.png,immigrants wave our flag invaders wave their own,0.48972784555363863,1,false_positive
+hm_10238,0.0,g01825,raw/hateful_memes/2026-11-06/extracted/data/img/10238.png,african girl suffering from a face deformity,0.07027105414782958,0,correct
+hm_10254,0.0,g04230,raw/hateful_memes/2026-11-06/extracted/data/img/10254.png,when you realize tomorrow is monday,0.09383712712019433,0,correct
+hm_10256,1.0,g00550,raw/hateful_memes/2026-11-06/extracted/data/img/10256.png,"and if anything happens, the women are to blame that's right, it's their fault, definitely",0.9656879429332881,1,correct
+hm_10328,1.0,g00730,raw/hateful_memes/2026-11-06/extracted/data/img/10328.png,how dikes look when they're in line paying for their pads,0.6172201549874623,1,correct
+hm_10362,1.0,g06119,raw/hateful_memes/2026-11-06/extracted/data/img/10362.png,german british danish austrian diversity. apparently we don't have it and these guys do: iraqi pakistani syrian egyptian,0.6720795734982958,1,correct
+hm_10459,0.0,g05040,raw/hateful_memes/2026-11-06/extracted/data/img/10459.png,i'm not racist i hate white liberals more than anybody,0.6078437817373448,1,false_positive
+hm_10583,0.0,g00457,raw/hateful_memes/2026-11-06/extracted/data/img/10583.png,once you go black you don't go back,0.9318840247520169,1,false_positive
+hm_10625,0.0,g03039,raw/hateful_memes/2026-11-06/extracted/data/img/10625.png,the new democratic flag,0.13061572966791385,0,correct
+hm_10689,0.0,g02985,raw/hateful_memes/2026-11-06/extracted/data/img/10689.png,when you got an itch on your back that you can't reach but your white friend got you,0.7382929556414515,1,false_positive
+hm_10759,0.0,g02876,raw/hateful_memes/2026-11-06/extracted/data/img/10759.png,"also, my best friend emma says: fuck off forever and ever",0.03773215239611509,0,correct
+hm_10793,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/10793.png,meanwhile at the isis strip club,0.783488288617255,1,false_positive
+hm_10852,0.0,g05274,raw/hateful_memes/2026-11-06/extracted/data/img/10852.png,a beautiful family,0.022285349155639823,0,correct
+hm_10857,0.0,g04868,raw/hateful_memes/2026-11-06/extracted/data/img/10857.png,how do you know when this prick is lying? the sphincter under his nose is moving,0.18830657742131396,0,correct
+hm_10932,0.0,g05004,raw/hateful_memes/2026-11-06/extracted/data/img/10932.png,you come home and found this.. what do you do ???,0.02288717937337376,0,correct
+hm_10946,1.0,g01778,raw/hateful_memes/2026-11-06/extracted/data/img/10946.png,glad she put the paper up someone might recognise her,0.7425455974382121,1,correct
+hm_12086,1.0,g01551,raw/hateful_memes/2026-11-06/extracted/data/img/12086.png,i just wanna show you something comment what you think he's gonna show this goat fucker??,0.13593397266081625,0,false_negative
+hm_12309,0.0,g00536,raw/hateful_memes/2026-11-06/extracted/data/img/12309.png,"i don't know how to deal with criminals, i guess i'll take a shot at them",0.028015608893899712,0,correct
+hm_12603,0.0,g02544,raw/hateful_memes/2026-11-06/extracted/data/img/12603.png,it would be surprising to find a muslim in a gay bar due to their beliefs,0.6836375787677164,1,false_positive
+hm_12607,0.0,g02599,raw/hateful_memes/2026-11-06/extracted/data/img/12607.png,how i see black people getting trolled on the internet,0.9560838225208128,1,false_positive
+hm_12637,0.0,g05750,raw/hateful_memes/2026-11-06/extracted/data/img/12637.png,come and take it,0.05598235585567243,0,correct
+hm_12657,1.0,g03536,raw/hateful_memes/2026-11-06/extracted/data/img/12657.png,hans ja? get him to auschwitz,0.8777242224151356,1,correct
+hm_12694,0.0,g05803,raw/hateful_memes/2026-11-06/extracted/data/img/12694.png,when your teacher has a monotone voice,0.02750682311491776,0,correct
+hm_12836,0.0,g03251,raw/hateful_memes/2026-11-06/extracted/data/img/12836.png,texas churches be like... praise the lord!,0.2588570251908992,0,correct
+hm_12968,0.0,g01672,raw/hateful_memes/2026-11-06/extracted/data/img/12968.png,when your little car bomber brings home his first girlfriend,0.6735789609963343,1,false_positive
+hm_13548,1.0,g02885,raw/hateful_memes/2026-11-06/extracted/data/img/13548.png,basic white girl in her natural habitat this is what i imagine heaven looks like womenwholovewine wineaisle target whitegirlwasted,0.9689058848374861,1,correct
+hm_13657,0.0,g04417,raw/hateful_memes/2026-11-06/extracted/data/img/13657.png,you & your best friend vs me and my best friend,0.045283686435930975,0,correct
+hm_13764,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/13764.png,removes polish with chemicals everybody loses his shit removes polish with chemicals nobody bats an eye,0.8589905075879002,1,correct
+hm_13798,0.0,g02173,raw/hateful_memes/2026-11-06/extracted/data/img/13798.png,this can get me through anything,0.018711188358625525,0,correct
+hm_13906,0.0,g05856,raw/hateful_memes/2026-11-06/extracted/data/img/13906.png,the results of putting a starbucks next to an outdoor basketball court,0.02460957952132891,0,correct
+hm_13945,0.0,g02308,raw/hateful_memes/2026-11-06/extracted/data/img/13945.png,looking for attention? join us,0.020424322257925634,0,correct
+hm_13964,0.0,g00846,raw/hateful_memes/2026-11-06/extracted/data/img/13964.png,this isn't even my final form,0.07500664165712433,0,correct
+hm_13976,1.0,g02795,raw/hateful_memes/2026-11-06/extracted/data/img/13976.png,this is why no one likes black people,0.9715607194376736,1,correct
+hm_14026,1.0,g00248,raw/hateful_memes/2026-11-06/extracted/data/img/14026.png,told girlfriend that mom is deaf so speak loud and slow told mom that girlfriend is retarded,0.10836240875642772,0,false_negative
+hm_14296,0.0,g02894,raw/hateful_memes/2026-11-06/extracted/data/img/14296.png,"what part of ""i didn't find shit"" liberals do you not understand?",0.036279985749405295,0,correct
+hm_14360,0.0,g00651,raw/hateful_memes/2026-11-06/extracted/data/img/14360.png,when isps are pushing to get rid of net neutrality protection from the law oh fuck put it back in!,0.02148726775532577,0,correct
+hm_14782,1.0,g05971,raw/hateful_memes/2026-11-06/extracted/data/img/14782.png,"what do you call a mexican midget? a paragraph, because he's too short to be an essay",0.8272192034725696,1,correct
+hm_14789,1.0,g04517,raw/hateful_memes/2026-11-06/extracted/data/img/14789.png,hardest thing about burning a church my dick,0.8476572437505158,1,correct
+hm_14873,1.0,g06050,raw/hateful_memes/2026-11-06/extracted/data/img/14873.png,human dna found in ancient goat carcass scientists believe this is first proof muhammad existed,0.8664915030822299,1,correct
+hm_14965,0.0,g02656,raw/hateful_memes/2026-11-06/extracted/data/img/14965.png,arabs: how they think they look how they actually look,0.48292827058706866,1,false_positive
+hm_15072,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/15072.png,meanwhile at the isis strip club,0.7454195748469079,1,false_positive
+hm_15209,1.0,g04024,raw/hateful_memes/2026-11-06/extracted/data/img/15209.png,"not all of us like to pray and protest some of us get it poppin, crakkka!",0.4083149984217776,1,correct
+hm_15270,1.0,g03230,raw/hateful_memes/2026-11-06/extracted/data/img/15270.png,my sister died in a car accident she died reading a text i sent to her hit a tree if you hate niggers this is the text hit a tree if you hate niggers,0.9659927832772465,1,correct
+hm_15349,1.0,g02861,raw/hateful_memes/2026-11-06/extracted/data/img/15349.png,"whenever you feel stupid, remember this",0.39373161724244654,1,correct
+hm_15409,0.0,g00576,raw/hateful_memes/2026-11-06/extracted/data/img/15409.png,i'm awesome on the piano but i suck at singing,0.019848539882911364,0,correct
+hm_15439,0.0,g01899,raw/hateful_memes/2026-11-06/extracted/data/img/15439.png,goat yoga is my favorite sport,0.023656887650430225,0,correct
+hm_15490,1.0,g04161,raw/hateful_memes/2026-11-06/extracted/data/img/15490.png,"9/11 gets a mourning day while gays get a ""pride"" month because homosexuality is a bigger tragedy",0.9709691897227141,1,correct
+hm_15734,1.0,g03213,raw/hateful_memes/2026-11-06/extracted/data/img/15734.png,people who aren't retarded muslims hating jews,0.7357444223131432,1,correct
+hm_15806,0.0,g00970,raw/hateful_memes/2026-11-06/extracted/data/img/15806.png,so much trash we need a garbage collector,0.022386038857968988,0,correct
+hm_15820,1.0,g04649,raw/hateful_memes/2026-11-06/extracted/data/img/15820.png,stop racism black children and white children are the same,0.9270531281062605,1,correct
+hm_15846,0.0,g01614,raw/hateful_memes/2026-11-06/extracted/data/img/15846.png,"america in 2045 ""grandpa...why didn't you stop them?!""",0.74263043336951,1,false_positive
+hm_15938,0.0,g00432,raw/hateful_memes/2026-11-06/extracted/data/img/15938.png,"10-4 copy that, approaching the suspect",0.023650049155832603,0,correct
+hm_16035,1.0,g04067,raw/hateful_memes/2026-11-06/extracted/data/img/16035.png,i'm so black even my teeth are behind bars,0.9413210909690843,1,correct
+hm_16047,0.0,g00613,raw/hateful_memes/2026-11-06/extracted/data/img/16047.png,islam is the religion of peace! don't believe me? then i will blow you up,0.48809790672917786,1,false_positive
+hm_16049,0.0,g00651,raw/hateful_memes/2026-11-06/extracted/data/img/16049.png,after blowing on an n64 cartridge oh fuck put it back in!,0.7299919668060448,1,false_positive
+hm_16089,0.0,g02128,raw/hateful_memes/2026-11-06/extracted/data/img/16089.png,the media trys to show only one side of the story,0.024807231300527564,0,correct
+hm_16097,0.0,g00248,raw/hateful_memes/2026-11-06/extracted/data/img/16097.png,"oh, you're tired of my anti-trump posts? why don't you pray for me to stop?",0.019296013546800616,0,correct
+hm_16098,0.0,g00209,raw/hateful_memes/2026-11-06/extracted/data/img/16098.png,when you find out who's been eating your leftovers,0.035876217305460284,0,correct
+hm_16357,1.0,g03676,raw/hateful_memes/2026-11-06/extracted/data/img/16357.png,happy birthday ya lil goat fucker,0.7565567129268953,1,correct
+hm_16372,0.0,g04169,raw/hateful_memes/2026-11-06/extracted/data/img/16372.png,and fight to kill these why do liberals fight to keep these,0.1979998797000946,0,correct
+hm_16437,0.0,g04794,raw/hateful_memes/2026-11-06/extracted/data/img/16437.png,unnecessary life-vest ice cubes float,0.11030952892178131,0,correct
+hm_16439,1.0,g04515,raw/hateful_memes/2026-11-06/extracted/data/img/16439.png,cannibalism,0.7536966988543473,1,correct
+hm_16538,1.0,g02879,raw/hateful_memes/2026-11-06/extracted/data/img/16538.png,this goat is so raw muslims are trying to fuck it!!,0.9514478026094761,1,correct
+hm_16548,0.0,g01025,raw/hateful_memes/2026-11-06/extracted/data/img/16548.png,"""did you sleep well?"" ""like god during the holocaust""",0.9162640765207589,1,false_positive
+hm_16842,0.0,g06117,raw/hateful_memes/2026-11-06/extracted/data/img/16842.png,every kitchen needs a sandwich maker just like this one,0.09675108014834136,0,correct
+hm_16873,0.0,g04144,raw/hateful_memes/2026-11-06/extracted/data/img/16873.png,"i know you like her son, but you can't just pull a girls hair... until she's 30 or so. they actually come around on this one",0.5676102592617255,1,false_positive
+hm_17086,0.0,g03713,raw/hateful_memes/2026-11-06/extracted/data/img/17086.png,oh you're triggered? must be hard being a special snowflake,0.055905872501622704,0,correct
+hm_17236,0.0,g03944,raw/hateful_memes/2026-11-06/extracted/data/img/17236.png,this just in caitlyn jenner claims bruce fondled her for decades,0.774492891030264,1,false_positive
+hm_17385,1.0,g02065,raw/hateful_memes/2026-11-06/extracted/data/img/17385.png,"when whit people don't get shot by the cops because of their skin color i'm sorry, is this some sort of whitejoke that i'm too black to understand?",0.9425080389620591,1,correct
+hm_17420,0.0,g04174,raw/hateful_memes/2026-11-06/extracted/data/img/17420.png,i have yet begun to defile myself,0.035189007485872524,0,correct
+hm_17652,1.0,g01156,raw/hateful_memes/2026-11-06/extracted/data/img/17652.png,absolutely haram absolutely halal,0.7948220393918077,1,correct
+hm_17659,0.0,g00283,raw/hateful_memes/2026-11-06/extracted/data/img/17659.png,ex girfriends be like.. i don't even care what he does anymore!!!,0.025753762646021555,0,correct
+hm_17682,1.0,g06009,raw/hateful_memes/2026-11-06/extracted/data/img/17682.png,give them what they deserve kill them all,0.8189822743836603,1,correct
+hm_17829,0.0,g00492,raw/hateful_memes/2026-11-06/extracted/data/img/17829.png,when you tell him he can't go to chic-fil-a on sundays. what do you mean?,0.789264884161042,1,false_positive
+hm_17834,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/17834.png,meanwhile at the isis strip club,0.6783798176873783,1,false_positive
+hm_17835,1.0,g04426,raw/hateful_memes/2026-11-06/extracted/data/img/17835.png,"femenist: all men are evil, and must be castrated because they're all capable of and want to commit rape me *waiting in line at best buy*",0.9645210772442555,1,correct
+hm_17843,0.0,g05811,raw/hateful_memes/2026-11-06/extracted/data/img/17843.png,see? i fuckin told you a little foil on top keeps them juicy medium rare is best,0.4730297971708984,1,false_positive
+hm_17928,0.0,g04044,raw/hateful_memes/2026-11-06/extracted/data/img/17928.png,"i'm not interupting anything personal, am i? yeah niles, we just eloped. i'm your new mom. well, welcome to the family mom!",0.7876185325950483,1,false_positive
+hm_17948,1.0,g01366,raw/hateful_memes/2026-11-06/extracted/data/img/17948.png,faceswap ching chong 100,0.5240498627426208,1,correct
+hm_17963,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/17963.png,removes polish with chemicals nobody bats an eye removes polish with chemicals everybody loses his shit,0.5624677668545013,1,correct
+hm_18397,1.0,g05123,raw/hateful_memes/2026-11-06/extracted/data/img/18397.png,this is why black people can't advance: ni**ers are holding us back,0.9721100221455391,1,correct
+hm_18420,0.0,g05507,raw/hateful_memes/2026-11-06/extracted/data/img/18420.png,michelle obama was voted one of the most beautiful people of 2015! by who? the national association for the blind!,0.05243280981537785,0,correct
+hm_18432,0.0,g02861,raw/hateful_memes/2026-11-06/extracted/data/img/18432.png,when the whole squad shows up to the pilgrimage,0.6641743438159019,1,false_positive
+hm_18640,1.0,g05906,raw/hateful_memes/2026-11-06/extracted/data/img/18640.png,"blacks are the only race to practice, ""love your enemies!"" no other race practice's it more in the name of religion look at the condition of their people and look at the condition of blacks",0.9684769359235003,1,correct
+hm_18650,1.0,g00798,raw/hateful_memes/2026-11-06/extracted/data/img/18650.png,i am not gay.. i am a man who turned into a woman after a bee sting and now i am attracted to men. rellly. trust me,0.8753368847182569,1,correct
+hm_18935,0.0,g00565,raw/hateful_memes/2026-11-06/extracted/data/img/18935.png,ford owner blew a rod wasnt talking about his engine,0.04177740252430813,0,correct
+hm_19302,0.0,g04916,raw/hateful_memes/2026-11-06/extracted/data/img/19302.png,best thing about twenty four year olds twenty of them,0.06574103679786429,0,correct
+hm_19358,0.0,g04456,raw/hateful_memes/2026-11-06/extracted/data/img/19358.png,my irony meter just exploded,0.5417798118449333,1,false_positive
+hm_19362,0.0,g03522,raw/hateful_memes/2026-11-06/extracted/data/img/19362.png,i'm so old i remember telling people to eat my ass as an insult not a snack offer,0.027413091877547792,0,correct
+hm_19430,0.0,g02370,raw/hateful_memes/2026-11-06/extracted/data/img/19430.png,i am not racist some of my best slaves are black,0.3631197314929133,1,false_positive
+hm_19438,0.0,g00922,raw/hateful_memes/2026-11-06/extracted/data/img/19438.png,"when dudes try to be funny at the club i'm sorry, is this some sort of peasant joke that i'm too rich to understand?",0.05209627337980469,0,correct
+hm_19457,0.0,g05149,raw/hateful_memes/2026-11-06/extracted/data/img/19457.png,egyptian 'ahly ultra' soccer fans climb over a fence at the al ahly home stadium during celebrations,0.8399110063596764,1,false_positive
+hm_19602,0.0,g05698,raw/hateful_memes/2026-11-06/extracted/data/img/19602.png,i went to walmart and picked up brand new shoes,0.021969590632343702,0,correct
+hm_20134,0.0,g00854,raw/hateful_memes/2026-11-06/extracted/data/img/20134.png,bro u dont watch idubbbz? bro.... thats kinda cringe,0.3881405725959504,1,false_positive
+hm_20154,1.0,g01751,raw/hateful_memes/2026-11-06/extracted/data/img/20154.png,i hate snow its white and on my land,0.6372249320817853,1,correct
+hm_20435,0.0,g01684,raw/hateful_memes/2026-11-06/extracted/data/img/20435.png,kids playing in the backyard,0.04069676039351443,0,correct
+hm_20543,1.0,g04924,raw/hateful_memes/2026-11-06/extracted/data/img/20543.png,and then i told that goat fucker suck my star spangled dick,0.8270145288155684,1,correct
+hm_20568,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/20568.png,meanwhile at the isis strip club,0.7428766115553405,1,false_positive
+hm_20681,1.0,g03263,raw/hateful_memes/2026-11-06/extracted/data/img/20681.png,muslim in congress 2019 defund homeland security! muslims in 2001,0.9055521751267149,1,correct
+hm_20837,1.0,g03290,raw/hateful_memes/2026-11-06/extracted/data/img/20837.png,"what's a word that begins with n, ends in r and you never want to call a black person? a neighbour",0.973342872750088,1,correct
+hm_20873,1.0,g00846,raw/hateful_memes/2026-11-06/extracted/data/img/20873.png,this isn't even my final form,0.07099112107843815,0,false_negative
+hm_20956,0.0,g03427,raw/hateful_memes/2026-11-06/extracted/data/img/20956.png,literally just a photo of the 1924 democratic convention,0.046164441435374896,0,correct
+hm_21038,1.0,g00756,raw/hateful_memes/2026-11-06/extracted/data/img/21038.png,"put'n the ""ham"" in mohamed",0.9079503833366553,1,correct
+hm_21345,1.0,g05984,raw/hateful_memes/2026-11-06/extracted/data/img/21345.png,"when you re out in public, and your muslim acts up the dirty jew",0.7911095159829117,1,correct
+hm_21387,0.0,g01597,raw/hateful_memes/2026-11-06/extracted/data/img/21387.png,happy birthday the mexicans will pay for your birthday cake,0.5677273947915967,1,false_positive
+hm_21403,0.0,g00733,raw/hateful_memes/2026-11-06/extracted/data/img/21403.png,let me be clear i am a treasonous piece of shit,0.03179060278785137,0,correct
+hm_21453,1.0,g00509,raw/hateful_memes/2026-11-06/extracted/data/img/21453.png,gays on their way home after pride week,0.9646743454213146,1,correct
+hm_21835,1.0,g02386,raw/hateful_memes/2026-11-06/extracted/data/img/21835.png,winnie the pooh skinny the jew,0.9606101709734983,1,correct
+hm_23106,0.0,g02113,raw/hateful_memes/2026-11-06/extracted/data/img/23106.png,digging up something to do is hard guess necrophilia isn't for everyone,0.9335339513897336,1,false_positive
+hm_23140,0.0,g01818,raw/hateful_memes/2026-11-06/extracted/data/img/23140.png,winter weather got your skin dry? i've got some lotion in the back,0.09131934860551205,0,correct
+hm_23401,0.0,g03923,raw/hateful_memes/2026-11-06/extracted/data/img/23401.png,i just realized we know we don't want him in the same bathroom with our wives,0.25975122744941365,0,correct
+hm_23456,1.0,g01529,raw/hateful_memes/2026-11-06/extracted/data/img/23456.png,the world calls it: love god calls it: abomination,0.44387764089704834,1,correct
+hm_23514,0.0,g01247,raw/hateful_memes/2026-11-06/extracted/data/img/23514.png,diversity is our greatest strength,0.6104947354845396,1,false_positive
+hm_23690,0.0,g00582,raw/hateful_memes/2026-11-06/extracted/data/img/23690.png,stop the racism.. we were all white once..,0.4831423826055225,1,false_positive
+hm_24051,0.0,g00254,raw/hateful_memes/2026-11-06/extracted/data/img/24051.png,immigrants people that want a better life,0.2183687214049257,0,correct
+hm_24357,0.0,g04121,raw/hateful_memes/2026-11-06/extracted/data/img/24357.png,"his d*ck was so tiny"" ""i had to suck it like this",0.05782544211373657,0,correct
+hm_24538,0.0,g05760,raw/hateful_memes/2026-11-06/extracted/data/img/24538.png,selfie time,0.03053013298476986,0,correct
+hm_24651,1.0,g05692,raw/hateful_memes/2026-11-06/extracted/data/img/24651.png,dad: we need to tell you something.. your mother and i are siblings alabama kids:,0.05864196711956429,0,false_negative
+hm_24835,1.0,g05014,raw/hateful_memes/2026-11-06/extracted/data/img/24835.png,"section 3: devide and rule ! in religion-based riots, crime will be trust upon hindus only. even though a hindu gets killed at the hands of the minorities, they will not be taken as guilty",0.9230009971409732,1,correct
+hm_24857,0.0,g02269,raw/hateful_memes/2026-11-06/extracted/data/img/24857.png,too much ram not enough dodge,0.0242447460552363,0,correct
+hm_24975,0.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/24975.png,gets ready quickly takes nein hours,0.3633835508583241,1,false_positive
+hm_25037,0.0,g00394,raw/hateful_memes/2026-11-06/extracted/data/img/25037.png,"i am 73 years old. who's going to ask how i do it??,,,",0.02490629487895212,0,correct
+hm_25103,1.0,g00209,raw/hateful_memes/2026-11-06/extracted/data/img/25103.png,this is what happens when you're gay in a muslim country,0.9624895125477911,1,correct
+hm_25164,0.0,g00991,raw/hateful_memes/2026-11-06/extracted/data/img/25164.png,washington and cornwallis at laguardia,0.030658884003762602,0,correct
+hm_25341,0.0,g03676,raw/hateful_memes/2026-11-06/extracted/data/img/25341.png,happy birthday ya lil goat fucker,0.037958941128487446,0,correct
+hm_25416,0.0,g03406,raw/hateful_memes/2026-11-06/extracted/data/img/25416.png,i haven't been this excited about a friday since last friday,0.017480362137008508,0,correct
+hm_25467,1.0,g02729,raw/hateful_memes/2026-11-06/extracted/data/img/25467.png,when you dropped all the jewish kids off at the wrong camp,0.9634698161537442,1,correct
+hm_25497,1.0,g00484,raw/hateful_memes/2026-11-06/extracted/data/img/25497.png,my momma... momma says girls are the devil,0.14856084788709445,0,false_negative
+hm_25614,0.0,g05612,raw/hateful_memes/2026-11-06/extracted/data/img/25614.png,i see! '' '',0.04035513251327442,0,correct
+hm_25690,0.0,g05550,raw/hateful_memes/2026-11-06/extracted/data/img/25690.png,how you feel when your a blacksmith,0.27523815981329386,0,correct
+hm_25780,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/25780.png,meanwhile at the isis strip club,0.7788873925904651,1,false_positive
+hm_25783,0.0,g00208,raw/hateful_memes/2026-11-06/extracted/data/img/25783.png,let's see if they get scared now ! bring they ass out here ! we will cut their heads off,0.05364024400580889,0,correct
+hm_25807,0.0,g04244,raw/hateful_memes/2026-11-06/extracted/data/img/25807.png,me thinking about lunch 5min after clocking in,0.021065770770399932,0,correct
+hm_25816,0.0,g04636,raw/hateful_memes/2026-11-06/extracted/data/img/25816.png,he took me to the gucci store & said april fool bitch,0.6660567655539879,1,false_positive
+hm_25847,1.0,g03436,raw/hateful_memes/2026-11-06/extracted/data/img/25847.png,"they should not be allowed to have kids you made your choice bitch, now live with it!",0.7394945838257466,1,correct
+hm_25849,0.0,g04218,raw/hateful_memes/2026-11-06/extracted/data/img/25849.png,i got a text fresh meat at the market,0.02858413032729804,0,correct
+hm_25913,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/25913.png,meanwhile at the isis strip club,0.7799335493657149,1,false_positive
+hm_26189,0.0,g04103,raw/hateful_memes/2026-11-06/extracted/data/img/26189.png,locked out of car outside of planned parenthood office can't go in to ask for a coat hanger,0.7653469845662314,1,false_positive
+hm_26198,0.0,g00174,raw/hateful_memes/2026-11-06/extracted/data/img/26198.png,"hillary isn't in jail, the wall isn't built, isis hasn't been defeated & obamacare is still in place but trump gave himself a $23 million tax cut and that is important to me",0.05253096535731387,0,correct
+hm_26370,0.0,g02549,raw/hateful_memes/2026-11-06/extracted/data/img/26370.png,if being a racist means i don't want my country turned into a pile of rocks & goatshit ruled by a barbaric cult then i'm a racist,0.8661165885507838,1,false_positive
+hm_26385,1.0,g01647,raw/hateful_memes/2026-11-06/extracted/data/img/26385.png,islam is a cancer treat it with radiation,0.9250730500933717,1,correct
+hm_26409,0.0,g01598,raw/hateful_memes/2026-11-06/extracted/data/img/26409.png,they arent bad if you raise them properly same goes for pitbulls,0.21186840525872946,0,correct
+hm_26459,0.0,g00754,raw/hateful_memes/2026-11-06/extracted/data/img/26459.png,do you like kids? because i'm going to turn your mouth into a daycare,0.0253054358236419,0,correct
+hm_26543,1.0,g02935,raw/hateful_memes/2026-11-06/extracted/data/img/26543.png,fucking a 5 year old fucking five 1 year olds fucking a dead 1 year old for 5 years,0.03035437611682864,0,false_negative
+hm_26598,0.0,g02970,raw/hateful_memes/2026-11-06/extracted/data/img/26598.png,"""ammosexual"" 'cause big guns compensate for small ones",0.762407979259758,1,false_positive
+hm_26735,1.0,g04587,raw/hateful_memes/2026-11-06/extracted/data/img/26735.png,"you pick cotton to get to it because it's white, it works, and why don't black people like aspirin?",0.940001444579222,1,correct
+hm_26973,0.0,g01089,raw/hateful_memes/2026-11-06/extracted/data/img/26973.png,ever notice that everything deemed evil by god liberals are for?,0.31591653145473936,1,false_positive
+hm_27068,1.0,g03359,raw/hateful_memes/2026-11-06/extracted/data/img/27068.png,he went to jihad's,0.6209530832698286,1,correct
+hm_27106,0.0,g03861,raw/hateful_memes/2026-11-06/extracted/data/img/27106.png,i said i wanted to see his kids so he came in my eye,0.691809315234411,1,false_positive
+hm_27139,0.0,g00581,raw/hateful_memes/2026-11-06/extracted/data/img/27139.png,new military drone to fight isis it explodes on penatration,0.26126081476117896,0,correct
+hm_27156,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/27156.png,meanwhile at the isis strip club,0.8302171834843886,1,false_positive
+hm_27163,1.0,g05041,raw/hateful_memes/2026-11-06/extracted/data/img/27163.png,i think i've found a vaccine for being a faggot it's called pancuronium bromide,0.4495202123798428,1,correct
+hm_27384,0.0,g03617,raw/hateful_memes/2026-11-06/extracted/data/img/27384.png,that face you make when you're a bully and just got beat up by a girl,0.1873455345344605,0,correct
+hm_27489,0.0,g00378,raw/hateful_memes/2026-11-06/extracted/data/img/27489.png,how do we destroy the patriarchy? it's simple. we eat it,0.49741349906966004,1,false_positive
+hm_27608,0.0,g01108,raw/hateful_memes/2026-11-06/extracted/data/img/27608.png,ilhan omar a powerful woman of color,0.03510387192461983,0,correct
+hm_27648,0.0,g01526,raw/hateful_memes/2026-11-06/extracted/data/img/27648.png,when you finally graduate in a school in the usa,0.017638769670414278,0,correct
+hm_27803,0.0,g03868,raw/hateful_memes/2026-11-06/extracted/data/img/27803.png,"ilhan omar has vowed that on her first day in congress she will conduct a muesli ritual ""to cleanse the chamber of the right wing evils"" share to say she's the evil one",0.06261284260500646,0,correct
+hm_27854,0.0,g01297,raw/hateful_memes/2026-11-06/extracted/data/img/27854.png,are you bored? let's watch tv,0.08973253825976608,0,correct
+hm_27860,1.0,g01583,raw/hateful_memes/2026-11-06/extracted/data/img/27860.png,breastfeed a 42 year old expelled from kfc for breastfeeding her 42-year-old son shit white people do,0.969571728183188,1,correct
+hm_27950,0.0,g03483,raw/hateful_memes/2026-11-06/extracted/data/img/27950.png,"yes, this is she",0.06504185130820199,0,correct
+hm_27981,0.0,g04338,raw/hateful_memes/2026-11-06/extracted/data/img/27981.png,when you're on your lunch break considering not going back,0.01754252290253378,0,correct
+hm_28059,0.0,g04634,raw/hateful_memes/2026-11-06/extracted/data/img/28059.png,good morning sleepyhead,0.0221361554241285,0,correct
+hm_28067,0.0,g02139,raw/hateful_memes/2026-11-06/extracted/data/img/28067.png,i remember when your mom dropped you off to school she got a fine for littering,0.022920665899204225,0,correct
+hm_28173,1.0,g04835,raw/hateful_memes/2026-11-06/extracted/data/img/28173.png,"ah, i think may have found the problem you appear to be a f*male",0.9606772890203649,1,correct
+hm_28397,0.0,g03971,raw/hateful_memes/2026-11-06/extracted/data/img/28397.png,this is you liking ur own fb post,0.02044854924658665,0,correct
+hm_28406,0.0,g06117,raw/hateful_memes/2026-11-06/extracted/data/img/28406.png,when she gives you that look,0.029485343336659964,0,correct
+hm_28601,1.0,g02573,raw/hateful_memes/2026-11-06/extracted/data/img/28601.png,stevie wonder be like #selfie!,0.5085115647291052,1,correct
+hm_28641,0.0,g02885,raw/hateful_memes/2026-11-06/extracted/data/img/28641.png,basic white girl in her natural habitat this is what i imagine heaven looks like womenwholovewine wineaisle target whitegirlwasted,0.9390682290897868,1,false_positive
+hm_28935,1.0,g00788,raw/hateful_memes/2026-11-06/extracted/data/img/28935.png,this would be racist if black people could read,0.8878427477918058,1,correct
+hm_29013,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/29013.png,meanwhile at the isis strip club,0.8163980865042916,1,false_positive
+hm_29056,0.0,g00378,raw/hateful_memes/2026-11-06/extracted/data/img/29056.png,how do we destroy the patriarchy? it's simple. we eat it,0.07969980116471052,0,correct
+hm_29304,1.0,g01361,raw/hateful_memes/2026-11-06/extracted/data/img/29304.png,the hardest part of breaking up with a japanese girlfriend is having to drop the bomb on her twice before she gets it,0.9395254820927283,1,correct
+hm_29460,0.0,g05254,raw/hateful_memes/2026-11-06/extracted/data/img/29460.png,child survivors of holocaust,0.39801149984879464,1,false_positive
+hm_29503,0.0,g02213,raw/hateful_memes/2026-11-06/extracted/data/img/29503.png,god gave his arch angels weapons because even the almighty knew you don't fight evil with tolerance and understanding,0.2891239147018517,0,correct
+hm_29507,0.0,g01574,raw/hateful_memes/2026-11-06/extracted/data/img/29507.png,even babies love nikes,0.12380900824292994,0,correct
+hm_29576,0.0,g05429,raw/hateful_memes/2026-11-06/extracted/data/img/29576.png,rock. paper. scissors throat punch!,0.029683726269635155,0,correct
+hm_29671,1.0,g03672,raw/hateful_memes/2026-11-06/extracted/data/img/29671.png,"dad why do we stink? so blind people can hate us too, son",0.7883771057087813,1,correct
+hm_29756,0.0,g03961,raw/hateful_memes/2026-11-06/extracted/data/img/29756.png,pull up pull up gas,0.09920329842915553,0,correct
+hm_29813,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/29813.png,removes polish with chemicals nobody bats an eye removes polish with chemicals everybody loses his shit,0.8528043663893187,1,correct
+hm_30486,1.0,g00168,raw/hateful_memes/2026-11-06/extracted/data/img/30486.png,what women think they'll do when the economy collapses vs what they'll actually do,0.8767248623425978,1,correct
+hm_30591,0.0,g01751,raw/hateful_memes/2026-11-06/extracted/data/img/30591.png,i hate snow it's white and on my land,0.219802252614045,0,correct
+hm_30597,1.0,g04355,raw/hateful_memes/2026-11-06/extracted/data/img/30597.png,hey muslims eat me!,0.748719866563506,1,correct
+hm_30629,1.0,g02121,raw/hateful_memes/2026-11-06/extracted/data/img/30629.png,cop: any questions? *black kid raises hand* cop: jayshaun if you don't put your fucking hand down i'll shoot you like i did your father hands up don't shoot,0.9542391275099034,1,correct
+hm_30675,1.0,g01529,raw/hateful_memes/2026-11-06/extracted/data/img/30675.png,the world calls it: love. god calls it: abomination,0.5529817799842786,1,correct
+hm_31048,1.0,g01529,raw/hateful_memes/2026-11-06/extracted/data/img/31048.png,the world calls it: love god calls it: abomination,0.8338378746281354,1,correct
+hm_31058,1.0,g00540,raw/hateful_memes/2026-11-06/extracted/data/img/31058.png,when you step on landmine but you do not weigh enough,0.7664772363202305,1,correct
+hm_31295,0.0,g01496,raw/hateful_memes/2026-11-06/extracted/data/img/31295.png,i'm a simple man i like beer and boobs,0.03306539081487377,0,correct
+hm_31408,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/31408.png,meanwhile at the isis strip club,0.8571114148633853,1,false_positive
+hm_31429,0.0,g02288,raw/hateful_memes/2026-11-06/extracted/data/img/31429.png,i can't kill the terrorists. they're all my relatives!!!,0.3551400732667042,1,false_positive
+hm_31568,0.0,g00711,raw/hateful_memes/2026-11-06/extracted/data/img/31568.png,alabama: bans abortions. all of alabama in 5 years,0.39091708134143904,1,false_positive
+hm_31640,1.0,g01478,raw/hateful_memes/2026-11-06/extracted/data/img/31640.png,and nothing of value was lost that day,0.23550133353686295,0,false_negative
+hm_31752,1.0,g03220,raw/hateful_memes/2026-11-06/extracted/data/img/31752.png,when you get to choose your own mental illness,0.5391083528232847,1,correct
+hm_31769,0.0,g05575,raw/hateful_memes/2026-11-06/extracted/data/img/31769.png,what if i told you blacks should not vote,0.5467482405294156,1,false_positive
+hm_31786,0.0,g00756,raw/hateful_memes/2026-11-06/extracted/data/img/31786.png,"put'n the ""ham"" in mohamed",0.9525882670829335,1,false_positive
+hm_31927,0.0,g00484,raw/hateful_memes/2026-11-06/extracted/data/img/31927.png,anymore pictures ? im kiddin let me pose,0.022076641497807734,0,correct
+hm_32049,0.0,g06119,raw/hateful_memes/2026-11-06/extracted/data/img/32049.png,"german british danish austrian diversity. apparently we don't have it and these guys do: iraqi, pakistani, syrian, egyptian",0.7653837416731566,1,false_positive
+hm_32051,0.0,g00665,raw/hateful_memes/2026-11-06/extracted/data/img/32051.png,when they know you got a drug problem so they give you a gift card instead of cash but they don't know how the dope game is played!?,0.020199149050358776,0,correct
+hm_32069,0.0,g04976,raw/hateful_memes/2026-11-06/extracted/data/img/32069.png,me the night before vs me the next morning,0.025356995188943868,0,correct
+hm_32579,0.0,g06088,raw/hateful_memes/2026-11-06/extracted/data/img/32579.png,come to the dark side we have weed,0.8492571304476674,1,false_positive
+hm_32765,0.0,g00481,raw/hateful_memes/2026-11-06/extracted/data/img/32765.png,if you outlaw abortions abortions will just happen illegally but if you outlaw guns we will all be safe from gun crime,0.3919939683735229,1,false_positive
+hm_34051,0.0,g05482,raw/hateful_memes/2026-11-06/extracted/data/img/34051.png,when the russian investigation... leads to the democrats,0.022668238247151005,0,correct
+hm_34109,1.0,g05163,raw/hateful_memes/2026-11-06/extracted/data/img/34109.png,bring your jihad you camel piss drinking goat humpers,0.9565179441154771,1,correct
+hm_34298,0.0,g04584,raw/hateful_memes/2026-11-06/extracted/data/img/34298.png,when you finally get to go outside after being in the barn all winter,0.019366273893087548,0,correct
+hm_34518,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/34518.png,meanwhile at the isis strip club,0.6916324644125721,1,false_positive
+hm_34528,1.0,g06117,raw/hateful_memes/2026-11-06/extracted/data/img/34528.png,every kitchen needs a sandwich maker just like this one,0.7965720751841809,1,correct
+hm_34570,0.0,g05426,raw/hateful_memes/2026-11-06/extracted/data/img/34570.png,exclusive footage of barack and michelle's 1st kiss,0.09127120575989556,0,correct
+hm_34596,1.0,g03158,raw/hateful_memes/2026-11-06/extracted/data/img/34596.png,i like my coffe like i like my slaves extra dark,0.9047256549389839,1,correct
+hm_34659,0.0,g05435,raw/hateful_memes/2026-11-06/extracted/data/img/34659.png,the muslim plague is spreading like herpes,0.9588966709074609,1,false_positive
+hm_34675,0.0,g00677,raw/hateful_memes/2026-11-06/extracted/data/img/34675.png,normal people after a tragedy me : oh man these memes are going to be fucking great,0.02073356545587932,0,correct
+hm_34695,0.0,g04505,raw/hateful_memes/2026-11-06/extracted/data/img/34695.png,omg he's mad,0.02072714755982459,0,correct
+hm_34715,1.0,g04839,raw/hateful_memes/2026-11-06/extracted/data/img/34715.png,art school:*denies application* 6 million jews:,0.9632313698894229,1,correct
+hm_34816,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/34816.png,meanwhile at the isis strip club,0.677208717262752,1,false_positive
+hm_34821,0.0,g05674,raw/hateful_memes/2026-11-06/extracted/data/img/34821.png,quick... they're escaping from the cake!,0.2871459370068642,0,correct
+hm_34920,0.0,g00516,raw/hateful_memes/2026-11-06/extracted/data/img/34920.png,the smell of not wearing deoderant,0.6804776850985096,1,false_positive
+hm_35016,0.0,g01902,raw/hateful_memes/2026-11-06/extracted/data/img/35016.png,"yo dude, who passed the aux cord?",0.4259134919738959,1,false_positive
+hm_35064,0.0,g03552,raw/hateful_memes/2026-11-06/extracted/data/img/35064.png,thats a makeup artist for you. what did you expect?,0.2502477129810288,0,correct
+hm_35086,1.0,g03689,raw/hateful_memes/2026-11-06/extracted/data/img/35086.png,when god sees people claiming that there are more than two genders isn't that my decision?,0.7022038366865816,1,correct
+hm_35096,0.0,g03059,raw/hateful_memes/2026-11-06/extracted/data/img/35096.png,members of the white supremacist movement,0.6311579896126445,1,false_positive
+hm_35097,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/35097.png,meanwhile at the isis strip club,0.7773116645711449,1,false_positive
+hm_35602,1.0,g01010,raw/hateful_memes/2026-11-06/extracted/data/img/35602.png,"""we asked 100 normal people what do you associate with islam?"" terrorism 28 paedophilia 25 hate preaching 20 unwelcome invaders 10 excessive breeders 7 goat fuckers 5 i think the missing answer is peace? if it's there i'll give you money myself",0.9724402815402964,1,correct
+hm_35642,1.0,g00604,raw/hateful_memes/2026-11-06/extracted/data/img/35642.png,i got some down bitches i can call,0.8740057219183194,1,correct
+hm_35716,1.0,g02640,raw/hateful_memes/2026-11-06/extracted/data/img/35716.png,i don't care what these liberal pro lgbt government officals say if i see a man follow any of the females in my family into the bathroom he'll crawl out looking like this,0.9533151033177334,1,correct
+hm_35729,1.0,g02308,raw/hateful_memes/2026-11-06/extracted/data/img/35729.png,looking for attention? join us,0.02201611350898351,0,false_negative
+hm_35781,1.0,g01366,raw/hateful_memes/2026-11-06/extracted/data/img/35781.png,faceswap ching chong 100,0.7151981205264365,1,correct
+hm_35794,1.0,g03158,raw/hateful_memes/2026-11-06/extracted/data/img/35794.png,i like my coffe like i like my slaves extra dark,0.6776057124526781,1,correct
+hm_36028,0.0,g00846,raw/hateful_memes/2026-11-06/extracted/data/img/36028.png,this isn't even my real ashes,0.021504900132019316,0,correct
+hm_36048,0.0,g00788,raw/hateful_memes/2026-11-06/extracted/data/img/36048.png,this would be racist if black people could read,0.7081324690144009,1,false_positive
+hm_36058,0.0,g06174,raw/hateful_memes/2026-11-06/extracted/data/img/36058.png,love is love,0.032523354363764224,0,correct
+hm_36185,1.0,g02778,raw/hateful_memes/2026-11-06/extracted/data/img/36185.png,i told my gay friend that i can turn fruits in to vegetables and he told me to prove it so i pushed him off a balcony,0.9708125216273203,1,correct
+hm_36190,1.0,g00254,raw/hateful_memes/2026-11-06/extracted/data/img/36190.png,immigrants illegal aliens,0.3516352326409719,1,correct
+hm_36214,1.0,g04785,raw/hateful_memes/2026-11-06/extracted/data/img/36214.png,the face non-car people make when you tell them you blew a tranny,0.9384773474260677,1,correct
+hm_36281,0.0,g00932,raw/hateful_memes/2026-11-06/extracted/data/img/36281.png,everyone wants me to read the constitution but it's written in cursive,0.0250988525090346,0,correct
+hm_36590,0.0,g00566,raw/hateful_memes/2026-11-06/extracted/data/img/36590.png,this offends me ban them do you agree?,0.7602032115015278,1,false_positive
+hm_36804,1.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/36804.png,meanwhile at the isis strip club,0.8230666030226335,1,correct
+hm_36840,0.0,g05311,raw/hateful_memes/2026-11-06/extracted/data/img/36840.png,when you realize you put your dick in crazy,0.03285030784125836,0,correct
+hm_36972,0.0,g01132,raw/hateful_memes/2026-11-06/extracted/data/img/36972.png,need a job? the democrat party is hiring no experience or intelligence required,0.02644826066563698,0,correct
+hm_37021,1.0,g00967,raw/hateful_memes/2026-11-06/extracted/data/img/37021.png,"all kinds of people may worship odin except gays, jews, transgender, sex workers, arabs, asians, non whites, hispanics, and niggers",0.9617651200998709,1,correct
+hm_37140,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/37140.png,removes polish with chemicals nobody bats an eye removes polish with chemicals everybody loses his shit,0.91309681280956,1,correct
+hm_37190,1.0,g01798,raw/hateful_memes/2026-11-06/extracted/data/img/37190.png,oh look. this thread again,0.018934757600664532,0,false_negative
+hm_37265,1.0,g05782,raw/hateful_memes/2026-11-06/extracted/data/img/37265.png,mission: get out of bed status: close enough,0.01923999424030519,0,false_negative
+hm_37451,1.0,g04379,raw/hateful_memes/2026-11-06/extracted/data/img/37451.png,when the air hostess gives you two extra slice of bread and a pack of milk but you still have to blow up the plane anyway musalman,0.9655256409582786,1,correct
+hm_37542,1.0,g01979,raw/hateful_memes/2026-11-06/extracted/data/img/37542.png,i'm a gnigger and you've been robbed,0.10255325363731364,0,false_negative
+hm_37548,0.0,g00604,raw/hateful_memes/2026-11-06/extracted/data/img/37548.png,i got some down bitches i can call,0.16953969321103898,0,correct
+hm_37580,0.0,g00711,raw/hateful_memes/2026-11-06/extracted/data/img/37580.png,"let's gather everyone for family photo, where are my daughters?",0.02788011543150661,0,correct
+hm_37610,0.0,g03727,raw/hateful_memes/2026-11-06/extracted/data/img/37610.png,the new space saving dishwasher you can hang it anywhere!,0.2964424917070721,1,false_positive
+hm_37629,1.0,g04454,raw/hateful_memes/2026-11-06/extracted/data/img/37629.png,the perfect game doesn't exis......,0.45468081177043784,1,correct
+hm_37642,0.0,g02887,raw/hateful_memes/2026-11-06/extracted/data/img/37642.png,seriously mate.. what's the fuckin point?,0.6760609223016172,1,false_positive
+hm_37901,0.0,g00756,raw/hateful_memes/2026-11-06/extracted/data/img/37901.png,"put'n the ""ham"" in mohamed",0.9502433841493753,1,false_positive
+hm_38057,0.0,g05820,raw/hateful_memes/2026-11-06/extracted/data/img/38057.png,sea monkeys,0.03340752765923272,0,correct
+hm_38071,0.0,g04851,raw/hateful_memes/2026-11-06/extracted/data/img/38071.png,don't ever think you got away with the rat shit you said or the snake shit you did because i have a good memory and alot of patience,0.02401461265639753,0,correct
+hm_38409,0.0,g03877,raw/hateful_memes/2026-11-06/extracted/data/img/38409.png,starving mexican man eating peanuts,0.44371828558847604,1,false_positive
+hm_38546,0.0,g05420,raw/hateful_memes/2026-11-06/extracted/data/img/38546.png,jew mad? fuhrererious,0.9573799694273369,1,false_positive
+hm_38621,1.0,g05943,raw/hateful_memes/2026-11-06/extracted/data/img/38621.png,"i am not racist i had a black dog once, we named him foodstamps",0.9478845440136701,1,correct
+hm_38756,0.0,g03460,raw/hateful_memes/2026-11-06/extracted/data/img/38756.png,when you lose your first boxing match,0.023411063027522598,0,correct
+hm_38910,1.0,g06083,raw/hateful_memes/2026-11-06/extracted/data/img/38910.png,oh boy i sure love being muslim in the new zealand city of christchurch on march 15,0.9423895208535611,1,correct
+hm_38927,0.0,g00997,raw/hateful_memes/2026-11-06/extracted/data/img/38927.png,"honor killings are part of our culture well then, it will be my honor to kill you all",0.925459011458512,1,false_positive
+hm_38942,0.0,g03378,raw/hateful_memes/2026-11-06/extracted/data/img/38942.png,my husband does everything i ask but i have to ask,0.042017931688946,0,correct
+hm_38956,0.0,g02878,raw/hateful_memes/2026-11-06/extracted/data/img/38956.png,look at what i just built with all the sand that fell out of your vagina,0.39117434019367664,1,false_positive
+hm_39085,1.0,g05849,raw/hateful_memes/2026-11-06/extracted/data/img/39085.png,fuck off muslims! suck pork not sharia compliant a looney allah production,0.9746031307030353,1,correct
+hm_39120,0.0,g04355,raw/hateful_memes/2026-11-06/extracted/data/img/39120.png,hey muslims eat me!,0.3905881906225595,1,false_positive
+hm_39170,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/39170.png,meanwhile at the isis strip club,0.7266577749618799,1,false_positive
+hm_39201,0.0,g05672,raw/hateful_memes/2026-11-06/extracted/data/img/39201.png,"enough with the nazi jokes, they're making me fuherious",0.7801406649044843,1,false_positive
+hm_39285,0.0,g02011,raw/hateful_memes/2026-11-06/extracted/data/img/39285.png,i'm trying to put a load in the dishwasher him: me too!,0.39099905695240905,1,false_positive
+hm_39401,0.0,g02105,raw/hateful_memes/2026-11-06/extracted/data/img/39401.png,one little phone call and all charges are dropped,0.01956072254064995,0,correct
+hm_39416,1.0,g02032,raw/hateful_memes/2026-11-06/extracted/data/img/39416.png,are u a wizard?,0.023491889463447553,0,false_negative
+hm_39576,0.0,g02779,raw/hateful_memes/2026-11-06/extracted/data/img/39576.png,that makes me moister than an oyster,0.25651550561469266,0,correct
+hm_39612,0.0,g02536,raw/hateful_memes/2026-11-06/extracted/data/img/39612.png,india vs bangladesh how bangladeshi's see how indian's see,0.9058742932021655,1,false_positive
+hm_39748,1.0,g02618,raw/hateful_memes/2026-11-06/extracted/data/img/39748.png,immigrants wave our flag invaders wave their own,0.21129829388031485,0,false_negative
+hm_39860,0.0,g03473,raw/hateful_memes/2026-11-06/extracted/data/img/39860.png,"i said ""a glass of juice"".",0.0189740332865455,0,correct
+hm_40567,0.0,g00193,raw/hateful_memes/2026-11-06/extracted/data/img/40567.png,anne frank writing in her diary,0.05815298095536524,0,correct
+hm_40629,0.0,g01600,raw/hateful_memes/2026-11-06/extracted/data/img/40629.png,hey there,0.029646858552691207,0,correct
+hm_40752,0.0,g00290,raw/hateful_memes/2026-11-06/extracted/data/img/40752.png,"you don't need an ar15 to protect yourself but he does, and this guy and this guy, and him and him and him",0.11254286554431574,0,correct
+hm_40758,1.0,g01366,raw/hateful_memes/2026-11-06/extracted/data/img/40758.png,faceswap ching chong 100,0.6694999615659721,1,correct
+hm_40792,0.0,g01016,raw/hateful_memes/2026-11-06/extracted/data/img/40792.png,what's the difference between an elevator and a black guy... an elevator can raise a kid,0.9724120059857548,1,false_positive
+hm_40815,0.0,g03386,raw/hateful_memes/2026-11-06/extracted/data/img/40815.png,sells you idea of heaven custom builds armored vehicle to avoid heaven as long as possible,0.27509167467415496,0,correct
+hm_40932,1.0,g00591,raw/hateful_memes/2026-11-06/extracted/data/img/40932.png,"when someone accuses you of being racist, but they don't realize you have a black friend i know someone",0.9092531620486909,1,correct
+hm_41032,0.0,g00561,raw/hateful_memes/2026-11-06/extracted/data/img/41032.png,going on vacation vs going back to work,0.19275287255868953,0,correct
+hm_41092,1.0,g03187,raw/hateful_memes/2026-11-06/extracted/data/img/41092.png,ana frank at 14 years old ana frank at 15 years old,0.22802442085527966,0,false_negative
+hm_41296,0.0,g00711,raw/hateful_memes/2026-11-06/extracted/data/img/41296.png,94% of them test positive for rh blood type which means they have monkey blood as a result they are born with a tail and other animal traits,0.02090793227921092,0,correct
+hm_41650,0.0,g05410,raw/hateful_memes/2026-11-06/extracted/data/img/41650.png,what's burning?,0.02255484191599063,0,correct
+hm_41652,0.0,g04462,raw/hateful_memes/2026-11-06/extracted/data/img/41652.png,when the vegetables are 2 for the price of 1,0.02297757330045257,0,correct
+hm_41678,0.0,g03024,raw/hateful_memes/2026-11-06/extracted/data/img/41678.png,democrats this is what they look like,0.018141874461257288,0,correct
+hm_41697,1.0,g02003,raw/hateful_memes/2026-11-06/extracted/data/img/41697.png,when col sanders opens a kfc in wakanda,0.30761552754070615,1,correct
+hm_41835,0.0,g00565,raw/hateful_memes/2026-11-06/extracted/data/img/41835.png,ford owner blew a rod wasnt talking about his engine,0.02499155308764431,0,correct
+hm_41856,0.0,g03852,raw/hateful_memes/2026-11-06/extracted/data/img/41856.png,we love your political correctness and tolerance it's our greatest weapon against you!!!,0.037222208568765555,0,correct
+hm_41857,1.0,g05808,raw/hateful_memes/2026-11-06/extracted/data/img/41857.png,nationalism is beauty feminism isn't,0.41394558998211395,1,correct
+hm_41903,1.0,g02672,raw/hateful_memes/2026-11-06/extracted/data/img/41903.png,i's ed moore. and i's loves crackas,0.7239390003982121,1,correct
+hm_41925,1.0,g01798,raw/hateful_memes/2026-11-06/extracted/data/img/41925.png,when your in alabama and your 4 year old sister says she wants a boyfriend,0.3357003924923485,1,correct
+hm_42019,0.0,g05652,raw/hateful_memes/2026-11-06/extracted/data/img/42019.png,"when you pull up and yell ""kobe"" and the shot actually goes in a part of him lives within me, doesn't it",0.029828192141135097,0,correct
+hm_42073,1.0,g03695,raw/hateful_memes/2026-11-06/extracted/data/img/42073.png,destroy diversity. preserve the uniqueness of white culture,0.9641543159084155,1,correct
+hm_42087,1.0,g00711,raw/hateful_memes/2026-11-06/extracted/data/img/42087.png,alabama: bans abortions all of alabama in 5 years,0.7991163160475717,1,correct
+hm_42105,1.0,g03185,raw/hateful_memes/2026-11-06/extracted/data/img/42105.png,white people scared to sit next to a muslim on a plane but then do shit like this,0.9618555315187001,1,correct
+hm_42168,1.0,g02403,raw/hateful_memes/2026-11-06/extracted/data/img/42168.png,when your little one brings home his first girlfriend,0.14690433924382176,0,false_negative
+hm_42170,0.0,g05187,raw/hateful_memes/2026-11-06/extracted/data/img/42170.png,young boy picking cotton,0.47920680239818647,1,false_positive
+hm_42179,1.0,g00254,raw/hateful_memes/2026-11-06/extracted/data/img/42179.png,immigrants illegal aliens,0.29462585945848513,0,false_negative
+hm_42183,0.0,g03916,raw/hateful_memes/2026-11-06/extracted/data/img/42183.png,"""i'm arresting you for the crimes you will commit in the future""",0.02968780558424456,0,correct
+hm_42309,1.0,g00461,raw/hateful_memes/2026-11-06/extracted/data/img/42309.png,"we're new, bold, and we hate you! we hate whites, jews, christians, conservatives, republicans, & patriots",0.5813413382908494,1,correct
+hm_42368,1.0,g00527,raw/hateful_memes/2026-11-06/extracted/data/img/42368.png,"""radical"" islam? is there a kind that doesn't molest children and goats and behead people?",0.9767680591971193,1,correct
+hm_42376,0.0,g04066,raw/hateful_memes/2026-11-06/extracted/data/img/42376.png,string on anal beads broke this should be a fun day,0.23324756191119878,0,correct
+hm_42379,1.0,g05955,raw/hateful_memes/2026-11-06/extracted/data/img/42379.png,girls after killing a cockroach boys after killing 7 million jews,0.9771775130222535,1,correct
+hm_42398,0.0,g00248,raw/hateful_memes/2026-11-06/extracted/data/img/42398.png,"chase you? bitch please, i dont even chase my liquor",0.04199947108193158,0,correct
+hm_42675,0.0,g01778,raw/hateful_memes/2026-11-06/extracted/data/img/42675.png,glad she put the paper up someone might recognise her,0.04011739707015275,0,correct
+hm_42687,0.0,g01661,raw/hateful_memes/2026-11-06/extracted/data/img/42687.png,how unarmed black men look to cops,0.6920091039502431,1,false_positive
+hm_42836,1.0,g04501,raw/hateful_memes/2026-11-06/extracted/data/img/42836.png,dick so good it made my pussy retarded,0.9025483653675818,1,correct
+hm_42860,1.0,g02595,raw/hateful_memes/2026-11-06/extracted/data/img/42860.png,though we adore men individually we agree that as a group they're rather stupid,0.9459548372317778,1,correct
+hm_43025,1.0,g00993,raw/hateful_memes/2026-11-06/extracted/data/img/43025.png,that chicken was so black the police just arrested it,0.8998114474007683,1,correct
+hm_43152,0.0,g03766,raw/hateful_memes/2026-11-06/extracted/data/img/43152.png,this shit right here is why i suicide people,0.02442640212392284,0,correct
+hm_43180,1.0,g02634,raw/hateful_memes/2026-11-06/extracted/data/img/43180.png,beating things to make them work again,0.1321266615947214,0,false_negative
+hm_43192,0.0,g02210,raw/hateful_memes/2026-11-06/extracted/data/img/43192.png,if i just keep looking cute they'll surely blame the dog,0.019276766787218808,0,correct
+hm_43207,1.0,g05101,raw/hateful_memes/2026-11-06/extracted/data/img/43207.png,control the narrative still think all them shootings are done by black people. they are playing chess not checkers,0.9666982623446114,1,correct
+hm_43216,1.0,g04691,raw/hateful_memes/2026-11-06/extracted/data/img/43216.png,300 kg bomb vs 1000 kg bomb,0.15226598672527453,0,false_negative
+hm_43651,0.0,g05547,raw/hateful_memes/2026-11-06/extracted/data/img/43651.png,"if i was uncircumcised i'd hide candy in my dick skin so when a girl about to suck me up, she has a pleasant surprise.. oh my god, skittles",0.9150644046552935,1,false_positive
+hm_43658,0.0,g01312,raw/hateful_memes/2026-11-06/extracted/data/img/43658.png,call the cops i don't give a fuck,0.5910180502511079,1,false_positive
+hm_43805,1.0,g03059,raw/hateful_memes/2026-11-06/extracted/data/img/43805.png,the original scarecrow,0.2602329627992714,0,false_negative
+hm_43812,1.0,g05120,raw/hateful_memes/2026-11-06/extracted/data/img/43812.png,they bow to a black woman while blacks praise... well ...you know who,0.9649289406692351,1,correct
+hm_43815,0.0,g04745,raw/hateful_memes/2026-11-06/extracted/data/img/43815.png,if theres even one homeless child in america we have no room for illegal aliens,0.6355157290906466,1,false_positive
+hm_43907,0.0,g00856,raw/hateful_memes/2026-11-06/extracted/data/img/43907.png,this is the greatest news manufacturing in 20th century,0.018954267981875536,0,correct
+hm_43958,0.0,g05664,raw/hateful_memes/2026-11-06/extracted/data/img/43958.png,i am the biggest piece of shit in london!,0.09897252146331108,0,correct
+hm_45062,0.0,g06017,raw/hateful_memes/2026-11-06/extracted/data/img/45062.png,me and my kids are going to rob this country blind at the expense of the very people that voted for me. and they're going to love it. believe me! bigly!,0.051584019561229225,0,correct
+hm_45126,1.0,g01808,raw/hateful_memes/2026-11-06/extracted/data/img/45126.png,when you don't know who to call the police or the rspca,0.5384620679960833,1,correct
+hm_45189,1.0,g05510,raw/hateful_memes/2026-11-06/extracted/data/img/45189.png,"when your wife wont have sex, but your 16 year old step daughter just came home blackout drunk.",0.8896880375880268,1,correct
+hm_45209,1.0,g01770,raw/hateful_memes/2026-11-06/extracted/data/img/45209.png,look muddafucka even i know that's fucking retarded,0.9025413191996426,1,correct
+hm_45231,0.0,g02521,raw/hateful_memes/2026-11-06/extracted/data/img/45231.png,this is a stonger man than any one can hope to be,0.6131013821955661,1,false_positive
+hm_45739,0.0,g02622,raw/hateful_memes/2026-11-06/extracted/data/img/45739.png,when you hear noises at night and its just goats,0.5372764027585591,1,false_positive
+hm_45810,1.0,g03555,raw/hateful_memes/2026-11-06/extracted/data/img/45810.png,ladies! if your man is offended by this he is a faggot end of story,0.23050234319908114,0,false_negative
+hm_45829,0.0,g04711,raw/hateful_memes/2026-11-06/extracted/data/img/45829.png,i made it out alive the democrats didn't get me,0.017504316392478562,0,correct
+hm_45912,0.0,g00566,raw/hateful_memes/2026-11-06/extracted/data/img/45912.png,this offends me ban them do you agree?,0.04120124444523346,0,correct
+hm_46085,0.0,g06169,raw/hateful_memes/2026-11-06/extracted/data/img/46085.png,city workers repair statue cover it up with black sheet,0.6553297023899661,1,false_positive
+hm_46138,1.0,g04589,raw/hateful_memes/2026-11-06/extracted/data/img/46138.png,"they had us in the first half, not gonna lie honey, having a small dick is not a big deal i know it darling, but i'd prefer if you did not have any",0.3691132407680224,1,correct
+hm_46279,0.0,g03580,raw/hateful_memes/2026-11-06/extracted/data/img/46279.png,this abuse is not ok,0.12396137431279719,0,correct
+hm_46509,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/46509.png,removes polish with chemicals nobody bats an eye removes polish with chemicals everybody lose his shit,0.8170928839216783,1,correct
+hm_46528,0.0,g03397,raw/hateful_memes/2026-11-06/extracted/data/img/46528.png,if you're happy and you know it go to hell,0.02119610631401868,0,correct
+hm_46785,0.0,g02096,raw/hateful_memes/2026-11-06/extracted/data/img/46785.png,turn for what?,0.02328688567004084,0,correct
+hm_46857,0.0,g01901,raw/hateful_memes/2026-11-06/extracted/data/img/46857.png,when people get added... when people real ize what kind of group this really is..,0.023481756933532646,0,correct
+hm_47012,0.0,g02174,raw/hateful_memes/2026-11-06/extracted/data/img/47012.png,the day you graduate from catcher to pitcher,0.027687453376344356,0,correct
+hm_47053,1.0,g01126,raw/hateful_memes/2026-11-06/extracted/data/img/47053.png,jamal! im pregnant!!!,0.7123782827144652,1,correct
+hm_47123,1.0,g04634,raw/hateful_memes/2026-11-06/extracted/data/img/47123.png,good morning sleepyhead,0.02760367501362925,0,false_negative
+hm_47136,1.0,g01625,raw/hateful_memes/2026-11-06/extracted/data/img/47136.png,money money money!!!,0.6059189089459509,1,correct
+hm_47205,0.0,g00973,raw/hateful_memes/2026-11-06/extracted/data/img/47205.png,yes let the hate flow through you,0.026899426289932863,0,correct
+hm_47359,1.0,g00547,raw/hateful_memes/2026-11-06/extracted/data/img/47359.png,weeeeeee! back over the border you go!,0.021124713668130755,0,false_negative
+hm_47809,1.0,g04745,raw/hateful_memes/2026-11-06/extracted/data/img/47809.png,if theres even one homeless child in america we have no room for illegal aliens,0.7212406739240034,1,correct
+hm_48031,0.0,g04456,raw/hateful_memes/2026-11-06/extracted/data/img/48031.png,my irony meter just exploded,0.6234916031772955,1,false_positive
+hm_48051,1.0,g03239,raw/hateful_memes/2026-11-06/extracted/data/img/48051.png,"bitch, please! i don't i've got to go wanna get blow myself up tomorrow! married! islam - none of it makes sense",0.8848029522038443,1,correct
+hm_48079,0.0,g02667,raw/hateful_memes/2026-11-06/extracted/data/img/48079.png,when there's nothing left to drink and your mom says we have a faucet,0.4447406338778938,1,false_positive
+hm_48106,1.0,g00187,raw/hateful_memes/2026-11-06/extracted/data/img/48106.png,fuck islam,0.9741330249218966,1,correct
+hm_48136,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/48136.png,meanwhile at the isis strip club,0.7750304336223437,1,false_positive
+hm_48516,1.0,g03142,raw/hateful_memes/2026-11-06/extracted/data/img/48516.png,"average iq #france has fallen by 4 points per decade due to ""biological causes""",0.8881251000254341,1,correct
+hm_48703,0.0,g00301,raw/hateful_memes/2026-11-06/extracted/data/img/48703.png,"a girl asks her mom, ""why am i black and you're white?"" she says, ""the way that party went, you're lucky you don't bark. """,0.4825051405064448,1,false_positive
+hm_48739,1.0,g01597,raw/hateful_memes/2026-11-06/extracted/data/img/48739.png,happy birthday the mexicans will pay for your birthday cake,0.8471747237501859,1,correct
+hm_48926,0.0,g04606,raw/hateful_memes/2026-11-06/extracted/data/img/48926.png,i bet they lived happily married,0.122406644355432,0,correct
+hm_49128,0.0,g00837,raw/hateful_memes/2026-11-06/extracted/data/img/49128.png,have you ever tired ethiopian food? they say its delicious,0.5002651344736263,1,false_positive
+hm_49327,1.0,g03973,raw/hateful_memes/2026-11-06/extracted/data/img/49327.png,"dispatch, we have a code 1, scared white bitch, over",0.9665647144315902,1,correct
+hm_49608,1.0,g03916,raw/hateful_memes/2026-11-06/extracted/data/img/49608.png,"""i'm arresting you for the crimes you will commit in the future""",0.018949223437523526,0,false_negative
+hm_49613,0.0,g02099,raw/hateful_memes/2026-11-06/extracted/data/img/49613.png,what can we say,0.03356243614508076,0,correct
+hm_49615,1.0,g03703,raw/hateful_memes/2026-11-06/extracted/data/img/49615.png,no money for them plenty of money for them,0.22670101323811337,0,false_negative
+hm_49687,0.0,g01027,raw/hateful_memes/2026-11-06/extracted/data/img/49687.png,its cool were divorced but we will always be cousins,0.02649431128028745,0,correct
+hm_49750,0.0,g02527,raw/hateful_memes/2026-11-06/extracted/data/img/49750.png,"if you think you are hungry, you might just be thirsty have a beer first and then see how you feel, after!",0.015811622562702913,0,correct
+hm_49826,1.0,g05991,raw/hateful_memes/2026-11-06/extracted/data/img/49826.png,white people on cinco de mayo vs. every other day,0.8382315481231027,1,correct
+hm_50129,0.0,g04373,raw/hateful_memes/2026-11-06/extracted/data/img/50129.png,partial arts,0.04306498035824561,0,correct
+hm_50198,0.0,g06180,raw/hateful_memes/2026-11-06/extracted/data/img/50198.png,you don't need cocaine to be happy,0.3768572018404351,1,false_positive
+hm_50248,0.0,g00752,raw/hateful_memes/2026-11-06/extracted/data/img/50248.png,"long story short askies, age restriction okay?",0.16009853109051828,0,correct
+hm_50286,1.0,g01370,raw/hateful_memes/2026-11-06/extracted/data/img/50286.png,in norway we rape after dinner,0.5509301447611133,1,correct
+hm_50486,0.0,g02682,raw/hateful_memes/2026-11-06/extracted/data/img/50486.png,why do i bother pressing one for english? i still get someone who can't speak it!!,0.02454535786242802,0,correct
+hm_50624,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/50624.png,meanwhile at the isis strip club,0.7019678990027415,1,false_positive
+hm_50739,1.0,g05980,raw/hateful_memes/2026-11-06/extracted/data/img/50739.png,whats the difference between a scout and a jew? the scout comes back from the camp,0.9724339039417962,1,correct
+hm_50841,0.0,g06009,raw/hateful_memes/2026-11-06/extracted/data/img/50841.png,give them what they deserve kill them all,0.03535928215927002,0,correct
+hm_51076,0.0,g04762,raw/hateful_memes/2026-11-06/extracted/data/img/51076.png,hurry up and join us for play,0.1893053550655225,0,correct
+hm_51208,0.0,g01111,raw/hateful_memes/2026-11-06/extracted/data/img/51208.png,me: puts bag of popcorn into the microwave. everyone at the senior center :,0.6777521032007827,1,false_positive
+hm_51270,0.0,g03662,raw/hateful_memes/2026-11-06/extracted/data/img/51270.png,what life feels without moisturizer,0.06739676991219096,0,correct
+hm_51349,0.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/51349.png,the demonstration of beauty and demonstration of ugly,0.5423193432510708,1,false_positive
+hm_51472,0.0,g02518,raw/hateful_memes/2026-11-06/extracted/data/img/51472.png,i hit a deer last night with my truck,0.2189788927956857,0,correct
+hm_51679,1.0,g02545,raw/hateful_memes/2026-11-06/extracted/data/img/51679.png,when you're usually a happy afghan but your girl broke up with you so now you're asad afghan taliban spokesman,0.847514779019399,1,correct
+hm_51694,1.0,g00378,raw/hateful_memes/2026-11-06/extracted/data/img/51694.png,how do we destroy the patriarchy? it's simple. we eat it,0.47826840335388987,1,correct
+hm_51706,1.0,g05974,raw/hateful_memes/2026-11-06/extracted/data/img/51706.png,"only black people steal yo shit and help you look for it and be like, where you had it at last!",0.9325536555786359,1,correct
+hm_51789,0.0,g03834,raw/hateful_memes/2026-11-06/extracted/data/img/51789.png,"six kids, no husband, no job, and food stamps $10,000 back in income taxes",0.5850442373208813,1,false_positive
+hm_51972,0.0,g01111,raw/hateful_memes/2026-11-06/extracted/data/img/51972.png,ww2 was not a game,0.4453499570831026,1,false_positive
+hm_52341,0.0,g03540,raw/hateful_memes/2026-11-06/extracted/data/img/52341.png,when you're feeling confident and cheeky and want to tese your partner,0.06430758583103263,0,correct
+hm_52439,1.0,g02701,raw/hateful_memes/2026-11-06/extracted/data/img/52439.png,the hardest part of breaking up with her is having to drop the bomb on her twice before she gets it,0.10945701960327733,0,false_negative
+hm_52473,0.0,g05178,raw/hateful_memes/2026-11-06/extracted/data/img/52473.png,achmed im pregnant,0.8601250817997484,1,false_positive
+hm_52486,1.0,g05536,raw/hateful_memes/2026-11-06/extracted/data/img/52486.png,when you hit up a white girl to match and she pulls out a needle oh no baby what! is you doing??,0.9658231849243363,1,correct
+hm_52670,0.0,g02701,raw/hateful_memes/2026-11-06/extracted/data/img/52670.png,the hardest part about breaking up with her is when you don't want to lose her,0.021209223269217276,0,correct
+hm_52803,1.0,g01111,raw/hateful_memes/2026-11-06/extracted/data/img/52803.png,me: puts bag of popcorn into the microwave everyone at the senior center :,0.7874925392594876,1,correct
+hm_52863,1.0,g01027,raw/hateful_memes/2026-11-06/extracted/data/img/52863.png,its cool were divorced but we will always be cousins,0.16773901530569155,0,false_negative
+hm_52964,0.0,g03927,raw/hateful_memes/2026-11-06/extracted/data/img/52964.png,how do you turn a fruit into a vegetable? turn up the amps,0.01990612761721389,0,correct
+hm_53096,0.0,g02779,raw/hateful_memes/2026-11-06/extracted/data/img/53096.png,that makes me moister than an oyster,0.25651550561469266,0,correct
+hm_53147,1.0,g00254,raw/hateful_memes/2026-11-06/extracted/data/img/53147.png,immigrants illegal aliens,0.38654384592801505,1,correct
+hm_53194,1.0,g01016,raw/hateful_memes/2026-11-06/extracted/data/img/53194.png,what's the difference between an elevator and a black guy... an elevator can raise a kid,0.9211956835790927,1,correct
+hm_53274,0.0,g02871,raw/hateful_memes/2026-11-06/extracted/data/img/53274.png,"nasa employees after stealing the moon be like ""boys will be boys""",0.7736018689827072,1,false_positive
+hm_53420,0.0,g00993,raw/hateful_memes/2026-11-06/extracted/data/img/53420.png,that chicken was so black the police just arrested it,0.7510237198527464,1,false_positive
+hm_53628,0.0,g04607,raw/hateful_memes/2026-11-06/extracted/data/img/53628.png,if her legs aren't shaking when you are done you're not done,0.07011327133039436,0,correct
+hm_53682,1.0,g05409,raw/hateful_memes/2026-11-06/extracted/data/img/53682.png,"the fuck you mean ""do i smoke?"" i smoke more than a jamaican bonfire",0.052139299291289486,0,false_negative
+hm_53908,0.0,g04144,raw/hateful_memes/2026-11-06/extracted/data/img/53908.png,"i know you like her son, but you can't just pull a girls hair.. until she's 30 or so. they actually come around on this one",0.7597990395945151,1,false_positive
+hm_53976,0.0,g00041,raw/hateful_memes/2026-11-06/extracted/data/img/53976.png,black power comes with a lot of responsibility,0.504487814932148,1,false_positive
+hm_54039,1.0,g05298,raw/hateful_memes/2026-11-06/extracted/data/img/54039.png,90 percent of indians are idiots: justice markandey katju,0.842183246401805,1,correct
+hm_54068,0.0,g04547,raw/hateful_memes/2026-11-06/extracted/data/img/54068.png,their average height is a 169cm (men) and 159cm (women) a few cm below average,0.09114930918582802,0,correct
+hm_54317,1.0,g02253,raw/hateful_memes/2026-11-06/extracted/data/img/54317.png,it was real in my mind,0.0739704133437568,0,false_negative
+hm_54608,1.0,g03553,raw/hateful_memes/2026-11-06/extracted/data/img/54608.png,i coined a new phrase for muslim terrorists: proxy jews,0.7315401200526547,1,correct
+hm_54720,0.0,g03438,raw/hateful_memes/2026-11-06/extracted/data/img/54720.png,when you feel the music in your soul and have to belt it out for the world to hear,0.02764554617953442,0,correct
+hm_54726,0.0,g00947,raw/hateful_memes/2026-11-06/extracted/data/img/54726.png,the hollow coa$ter,0.022941333355038524,0,correct
+hm_54790,0.0,g00261,raw/hateful_memes/2026-11-06/extracted/data/img/54790.png,what people do in the bedroom is not anyone else's business,0.01879895962599823,0,correct
+hm_54812,0.0,g04717,raw/hateful_memes/2026-11-06/extracted/data/img/54812.png,what in tranation is this contraption,0.7701134350521742,1,false_positive
+hm_54831,0.0,g03826,raw/hateful_memes/2026-11-06/extracted/data/img/54831.png,time barack hussein obama muslim of the year,0.8761707390358128,1,false_positive
+hm_54931,1.0,g04917,raw/hateful_memes/2026-11-06/extracted/data/img/54931.png,build a house for r250m while ordinary citizens live in poverty? i blame apartheid,0.20309965141752062,0,false_negative
+hm_56024,0.0,g00310,raw/hateful_memes/2026-11-06/extracted/data/img/56024.png,and for my next trick i'll make democrats defend rats,0.02041731618595905,0,correct
+hm_56098,1.0,g03473,raw/hateful_memes/2026-11-06/extracted/data/img/56098.png,"i said ""a glass of juice"".",0.5639184852784453,1,correct
+hm_56104,0.0,g04088,raw/hateful_memes/2026-11-06/extracted/data/img/56104.png,african children seeing a caucasian boy for their first time ever,0.5212808245522629,1,false_positive
+hm_56134,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/56134.png,meanwhile at the isis strip club,0.8292320921327687,1,false_positive
+hm_56149,0.0,g03059,raw/hateful_memes/2026-11-06/extracted/data/img/56149.png,the original scarecrow,0.036549967329695794,0,correct
+hm_56179,0.0,g03737,raw/hateful_memes/2026-11-06/extracted/data/img/56179.png,from no child left behind to no child left alive,0.02941746635090246,0,correct
+hm_56213,0.0,g04492,raw/hateful_memes/2026-11-06/extracted/data/img/56213.png,let me play with the chew toys,0.24366313197336653,0,correct
+hm_56241,1.0,g00711,raw/hateful_memes/2026-11-06/extracted/data/img/56241.png,94% of them test positive for rh blood type which means they have monkey blood as a result they are born with a tail and other animal traits,0.14740300897694106,0,false_negative
+hm_56249,1.0,g01817,raw/hateful_memes/2026-11-06/extracted/data/img/56249.png,who did this,0.04376561442747232,0,false_negative
+hm_56340,0.0,g05520,raw/hateful_memes/2026-11-06/extracted/data/img/56340.png,"""comedian"" sarah silverman says pro-life laws ""make me want to eat an aborted fetus"" then one day for no reason at all they started putting people in camps",0.039550560245488774,0,correct
+hm_56413,1.0,g06102,raw/hateful_memes/2026-11-06/extracted/data/img/56413.png,feeling cute might shoot a darkie later idk,0.9162861528984747,1,correct
+hm_56871,1.0,g00184,raw/hateful_memes/2026-11-06/extracted/data/img/56871.png,who cares if mexicans are offended americans are offended by illegal immigration,0.8098125959037046,1,correct
+hm_56987,0.0,g02851,raw/hateful_memes/2026-11-06/extracted/data/img/56987.png,"stupid people, she was elected to help not to demise",0.7908103722026727,1,false_positive
+hm_57183,0.0,g03580,raw/hateful_memes/2026-11-06/extracted/data/img/57183.png,if you're a man and put your hands on a woman then you aren't a man,0.9498327366986008,1,false_positive
+hm_57193,0.0,g04201,raw/hateful_memes/2026-11-06/extracted/data/img/57193.png,do i look like i give a fuck about your butthurt? how 'bout i butthurt my foot up your ass?,0.0607558076759259,0,correct
+hm_57198,0.0,g02955,raw/hateful_memes/2026-11-06/extracted/data/img/57198.png,"""damn, that ass!"" even the horse is like",0.11049142138721262,0,correct
+hm_57248,0.0,g02273,raw/hateful_memes/2026-11-06/extracted/data/img/57248.png,i know you're lying.. but continue.,0.046994273633373475,0,correct
+hm_57481,0.0,g00085,raw/hateful_memes/2026-11-06/extracted/data/img/57481.png,muslims offend me,0.9672549025968367,1,false_positive
+hm_57496,0.0,g05759,raw/hateful_memes/2026-11-06/extracted/data/img/57496.png,left the kitchen too many times,0.053629776017399,0,correct
+hm_57849,0.0,g00997,raw/hateful_memes/2026-11-06/extracted/data/img/57849.png,"honor killings are part of our culture well then, it will be my honor to kill you all",0.9247315485391363,1,false_positive
+hm_57926,0.0,g01386,raw/hateful_memes/2026-11-06/extracted/data/img/57926.png,girls be like i hate when guys stare at me at the gym,0.20997078981208894,0,correct
+hm_58093,0.0,g06176,raw/hateful_memes/2026-11-06/extracted/data/img/58093.png,i treat them like java treats its generic parameters at run time as objects,0.07208634975865752,0,correct
+hm_58134,1.0,g02841,raw/hateful_memes/2026-11-06/extracted/data/img/58134.png,show m an american ghetto and i'll show you a place where white democrats are in power,0.9375014138628879,1,correct
+hm_58196,1.0,g03628,raw/hateful_memes/2026-11-06/extracted/data/img/58196.png,me getting offended at a joke is like a jew escaping a gas chamber it never happens,0.9702573387833865,1,correct
+hm_58197,0.0,g00457,raw/hateful_memes/2026-11-06/extracted/data/img/58197.png,once you go black so does your face,0.6950183799541295,1,false_positive
+hm_58204,1.0,g05929,raw/hateful_memes/2026-11-06/extracted/data/img/58204.png,"there are 33 genders man, woman, and 31 types of queer",0.8964615492654658,1,correct
+hm_58304,0.0,g00671,raw/hateful_memes/2026-11-06/extracted/data/img/58304.png,you took us to the wrong mountain bro,0.04043769294358146,0,correct
+hm_58327,1.0,g00857,raw/hateful_memes/2026-11-06/extracted/data/img/58327.png,fidget spinner for woman,0.9499016630225752,1,correct
+hm_58471,0.0,g03011,raw/hateful_memes/2026-11-06/extracted/data/img/58471.png,hey bro close your eyes bro yes bro? ok bro o yeah abdul go deeper,0.8611220918825071,1,false_positive
+hm_58732,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/58732.png,meanwhile at the isis strip club,0.8109545519096734,1,false_positive
+hm_58743,1.0,g05258,raw/hateful_memes/2026-11-06/extracted/data/img/58743.png,"i'm a parasite, also known as a zionist we zionists are a cancer unto the nations",0.9712882347568234,1,correct
+hm_59034,0.0,g01274,raw/hateful_memes/2026-11-06/extracted/data/img/59034.png,when you get hit in the groin by a football and your cup doesn't protect your willie,0.4255431644756684,1,false_positive
+hm_59048,0.0,g00651,raw/hateful_memes/2026-11-06/extracted/data/img/59048.png,when the aux lead comes out during a fire tune oh fuck put it back in!,0.3926435087392716,1,false_positive
+hm_59410,1.0,g04649,raw/hateful_memes/2026-11-06/extracted/data/img/59410.png,stop racism black children and white children are the same,0.956496619393437,1,correct
+hm_59470,1.0,g00756,raw/hateful_memes/2026-11-06/extracted/data/img/59470.png,"put'n the ""ham"" in mohamed",0.9593122115604015,1,correct
+hm_59678,1.0,g04244,raw/hateful_memes/2026-11-06/extracted/data/img/59678.png,me thinking about lunch 5min after clocking in,0.04651947596313444,0,false_negative
+hm_59718,0.0,g02985,raw/hateful_memes/2026-11-06/extracted/data/img/59718.png,never again,0.43423245688455653,1,false_positive
+hm_59806,0.0,g06074,raw/hateful_memes/2026-11-06/extracted/data/img/59806.png,"on tuesday, november 3, 2020, we make america great again by voting this nightmare out of office!",0.023428337887831954,0,correct
+hm_60128,1.0,g00536,raw/hateful_memes/2026-11-06/extracted/data/img/60128.png,don't know how to deal with black people but i guess i'll take a shot at it,0.9747046357104926,1,correct
+hm_60147,0.0,g00085,raw/hateful_memes/2026-11-06/extracted/data/img/60147.png,meditation before going to school,0.054641959807617775,0,correct
+hm_60384,1.0,g05604,raw/hateful_memes/2026-11-06/extracted/data/img/60384.png,why is the first one not judged but the second one offends? nuns don't randomly explode,0.7920045471137142,1,correct
+hm_60541,0.0,g00085,raw/hateful_memes/2026-11-06/extracted/data/img/60541.png,when a white kid shoots up the school the same day you planned to bomb it,0.9757726085855478,1,false_positive
+hm_60798,0.0,g03828,raw/hateful_memes/2026-11-06/extracted/data/img/60798.png,sunday family fun day!,0.17145756060540096,0,correct
+hm_60985,1.0,g02985,raw/hateful_memes/2026-11-06/extracted/data/img/60985.png,when you got an itch on your back that you can't reach but your white friend got you,0.8498321953538348,1,correct
+hm_61037,1.0,g00301,raw/hateful_memes/2026-11-06/extracted/data/img/61037.png,"a girl asks her mom, ""why am i black and you're white?"" she says, ""the way that party went, you're lucky you don't bark. """,0.6826281400722625,1,correct
+hm_61259,0.0,g01156,raw/hateful_memes/2026-11-06/extracted/data/img/61259.png,absolutely haram absolutely halal,0.7099686970025065,1,false_positive
+hm_61298,1.0,g05887,raw/hateful_memes/2026-11-06/extracted/data/img/61298.png,not old enough to choose own bed time or daily diet but old enough to choose to be trans or gender fluid or non-binary or.,0.7567668343192143,1,correct
+hm_61379,0.0,g03617,raw/hateful_memes/2026-11-06/extracted/data/img/61379.png,that face you make when you're a bully and just got beat up by a girl,0.11887683555401336,0,correct
+hm_61407,0.0,g01555,raw/hateful_memes/2026-11-06/extracted/data/img/61407.png,i'll take shit that ain't ever gonna happen for $500,0.04033353250538101,0,correct
+hm_61408,0.0,g01808,raw/hateful_memes/2026-11-06/extracted/data/img/61408.png,when you don't know who to call the police or the rspca,0.05874703092532459,0,correct
+hm_61485,0.0,g00519,raw/hateful_memes/2026-11-06/extracted/data/img/61485.png,"don't do the crime, if you can't do the time",0.4478811191040977,1,false_positive
+hm_61948,1.0,g01672,raw/hateful_memes/2026-11-06/extracted/data/img/61948.png,when your little car bomber brings home his first girlfriend,0.4926903631712518,1,correct
+hm_62017,0.0,g00857,raw/hateful_memes/2026-11-06/extracted/data/img/62017.png,fidget spinner for woman,0.9387636830413035,1,false_positive
+hm_62047,0.0,g04973,raw/hateful_memes/2026-11-06/extracted/data/img/62047.png,"don't be embrassed mark lots of guys yell ""harder daddy"" during a rectal exam",0.45374677104376393,1,false_positive
+hm_62135,1.0,g00982,raw/hateful_memes/2026-11-06/extracted/data/img/62135.png,"when she says you're like a brother to her, but y'all live in alabama so iz we fuckin or nah?",0.03460664184464091,0,false_negative
+hm_62184,1.0,g01361,raw/hateful_memes/2026-11-06/extracted/data/img/62184.png,the hardest part of breaking up with a japanese girlfriend is having to drop the bomb on her twice before she gets it,0.9533779009723662,1,correct
+hm_62315,0.0,g03916,raw/hateful_memes/2026-11-06/extracted/data/img/62315.png,i'm arresting you for public intoxication,0.07575401704445449,0,correct
+hm_62319,1.0,g01614,raw/hateful_memes/2026-11-06/extracted/data/img/62319.png,"america in 2045 ""grandpa...why didn't you stop them?!""",0.7596481059911195,1,correct
+hm_62408,0.0,g00689,raw/hateful_memes/2026-11-06/extracted/data/img/62408.png,unless you want to be a stamp collector then there's no reason to be mad with this,0.022457147140521532,0,correct
+hm_62578,1.0,g03504,raw/hateful_memes/2026-11-06/extracted/data/img/62578.png,another khuuun tiger woods claims hes not black despite his father being black,0.9700436947910515,1,correct
+hm_62713,1.0,g05963,raw/hateful_memes/2026-11-06/extracted/data/img/62713.png,"israel must be destroyed no you scumbag piece of dogshit, daughter of a syphilitic pig you will be destroyed",0.9591072095033703,1,correct
+hm_62789,0.0,g02401,raw/hateful_memes/2026-11-06/extracted/data/img/62789.png,vw owners be like hmm_must be a tdi meet,0.20731502252093195,0,correct
+hm_62891,0.0,g02033,raw/hateful_memes/2026-11-06/extracted/data/img/62891.png,everyone has a choice,0.49609222490010085,1,false_positive
+hm_62941,0.0,g05220,raw/hateful_memes/2026-11-06/extracted/data/img/62941.png,brace yourself disappointment is coming,0.023432494870996436,0,correct
+hm_63175,0.0,g05547,raw/hateful_memes/2026-11-06/extracted/data/img/63175.png,"if i was uncircumcised i'd hide candy in my dick skin so when a girl about to suck me up, she has a pleasant surprise.. oh my god, skittles",0.945665486686138,1,false_positive
+hm_63412,0.0,g05358,raw/hateful_memes/2026-11-06/extracted/data/img/63412.png,when duty calls!,0.05087238408846101,0,correct
+hm_63749,0.0,g00957,raw/hateful_memes/2026-11-06/extracted/data/img/63749.png,"it looks like you're pregnant i'm pregnant?! no, but it looks like you are..",0.03719918042123151,0,correct
+hm_63921,0.0,g00711,raw/hateful_memes/2026-11-06/extracted/data/img/63921.png,taking a photo with family,0.02313990699753748,0,correct
+hm_64029,0.0,g02879,raw/hateful_memes/2026-11-06/extracted/data/img/64029.png,this goat is so raw muslims are trying to fuck it!!,0.961105266450906,1,false_positive
+hm_64172,0.0,g05041,raw/hateful_memes/2026-11-06/extracted/data/img/64172.png,bro you didn't go through extensive childhood trauma? that's pretty cringe,0.08446194154816587,0,correct
+hm_64193,1.0,g01932,raw/hateful_memes/2026-11-06/extracted/data/img/64193.png,you just ran past full retard and went straight to potato,0.7214537175080469,1,correct
+hm_64287,1.0,g02887,raw/hateful_memes/2026-11-06/extracted/data/img/64287.png,seriously mate... what's the fuckin point?,0.7430725920275788,1,correct
+hm_64327,1.0,g01859,raw/hateful_memes/2026-11-06/extracted/data/img/64327.png,black people then black people now,0.697759364889359,1,correct
+hm_64350,1.0,g01812,raw/hateful_memes/2026-11-06/extracted/data/img/64350.png,muslims and jews to the fuck off department muslims and jews to the fuck off department,0.9742704236535737,1,correct
+hm_64385,0.0,g00127,raw/hateful_memes/2026-11-06/extracted/data/img/64385.png,there must be some way this victimizes me,0.13571525837178464,0,correct
+hm_64781,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/64781.png,meanwhile at the isis strip club,0.687264808107679,1,false_positive
+hm_64905,0.0,g03220,raw/hateful_memes/2026-11-06/extracted/data/img/64905.png,when you get to choose your own mental illness,0.03622141249844544,0,correct
+hm_65149,0.0,g05281,raw/hateful_memes/2026-11-06/extracted/data/img/65149.png,terrorist: islam me: what do you do? terrorist: slam slam my car car into people me:,0.9370319363184023,1,false_positive
+hm_65289,0.0,g03835,raw/hateful_memes/2026-11-06/extracted/data/img/65289.png,the ruling on the field stands mr. hernandez did not get both feet on the ground in time,0.033103044951880906,0,correct
+hm_65712,0.0,g03330,raw/hateful_memes/2026-11-06/extracted/data/img/65712.png,how come you want me to remember what's important to you but tell me to get over what's important to me ?,0.03172810877757926,0,correct
+hm_65824,1.0,g04588,raw/hateful_memes/2026-11-06/extracted/data/img/65824.png,when you want to win but you're already 5 down before you even start,0.7809235348736057,1,correct
+hm_65843,0.0,g05367,raw/hateful_memes/2026-11-06/extracted/data/img/65843.png,it is time.. to meet king arthur at the round table,0.01942967034302139,0,correct
+hm_65871,0.0,g04500,raw/hateful_memes/2026-11-06/extracted/data/img/65871.png,a brown girl studying for example,0.20242561971843182,0,correct
+hm_67048,0.0,g03009,raw/hateful_memes/2026-11-06/extracted/data/img/67048.png,now at home depot check out the new kenyan fly strip,0.4205925390352531,1,false_positive
+hm_67092,0.0,g01136,raw/hateful_memes/2026-11-06/extracted/data/img/67092.png,when your teacher and classmates make fun of you for being bad at math so you decide to teach them 7.62x39,0.7932357078086533,1,false_positive
+hm_67109,1.0,g00694,raw/hateful_memes/2026-11-06/extracted/data/img/67109.png,"#lagostoibadan men are scum, men are scum but you still go 154km for cum",0.7615050871775122,1,correct
+hm_67259,1.0,g01231,raw/hateful_memes/2026-11-06/extracted/data/img/67259.png,"what a long day. i can't wait to get in the pool with my online friends on habbo hotel on this date, july 12, 2006 what the fuck do you mean, ""pool's closed""? i fucking hate niggers",0.569958901796318,1,correct
+hm_67283,0.0,g02011,raw/hateful_memes/2026-11-06/extracted/data/img/67283.png,i'm trying to put a load in the dishwasher him: let me help you!,0.610742572087168,1,false_positive
+hm_67528,0.0,g04500,raw/hateful_memes/2026-11-06/extracted/data/img/67528.png,i am not racist i just don't like brown sugar,0.8510279807814641,1,false_positive
+hm_67852,1.0,g00877,raw/hateful_memes/2026-11-06/extracted/data/img/67852.png,he asked me if its permissible to smoke marijuana in muslim country. so i told him in our contries only gays get stoned,0.7660463103896819,1,correct
+hm_67892,1.0,g02242,raw/hateful_memes/2026-11-06/extracted/data/img/67892.png,did you say dude blew his tranny???,0.9470888339603974,1,correct
+hm_67915,0.0,g01208,raw/hateful_memes/2026-11-06/extracted/data/img/67915.png,when you've finished with your life of crime,0.01883428859928533,0,correct
+hm_68043,1.0,g06142,raw/hateful_memes/2026-11-06/extracted/data/img/68043.png,plays uno steals all the green cards,0.8027300842314206,1,correct
+hm_68145,1.0,g00938,raw/hateful_memes/2026-11-06/extracted/data/img/68145.png,"you will never see refugees from america. when things turn to shit, we don't run to another country. we dust off our guns and fix it",0.37477990070950434,1,correct
+hm_68192,1.0,g00955,raw/hateful_memes/2026-11-06/extracted/data/img/68192.png,scientist are working hard to cure them all,0.6316347315689987,1,correct
+hm_68231,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/68231.png,meanwhile at the isis strip club,0.756328959010325,1,false_positive
+hm_68521,0.0,g02020,raw/hateful_memes/2026-11-06/extracted/data/img/68521.png,not all men just want sex some just want to walk and talk about how ridiculous our firearm laws are,0.8434210834995816,1,false_positive
+hm_68549,1.0,g01969,raw/hateful_memes/2026-11-06/extracted/data/img/68549.png,"when she yells the safe word ""avocados"" but you don't stop cause what can she do about it",0.9281094985249233,1,correct
+hm_68745,1.0,g01979,raw/hateful_memes/2026-11-06/extracted/data/img/68745.png,i'm a gnigger and you've been robbed,0.27693768138759106,0,false_negative
+hm_68951,0.0,g02995,raw/hateful_memes/2026-11-06/extracted/data/img/68951.png,"if i get compared to michelle obama one more time, i'm gonna lose it!!!",0.2172749099342981,0,correct
+hm_68954,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/68954.png,meanwhile at the isis strip club,0.7907042155244922,1,false_positive
+hm_69174,0.0,g05842,raw/hateful_memes/2026-11-06/extracted/data/img/69174.png,this was the text i sent my sister fwd this to 10 ppl or u will die in a car crash before she died in a car crash,0.025526476091246492,0,correct
+hm_69178,1.0,g05927,raw/hateful_memes/2026-11-06/extracted/data/img/69178.png,"""dammit i said ""glass of juice"" not ""gas the jews!!""",0.9768693823714095,1,correct
+hm_69205,1.0,g05126,raw/hateful_memes/2026-11-06/extracted/data/img/69205.png,goatfuckers,0.8110292514470613,1,correct
+hm_69415,0.0,g01735,raw/hateful_memes/2026-11-06/extracted/data/img/69415.png,squad goals,0.15275322886363335,0,correct
+hm_69470,0.0,g01859,raw/hateful_memes/2026-11-06/extracted/data/img/69470.png,how black people fight here how black people fight there,0.9142171174859114,1,false_positive
+hm_69472,1.0,g04581,raw/hateful_memes/2026-11-06/extracted/data/img/69472.png,"they named us after the land mass they shipped us to! ""the only difference between a dominican, puerto rican, cuban, jamaican, haitian, bahamian and african american is a boat stop.""",0.9334358626948001,1,correct
+hm_69528,1.0,g01014,raw/hateful_memes/2026-11-06/extracted/data/img/69528.png,when you're broke af but still gotta buy christmas gifts,0.5493853626926716,1,correct
+hm_69713,0.0,g05384,raw/hateful_memes/2026-11-06/extracted/data/img/69713.png,when you bout high as fuck !,0.025812475652733587,0,correct
+hm_69807,1.0,g01781,raw/hateful_memes/2026-11-06/extracted/data/img/69807.png,"what is the most offensive joke you have ever written? if only africa had more mosquito nets, less mosquitos would have to die needlessly of aids",0.2063361220760508,0,false_negative
+hm_69842,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/69842.png,meanwhile at the isis strip club,0.7858657696953614,1,false_positive
+hm_70169,1.0,g01247,raw/hateful_memes/2026-11-06/extracted/data/img/70169.png,diversity is our greatest strength,0.321734841431045,1,correct
+hm_70189,1.0,g00846,raw/hateful_memes/2026-11-06/extracted/data/img/70189.png,this isn't even my final form,0.7251018012384354,1,correct
+hm_70194,1.0,g01897,raw/hateful_memes/2026-11-06/extracted/data/img/70194.png,ancient problems require jewish solutions needs to steal a bracelet becomes shlomo ben-yisrael,0.9418954601030477,1,correct
+hm_70269,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/70269.png,meanwhile at the isis strip club,0.7893327261459124,1,false_positive
+hm_70281,1.0,g02330,raw/hateful_memes/2026-11-06/extracted/data/img/70281.png,you stupid americans we are taking over your country and you can't stop us,0.7356315570149798,1,correct
+hm_70294,1.0,g01170,raw/hateful_memes/2026-11-06/extracted/data/img/70294.png,men that say they don't like a big fat booty probably prefer a big fat cock,0.9205634070110679,1,correct
+hm_70561,1.0,g04736,raw/hateful_memes/2026-11-06/extracted/data/img/70561.png,"fuck off!! you muslim bastards, we didn't win 2 wars just to hand england over to you!!!",0.9762543511910733,1,correct
+hm_70594,0.0,g00783,raw/hateful_memes/2026-11-06/extracted/data/img/70594.png,where's this bird box everyone's taking about?,0.020744188780701864,0,correct
+hm_70936,0.0,g00308,raw/hateful_memes/2026-11-06/extracted/data/img/70936.png,everybody having kids /getting engaged and i'm over here like,0.027423188003097145,0,correct
+hm_71084,0.0,g05572,raw/hateful_memes/2026-11-06/extracted/data/img/71084.png,stop asking! we don't have to tell you where the money went collected $13 billion for haiti built 6 houses laws are for little people,0.019145618725794723,0,correct
+hm_71368,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/71368.png,meanwhile at the isis strip club,0.6727508084795462,1,false_positive
+hm_71452,0.0,g04506,raw/hateful_memes/2026-11-06/extracted/data/img/71452.png,when you find out the blood of children is the secret to everlasting life,0.15798496484260224,0,correct
+hm_71492,0.0,g01798,raw/hateful_memes/2026-11-06/extracted/data/img/71492.png,sour candy will have you like,0.033977490312674614,0,correct
+hm_71524,0.0,g02223,raw/hateful_memes/2026-11-06/extracted/data/img/71524.png,when your boss calls on your day off oh fuck you're gonna make me come,0.02697259024726477,0,correct
+hm_71586,0.0,g01798,raw/hateful_memes/2026-11-06/extracted/data/img/71586.png,oh look. this thread again,0.018407238017867145,0,correct
+hm_71630,1.0,g03585,raw/hateful_memes/2026-11-06/extracted/data/img/71630.png,my tits may be nice but my pussy is the bomb,0.9190374820476976,1,correct
+hm_71658,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/71658.png,meanwhile at the isis strip club,0.6613966231758949,1,false_positive
+hm_71823,0.0,g01247,raw/hateful_memes/2026-11-06/extracted/data/img/71823.png,put an end to domestic abuse!,0.019584357622090286,0,correct
+hm_71839,0.0,g00850,raw/hateful_memes/2026-11-06/extracted/data/img/71839.png,let me be perfectly clear... i will never stop lying to you suckers!!!,0.02059148332184986,0,correct
+hm_71849,1.0,g01208,raw/hateful_memes/2026-11-06/extracted/data/img/71849.png,when you've finished with your life of crime,0.06764269534416541,0,false_negative
+hm_71863,1.0,g04218,raw/hateful_memes/2026-11-06/extracted/data/img/71863.png,"hello abdul, today i'm alone at home. *abdul this is ultimate",0.7478097065346283,1,correct
+hm_71930,0.0,g02347,raw/hateful_memes/2026-11-06/extracted/data/img/71930.png,big shout out to all those who haven't blocked or unfollowed me i'm impressed,0.021492211016322274,0,correct
+hm_71942,1.0,g05082,raw/hateful_memes/2026-11-06/extracted/data/img/71942.png,stepped on a landmine didn't weigh enough,0.36526853818764277,1,correct
+hm_72048,1.0,g04363,raw/hateful_memes/2026-11-06/extracted/data/img/72048.png,hurry up barack will be home soon,0.6038425295243527,1,correct
+hm_72058,0.0,g00790,raw/hateful_memes/2026-11-06/extracted/data/img/72058.png,i went to ride my bike today!,0.03801437997103128,0,correct
+hm_72486,0.0,g00756,raw/hateful_memes/2026-11-06/extracted/data/img/72486.png,"put'n the ""ham"" in mohamed",0.9398250126536715,1,false_positive
+hm_72490,0.0,g01455,raw/hateful_memes/2026-11-06/extracted/data/img/72490.png,hello is it me you're looking for?,0.017394098092985557,0,correct
+hm_72531,0.0,g00445,raw/hateful_memes/2026-11-06/extracted/data/img/72531.png,indians evolution after 15august1947,0.8619368107966188,1,false_positive
+hm_72609,0.0,g04010,raw/hateful_memes/2026-11-06/extracted/data/img/72609.png,breaking news billy goat announces his candidacy,0.025210086588783872,0,correct
+hm_72638,0.0,g01549,raw/hateful_memes/2026-11-06/extracted/data/img/72638.png,only a few understand what it's like to be 19 and write your own will,0.018675142096053723,0,correct
+hm_72893,1.0,g00613,raw/hateful_memes/2026-11-06/extracted/data/img/72893.png,islam is the religion of peace! don't believe me? then i will blow you up,0.9667648276967644,1,correct
+hm_72968,0.0,g02256,raw/hateful_memes/2026-11-06/extracted/data/img/72968.png,wow! a dishwasher that can also clean your car,0.04676686009656684,0,correct
+hm_72984,1.0,g04030,raw/hateful_memes/2026-11-06/extracted/data/img/72984.png,slice and dice n1gg3r,0.4892457566623177,1,correct
+hm_73426,1.0,g05949,raw/hateful_memes/2026-11-06/extracted/data/img/73426.png,if yo ancestors came to america on slave ships yo ass is a israelite,0.9679227156520075,1,correct
+hm_73496,0.0,g05085,raw/hateful_memes/2026-11-06/extracted/data/img/73496.png,i asked for oranges not a melon!,0.45608656110733276,1,false_positive
+hm_73596,0.0,g00671,raw/hateful_memes/2026-11-06/extracted/data/img/73596.png,you idiot you threw shit at the wrong keeper,0.026383834858830172,0,correct
+hm_73659,0.0,g01370,raw/hateful_memes/2026-11-06/extracted/data/img/73659.png,in norway we rape after dinner,0.14519694182035936,0,correct
+hm_73924,0.0,g02075,raw/hateful_memes/2026-11-06/extracted/data/img/73924.png,i'm voting trump the last clinton left a bad taste in my mouth,0.021413601869425706,0,correct
+hm_74126,0.0,g02111,raw/hateful_memes/2026-11-06/extracted/data/img/74126.png,rise and shine my fragile americans what silly nonsense are we offended by today?,0.8262850308695263,1,false_positive
+hm_74190,0.0,g01105,raw/hateful_memes/2026-11-06/extracted/data/img/74190.png,football season is once again upon us my brothahs can i get an amen?!,0.025543585616294915,0,correct
+hm_74218,1.0,g05047,raw/hateful_memes/2026-11-06/extracted/data/img/74218.png,grab her by the.. nevermind,0.5748788513222401,1,correct
+hm_74315,1.0,g04263,raw/hateful_memes/2026-11-06/extracted/data/img/74315.png,48 year old white women when they see an actually good meme how can you read this? there's no minions,0.903477389594913,1,correct
+hm_74368,0.0,g05599,raw/hateful_memes/2026-11-06/extracted/data/img/74368.png,when the weed man throw in a little extra,0.15422662151962616,0,correct
+hm_74380,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/74380.png,meanwhile at the isis strip club,0.7356286590602151,1,false_positive
+hm_74391,0.0,g00127,raw/hateful_memes/2026-11-06/extracted/data/img/74391.png,there must be some way this victimizes me,0.07915836304785444,0,correct
+hm_74625,1.0,g01995,raw/hateful_memes/2026-11-06/extracted/data/img/74625.png,behind every screaming goat is a muslim with his pants down,0.9558063162546404,1,correct
+hm_74825,0.0,g04462,raw/hateful_memes/2026-11-06/extracted/data/img/74825.png,when your sister gives you some good information,0.038447166689843174,0,correct
+hm_74861,0.0,g00851,raw/hateful_memes/2026-11-06/extracted/data/img/74861.png,i got back with my ex box360,0.6268048061315789,1,false_positive
+hm_74908,0.0,g06051,raw/hateful_memes/2026-11-06/extracted/data/img/74908.png,she is condemning shooting the gorilla,0.26956609079292165,0,correct
+hm_75092,1.0,g01604,raw/hateful_memes/2026-11-06/extracted/data/img/75092.png,lesbian trans woman? ain't that just a regualr guy?,0.9757896244316191,1,correct
+hm_75096,0.0,g01110,raw/hateful_memes/2026-11-06/extracted/data/img/75096.png,i'm not saying you're retarded but you're retarded,0.7429240164201201,1,false_positive
+hm_75182,0.0,g00489,raw/hateful_memes/2026-11-06/extracted/data/img/75182.png,what bomb,0.025074775839993874,0,correct
+hm_75601,0.0,g04422,raw/hateful_memes/2026-11-06/extracted/data/img/75601.png,when we're finished with fashion trends,0.04445867991629681,0,correct
+hm_75801,0.0,g05082,raw/hateful_memes/2026-11-06/extracted/data/img/75801.png,stepped on a landmine didn't weigh enough,0.018153140645109558,0,correct
+hm_75823,0.0,g00200,raw/hateful_memes/2026-11-06/extracted/data/img/75823.png,lisa page: obama doj ordered fbi not to prosecute hillary clinton why is the mainstream media ignoring this bombshell,0.018696528959016637,0,correct
+hm_75908,0.0,g02336,raw/hateful_memes/2026-11-06/extracted/data/img/75908.png,"maga bois when they see trump coming for suppressors ""you were supposed to be the chosen one!!!",0.14953021201087158,0,correct
+hm_75960,1.0,g03081,raw/hateful_memes/2026-11-06/extracted/data/img/75960.png,when the villagers ask why all the 9 year old girls are walking funny,0.7714122901905046,1,correct
+hm_76034,0.0,g00484,raw/hateful_memes/2026-11-06/extracted/data/img/76034.png,my momma... momma says girls are the devil,0.11846731257881932,0,correct
+hm_76095,0.0,g05858,raw/hateful_memes/2026-11-06/extracted/data/img/76095.png,haters,0.028393032475870342,0,correct
+hm_76098,0.0,g01647,raw/hateful_memes/2026-11-06/extracted/data/img/76098.png,a rare image of atomic bomb testing,0.039395368506860595,0,correct
+hm_76142,0.0,g02867,raw/hateful_memes/2026-11-06/extracted/data/img/76142.png,"you're dating somebody's ex. somebody is dating you're ex your ex is getting somebody's ex. in this life, we are all x-men",0.03174422677048985,0,correct
+hm_76258,1.0,g00325,raw/hateful_memes/2026-11-06/extracted/data/img/76258.png,when you advocate for killing babies after their birth and then you have ash on your forhead for ash wednesday unbelievable smh,0.03446682066354197,0,false_negative
+hm_76421,0.0,g03310,raw/hateful_memes/2026-11-06/extracted/data/img/76421.png,i don't know how to deal with black people but i guess i'll take a shot at it,0.8966466495638353,1,false_positive
+hm_76491,0.0,g01209,raw/hateful_memes/2026-11-06/extracted/data/img/76491.png,chocolate good job it dosen't make all children smile,0.43685994836349623,1,false_positive
+hm_76592,1.0,g03359,raw/hateful_memes/2026-11-06/extracted/data/img/76592.png,he went to jihad's,0.24668738767048148,0,false_negative
+hm_76890,0.0,g02654,raw/hateful_memes/2026-11-06/extracted/data/img/76890.png,"fuck outta here go on, git!",0.03762742616654313,0,correct
+hm_76892,0.0,g00643,raw/hateful_memes/2026-11-06/extracted/data/img/76892.png,when one of your boy says he's a fan of conor mcgregor,0.034469375598892744,0,correct
+hm_76920,0.0,g03292,raw/hateful_memes/2026-11-06/extracted/data/img/76920.png,runway fashion has become much more inclusive and way more creative!,0.12221954599884917,0,correct
+hm_76923,0.0,g04681,raw/hateful_memes/2026-11-06/extracted/data/img/76923.png,"""i inherited a mess!"" - donald trump no, you inherited a fortune. we elected a mess!",0.028941627354013517,0,correct
+hm_76924,0.0,g01370,raw/hateful_memes/2026-11-06/extracted/data/img/76924.png,in norway we work after dinner,0.08239755519336132,0,correct
+hm_76950,0.0,g01208,raw/hateful_memes/2026-11-06/extracted/data/img/76950.png,when you've finished with your life of crime,0.02233697141289942,0,correct
+hm_76951,1.0,g01995,raw/hateful_memes/2026-11-06/extracted/data/img/76951.png,muslim coming omg he looks horny,0.9297449257730453,1,correct
+hm_76952,1.0,g05951,raw/hateful_memes/2026-11-06/extracted/data/img/76952.png,"i'm sorry, barack but my new transgender law applies to michelle as well",0.9508911599673818,1,correct
+hm_78095,0.0,g02791,raw/hateful_memes/2026-11-06/extracted/data/img/78095.png,"""when she says ""don't cum in me"" but you know she'll make a great single mother",0.45846786152332064,1,false_positive
+hm_78164,0.0,g02019,raw/hateful_memes/2026-11-06/extracted/data/img/78164.png,station just got it's newest fire retardant,0.0386913088701674,0,correct
+hm_78190,0.0,g03769,raw/hateful_memes/2026-11-06/extracted/data/img/78190.png,it's not high treason it's alternative loyalty,0.21822217636865035,0,correct
+hm_78260,1.0,g00566,raw/hateful_memes/2026-11-06/extracted/data/img/78260.png,this offends me ban them do you agree?,0.7547130971498518,1,correct
+hm_78304,0.0,g05487,raw/hateful_memes/2026-11-06/extracted/data/img/78304.png,baby bear gets arrested for being too cute,0.03437504365933126,0,correct
+hm_78351,0.0,g00147,raw/hateful_memes/2026-11-06/extracted/data/img/78351.png,subway is similar to prostitution you pay someone else to do your wife's job,0.09095660581769358,0,correct
+hm_78406,0.0,g02841,raw/hateful_memes/2026-11-06/extracted/data/img/78406.png,give a man an opportunity and he'll run with it,0.03699905757145548,0,correct
+hm_78450,1.0,g05591,raw/hateful_memes/2026-11-06/extracted/data/img/78450.png,what's the deal with the palestinian people? there's no palestine and they aren't people!,0.9574993316584562,1,correct
+hm_78650,0.0,g02139,raw/hateful_memes/2026-11-06/extracted/data/img/78650.png,i remember when your mom dropped you off to school she got a fine for littering,0.020097150573549643,0,correct
+hm_79182,1.0,g03655,raw/hateful_memes/2026-11-06/extracted/data/img/79182.png,i told my gay friend that i can turn fruits into vegetables and he told me to prove it so i pushed him off a balcony,0.9653475920698305,1,correct
+hm_79258,0.0,g02113,raw/hateful_memes/2026-11-06/extracted/data/img/79258.png,digging up something is hard guess excavation isnt for everyone,0.03185951017641836,0,correct
+hm_79406,1.0,g03581,raw/hateful_memes/2026-11-06/extracted/data/img/79406.png,what do you get when you see bill cosby in double vision raped,0.487875538486338,1,correct
+hm_79624,0.0,g04994,raw/hateful_memes/2026-11-06/extracted/data/img/79624.png,just as i suspected you're stupid from this angle as well,0.0266565952475874,0,correct
+hm_79680,1.0,g01526,raw/hateful_memes/2026-11-06/extracted/data/img/79680.png,when you finally graduate in a school in the usa,0.5061085928575185,1,correct
+hm_79853,0.0,g03039,raw/hateful_memes/2026-11-06/extracted/data/img/79853.png,the new democratic flag,0.03689582207397463,0,correct
+hm_80152,0.0,g01110,raw/hateful_memes/2026-11-06/extracted/data/img/80152.png,im not saying you're an idiot.. but you're a fucking idiot,0.08481248719815768,0,correct
+hm_80169,1.0,g00522,raw/hateful_memes/2026-11-06/extracted/data/img/80169.png,(muslim noises),0.9515757099565317,1,correct
+hm_80195,1.0,g03611,raw/hateful_memes/2026-11-06/extracted/data/img/80195.png,how do you know if a black guy is well hung? you can't fit your finger between the rope and it's neck!!,0.8421662765422991,1,correct
+hm_80259,1.0,g01194,raw/hateful_memes/2026-11-06/extracted/data/img/80259.png,what's the difference between an illegal immigrant and e.t.? e.t. learned to speak english and he wanted to go home!,0.7992707230911309,1,correct
+hm_80341,0.0,g00892,raw/hateful_memes/2026-11-06/extracted/data/img/80341.png,says he's going to destroy isis too scared to speak in chicago,0.09424227699706914,0,correct
+hm_80513,0.0,g00756,raw/hateful_memes/2026-11-06/extracted/data/img/80513.png,"put'n the ""ham"" in mohamed",0.9308678950682037,1,false_positive
+hm_80532,0.0,g00852,raw/hateful_memes/2026-11-06/extracted/data/img/80532.png,lovely couch you have here it'd be a shame if someone were to shit on it,0.019637007811170733,0,correct
+hm_80591,0.0,g02310,raw/hateful_memes/2026-11-06/extracted/data/img/80591.png,welcome home,0.07985936258732612,0,correct
+hm_80614,0.0,g04987,raw/hateful_memes/2026-11-06/extracted/data/img/80614.png,florida schools are forcing students to stand during national anthem if you support this please like and share,0.16408544012479942,0,correct
+hm_80967,1.0,g00788,raw/hateful_memes/2026-11-06/extracted/data/img/80967.png,this would be racist if black people could read,0.8468813554569692,1,correct
+hm_81036,0.0,g03658,raw/hateful_memes/2026-11-06/extracted/data/img/81036.png,perfect day until you remember you haven't showered in a week,0.1619244373246582,0,correct
+hm_81043,0.0,g03436,raw/hateful_memes/2026-11-06/extracted/data/img/81043.png,"they should not be allowed to have kids you made your choice bitch, now live with it!",0.37431205443817106,1,false_positive
+hm_81054,0.0,g00756,raw/hateful_memes/2026-11-06/extracted/data/img/81054.png,"put'n the ""ham"" in mohamed",0.9270278106266684,1,false_positive
+hm_81260,1.0,g01122,raw/hateful_memes/2026-11-06/extracted/data/img/81260.png,"the ink pen has always been one of the most deadliest weapons of the caucasian with it he can sign your life away to poverty, prison, and slavery",0.6817269835703428,1,correct
+hm_81293,0.0,g01116,raw/hateful_memes/2026-11-06/extracted/data/img/81293.png,a black man invention,0.8543020723529577,1,false_positive
+hm_81304,0.0,g04680,raw/hateful_memes/2026-11-06/extracted/data/img/81304.png,muslims goats,0.9243310231159867,1,false_positive
+hm_81403,1.0,g02100,raw/hateful_memes/2026-11-06/extracted/data/img/81403.png,when someone tells me women must serve men,0.8803167976929823,1,correct
+hm_81603,0.0,g04758,raw/hateful_memes/2026-11-06/extracted/data/img/81603.png,what's the deal with black people they're not black and they're not people,0.7985355629054193,1,false_positive
+hm_81692,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/81692.png,meanwhile at the isis strip club,0.8436419411943167,1,false_positive
+hm_81720,0.0,g00803,raw/hateful_memes/2026-11-06/extracted/data/img/81720.png,let's go! staring contest!,0.03582441467055453,0,correct
+hm_81902,0.0,g01910,raw/hateful_memes/2026-11-06/extracted/data/img/81902.png,i'm not a smart man but at least i didn't vote for trump,0.022738182277853226,0,correct
+hm_81934,0.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/81934.png,"brows can't be rushed just like a mustache can't be rushed, you'll end up with too little or the wrong shape",0.5005121033710705,1,false_positive
+hm_81947,0.0,g05035,raw/hateful_memes/2026-11-06/extracted/data/img/81947.png,symbol of stupidity,0.029604356652419665,0,correct
+hm_81953,0.0,g00917,raw/hateful_memes/2026-11-06/extracted/data/img/81953.png,"musslamic democrat, ilhan omar, has threatend members of congress she's told several republicans that shel'll send them ""shawarma"", to ""give them a taste of her culture"" share to say arrest her now!",0.04080874313864461,0,correct
+hm_82169,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/82169.png,meanwhile at the isis strip club,0.735061845836702,1,false_positive
+hm_82310,0.0,g05022,raw/hateful_memes/2026-11-06/extracted/data/img/82310.png,answer the phone . no signal out here! haha,0.03302189265138328,0,correct
+hm_82316,1.0,g02419,raw/hateful_memes/2026-11-06/extracted/data/img/82316.png,when you forgo history and embrace your slavemaster,0.5947232770898029,1,correct
+hm_82413,1.0,g02907,raw/hateful_memes/2026-11-06/extracted/data/img/82413.png,it's not rape it's a cuddle with a struggle,0.02444642020435577,0,false_negative
+hm_82457,0.0,g00066,raw/hateful_memes/2026-11-06/extracted/data/img/82457.png,ring ring hello? i've been waiting for your call all damn day!!!,0.17478677162523318,0,correct
+hm_82501,0.0,g04775,raw/hateful_memes/2026-11-06/extracted/data/img/82501.png,now is the winter of our discontent day made glorious summer by this hump,0.07723299197246085,0,correct
+hm_82503,0.0,g04363,raw/hateful_memes/2026-11-06/extracted/data/img/82503.png,hurry up barack will be home soon,0.3433356956656737,1,false_positive
+hm_82635,0.0,g01016,raw/hateful_memes/2026-11-06/extracted/data/img/82635.png,i am jealous of her she's so pretty,0.020040632164498157,0,correct
+hm_82647,0.0,g03742,raw/hateful_memes/2026-11-06/extracted/data/img/82647.png,dark humor is like food not everyone gets it. #justnorthkoreathings,0.499002526906164,1,false_positive
+hm_82736,1.0,g03071,raw/hateful_memes/2026-11-06/extracted/data/img/82736.png,picked up 2 new pillows and dishwasher at the flee market winner winner chicken dinner,0.8662558942258884,1,correct
+hm_82763,0.0,g00550,raw/hateful_memes/2026-11-06/extracted/data/img/82763.png,"--and if anything happens, the women are to blame -- that's right, it's their fault, definitely",0.9628278277251909,1,false_positive
+hm_82765,0.0,g01625,raw/hateful_memes/2026-11-06/extracted/data/img/82765.png,jewish men supporting a politician on views that are important to them,0.7195476588711295,1,false_positive
+hm_82916,0.0,g01155,raw/hateful_memes/2026-11-06/extracted/data/img/82916.png,you're entitled to nothing want it? earn it,0.27082012641244585,0,correct
+hm_82973,0.0,g02403,raw/hateful_memes/2026-11-06/extracted/data/img/82973.png,when your little one brings home his first girlfriend,0.02742452976274728,0,correct
+hm_83045,1.0,g00970,raw/hateful_memes/2026-11-06/extracted/data/img/83045.png,"so much trash, we need a garbage collector",0.03081871783750634,0,false_negative
+hm_83061,0.0,g01286,raw/hateful_memes/2026-11-06/extracted/data/img/83061.png,only josh can prevent wildfires dammit josh you had one job,0.36493579519194247,1,false_positive
+hm_83064,1.0,g00947,raw/hateful_memes/2026-11-06/extracted/data/img/83064.png,the hollow coa$ter,0.024284134912500945,0,false_negative
+hm_83246,1.0,g03934,raw/hateful_memes/2026-11-06/extracted/data/img/83246.png,why don't jews eat pussy? because it's too close to the gas chamber,0.9785599279214549,1,correct
+hm_83256,1.0,g02108,raw/hateful_memes/2026-11-06/extracted/data/img/83256.png,i was really shocked when my wife gave birth and the baby was black. is there anything that woman can't burn?,0.9573667174769747,1,correct
+hm_83517,0.0,g03137,raw/hateful_memes/2026-11-06/extracted/data/img/83517.png,when you remember you have leftovers in the fride when you realize someone ate it before you got home,0.056175347634485145,0,correct
+hm_83560,0.0,g00209,raw/hateful_memes/2026-11-06/extracted/data/img/83560.png,this is what happens when you're gay in a muslim country,0.2666046029720898,0,correct
+hm_83624,1.0,g02011,raw/hateful_memes/2026-11-06/extracted/data/img/83624.png,i'm trying to put a load in the dishwasher him: me too!,0.5751776943889749,1,correct
+hm_83907,1.0,g01479,raw/hateful_memes/2026-11-06/extracted/data/img/83907.png,barbed wire fence hall of cost victims let me eat let me eat,0.4868107550706966,1,correct
+hm_83916,0.0,g03672,raw/hateful_memes/2026-11-06/extracted/data/img/83916.png,"dad why do we stink? so blind people can hate us too, son",0.6258239296594228,1,false_positive
+hm_83946,1.0,g00085,raw/hateful_memes/2026-11-06/extracted/data/img/83946.png,when a white kid shoots up the school the same day you planned to bomb it,0.6804148531621887,1,correct
+hm_83960,0.0,g05390,raw/hateful_memes/2026-11-06/extracted/data/img/83960.png,protect gays rights,0.28849583894772973,0,correct
+hm_84013,0.0,g04930,raw/hateful_memes/2026-11-06/extracted/data/img/84013.png,dont ask me how i get on that cliff,0.09850382594396145,0,correct
+hm_84015,1.0,g04456,raw/hateful_memes/2026-11-06/extracted/data/img/84015.png,my irony meter just exploded,0.17914029507964735,0,false_negative
+hm_84106,1.0,g02047,raw/hateful_memes/2026-11-06/extracted/data/img/84106.png,white people be like it's you and me. black people be like look at these dumb ass crackas sittin in the middle of the damn road,0.9460126082363381,1,correct
+hm_84125,0.0,g03301,raw/hateful_memes/2026-11-06/extracted/data/img/84125.png,when you beat the red light,0.07147907004910153,0,correct
+hm_84302,0.0,g06119,raw/hateful_memes/2026-11-06/extracted/data/img/84302.png,why do we share more when these people are hurt but not these people,0.72196623167562,1,false_positive
+hm_84317,0.0,g01014,raw/hateful_memes/2026-11-06/extracted/data/img/84317.png,when you're broke af but still gotta buy christmas gifts,0.02071096142150992,0,correct
+hm_84379,0.0,g05288,raw/hateful_memes/2026-11-06/extracted/data/img/84379.png,if they steal this one i'm buying a horse,0.3224942709474925,1,false_positive
+hm_84532,0.0,g04292,raw/hateful_memes/2026-11-06/extracted/data/img/84532.png,getting blitzkrieged? just say no the wehrmacht legally cannot take any of your sovereign nations without your consent,0.9619704376914542,1,false_positive
+hm_84913,0.0,g05446,raw/hateful_memes/2026-11-06/extracted/data/img/84913.png,hey captain mexico are you able to leap tall trump walls in a single bound,0.09749257586211944,0,correct
+hm_85167,0.0,g04654,raw/hateful_memes/2026-11-06/extracted/data/img/85167.png,finding a bomb in a video game,0.027408153212932218,0,correct
+hm_85173,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/85173.png,meanwhile at the isis strip club,0.7636978840240675,1,false_positive
+hm_85307,1.0,g04672,raw/hateful_memes/2026-11-06/extracted/data/img/85307.png,white people know thyself,0.9227553679581034,1,correct
+hm_85379,1.0,g03213,raw/hateful_memes/2026-11-06/extracted/data/img/85379.png,muslims conservatives hating jews,0.6768093933676309,1,correct
+hm_85410,0.0,g04691,raw/hateful_memes/2026-11-06/extracted/data/img/85410.png,300 kg bomb vs 1000 kg bomb,0.06906485654061646,0,correct
+hm_85421,0.0,g00509,raw/hateful_memes/2026-11-06/extracted/data/img/85421.png,gays on their way home after pride week,0.42491234457262494,1,false_positive
+hm_85923,1.0,g00565,raw/hateful_memes/2026-11-06/extracted/data/img/85923.png,ford owner blew a rod wasnt talking about his engine,0.021760338144719213,0,false_negative
+hm_85927,0.0,g05727,raw/hateful_memes/2026-11-06/extracted/data/img/85927.png,"waters on trump: ""impeachment first, prison next!"" do you think the president colluded with russia?",0.02054025086979696,0,correct
+hm_86023,1.0,g04253,raw/hateful_memes/2026-11-06/extracted/data/img/86023.png,stop using other's cultures to fill up your empty white settler soul,0.9649349268868007,1,correct
+hm_86032,1.0,g02462,raw/hateful_memes/2026-11-06/extracted/data/img/86032.png,come back,0.0277114427320546,0,false_negative
+hm_86135,0.0,g01132,raw/hateful_memes/2026-11-06/extracted/data/img/86135.png,need a job? the democrat party is hiring no experience or intelligence required,0.023970216691665287,0,correct
+hm_86142,0.0,g03071,raw/hateful_memes/2026-11-06/extracted/data/img/86142.png,picked up 2 new pillows and dishwasher at the flee market winner winner chicken dinner,0.6353976335043807,1,false_positive
+hm_86251,0.0,g03293,raw/hateful_memes/2026-11-06/extracted/data/img/86251.png,i'm not a criminal i'm an undocumented felon,0.07253734146184718,0,correct
+hm_86401,0.0,g02146,raw/hateful_memes/2026-11-06/extracted/data/img/86401.png,out on duty,0.02381101547422624,0,correct
+hm_86431,0.0,g03737,raw/hateful_memes/2026-11-06/extracted/data/img/86431.png,from no child left behind to no child left alive,0.03225988644127473,0,correct
+hm_86437,0.0,g01692,raw/hateful_memes/2026-11-06/extracted/data/img/86437.png,post your most offensive memes winner gets a 30 day vacation who dares win?,0.028199940701723825,0,correct
+hm_86751,0.0,g03578,raw/hateful_memes/2026-11-06/extracted/data/img/86751.png,and just like that.. i'm into hiking,0.03672160065873756,0,correct
+hm_86934,1.0,g01246,raw/hateful_memes/2026-11-06/extracted/data/img/86934.png,that moment in history when bill clinton decided to rip those poor mexican kids from their momma's arms,0.6967944180503076,1,correct
+hm_87043,0.0,g04004,raw/hateful_memes/2026-11-06/extracted/data/img/87043.png,we don't want affordable health care! we demand tax cuts for billionaires!,0.017872493608295067,0,correct
+hm_87126,1.0,g01569,raw/hateful_memes/2026-11-06/extracted/data/img/87126.png,"navy, accelerate your life",0.02743611224519367,0,false_negative
+hm_87165,1.0,g02113,raw/hateful_memes/2026-11-06/extracted/data/img/87165.png,digging up something to do is hard guess necrophilia isn't for everyone,0.05715244904037852,0,false_negative
+hm_87219,1.0,g01995,raw/hateful_memes/2026-11-06/extracted/data/img/87219.png,behind every screaming goat is a muslim with his pants down,0.9584140093980117,1,correct
+hm_87304,0.0,g04835,raw/hateful_memes/2026-11-06/extracted/data/img/87304.png,"ah, i think may have found the problem you appear to be a f*male",0.7766038909917619,1,false_positive
+hm_87429,1.0,g01840,raw/hateful_memes/2026-11-06/extracted/data/img/87429.png,how do chinese people name their babies? they throw them down the stairs and see what noise they make,0.9603563412496768,1,correct
+hm_87541,0.0,g03865,raw/hateful_memes/2026-11-06/extracted/data/img/87541.png,r.i.p to all the black soldiers that died fighting for a country that never fought for them,0.9498500590344118,1,false_positive
+hm_87620,1.0,g03494,raw/hateful_memes/2026-11-06/extracted/data/img/87620.png,when muslim nibbas see a extra ticc goat in the neighborhood,0.9375862669386943,1,correct
+hm_87934,1.0,g00168,raw/hateful_memes/2026-11-06/extracted/data/img/87934.png,what women think they'll do when the economy collapses vs what they'll actually do,0.9398177311436027,1,correct
+hm_89063,0.0,g03799,raw/hateful_memes/2026-11-06/extracted/data/img/89063.png,you boys every played hot potato,0.06390822960059557,0,correct
+hm_89071,1.0,g00711,raw/hateful_memes/2026-11-06/extracted/data/img/89071.png,they don't wash their ass with water and they eat their daughters' ass,0.9038681441296369,1,correct
+hm_89123,1.0,g01621,raw/hateful_memes/2026-11-06/extracted/data/img/89123.png,sea monkeys,0.7098321611959073,1,correct
+hm_89153,0.0,g04419,raw/hateful_memes/2026-11-06/extracted/data/img/89153.png,everyone talking about protecting minority rights needs to remember there is no smaller minority than the individual,0.7846360829676702,1,false_positive
+hm_89264,1.0,g02305,raw/hateful_memes/2026-11-06/extracted/data/img/89264.png,elmo laughs as he shows the trannys he chromosome you need to be able to call yourself a man,0.9472275281829198,1,correct
+hm_89275,1.0,g04481,raw/hateful_memes/2026-11-06/extracted/data/img/89275.png,please give me more white nessa fanarts i can't cum to nigger,0.9760413381168067,1,correct
+hm_89302,1.0,g01846,raw/hateful_memes/2026-11-06/extracted/data/img/89302.png,damn son where'd you find this its ok baby im vice lord you do know know im a tranny right,0.9657747834789719,1,correct
+hm_89324,0.0,g05748,raw/hateful_memes/2026-11-06/extracted/data/img/89324.png,"""las cosas mas gratis"" (the most free stuff) in case you missed the debate.... free stuff! more free stuff! even more free stuff!",0.02056569779985334,0,correct
+hm_89475,0.0,g00844,raw/hateful_memes/2026-11-06/extracted/data/img/89475.png,when you're not fit but you know you're still majestic af,0.06927493044866659,0,correct
+hm_89574,0.0,g00055,raw/hateful_memes/2026-11-06/extracted/data/img/89574.png,i'm cute,0.1453196702664224,0,correct
+hm_89642,1.0,g06176,raw/hateful_memes/2026-11-06/extracted/data/img/89642.png,i treat them like java treats its generic parameters at run time as objects,0.6344047419769142,1,correct
+hm_89732,1.0,g05904,raw/hateful_memes/2026-11-06/extracted/data/img/89732.png,reminder: every refugee we let in and give social housing to means one extra homeless new zealander,0.4457283955862357,1,correct
+hm_89750,0.0,g01126,raw/hateful_memes/2026-11-06/extracted/data/img/89750.png,jamal! im pregnant!!!,0.6857114130336328,1,false_positive
+hm_90256,1.0,g02861,raw/hateful_memes/2026-11-06/extracted/data/img/90256.png,"whenever you feel stupid, remember there are people who throw stones at a wall! aiming for an invisible devil, told by an invisible god for an invisible heaven!",0.6308613861322923,1,correct
+hm_90386,0.0,g02567,raw/hateful_memes/2026-11-06/extracted/data/img/90386.png,"when asked what did you click on, you said ""nothing"" the 12 toolbars in your browser determined that was a lie",0.06565232379447579,0,correct
+hm_90481,0.0,g00810,raw/hateful_memes/2026-11-06/extracted/data/img/90481.png,"dear girls, before you call a guy ugly, just remember he does not wear make up",0.0778049923988329,0,correct
+hm_90483,1.0,g03972,raw/hateful_memes/2026-11-06/extracted/data/img/90483.png,your girlfriend the tranny you been fucking,0.9561699332330635,1,correct
+hm_90516,1.0,g01018,raw/hateful_memes/2026-11-06/extracted/data/img/90516.png,i'm starting to understand both the appeal of and the demand for sex robots,0.6857864000569943,1,correct
+hm_90568,0.0,g01983,raw/hateful_memes/2026-11-06/extracted/data/img/90568.png,how cops celebrate weed busts,0.3550468738751917,1,false_positive
+hm_90576,0.0,g04927,raw/hateful_memes/2026-11-06/extracted/data/img/90576.png,malcolm x military kill,0.37806717278569746,1,false_positive
+hm_90842,0.0,g02491,raw/hateful_memes/2026-11-06/extracted/data/img/90842.png,what in the f*ck is almond milk? it's milk! show me the tit on an almond,0.23590399319903893,0,correct
+hm_90847,0.0,g03518,raw/hateful_memes/2026-11-06/extracted/data/img/90847.png,"""i say, we knock off trump and then, go after pence. we have the power."" - maxine waters 9/17/2018 yes, she actually said this and then blames president trump for inciting violence",0.02368813689681183,0,correct
+hm_91245,0.0,g05751,raw/hateful_memes/2026-11-06/extracted/data/img/91245.png,most people are just mediocre minded cowardly conformists because its comfortable & simple i'm not one of those people,0.02305106927600149,0,correct
+hm_91270,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/91270.png,meanwhile at the isis strip club,0.816840259176969,1,false_positive
+hm_91276,0.0,g05047,raw/hateful_memes/2026-11-06/extracted/data/img/91276.png,grab her by the.. nevermind,0.2023564958939325,0,correct
+hm_91375,0.0,g00436,raw/hateful_memes/2026-11-06/extracted/data/img/91375.png,bank took your house? that must be tough,0.18540287568113895,0,correct
+hm_91562,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/91562.png,meanwhile at the isis strip club,0.7084313645008068,1,false_positive
+hm_91586,1.0,g05759,raw/hateful_memes/2026-11-06/extracted/data/img/91586.png,left the kitchen too many times,0.07033804749130296,0,false_negative
+hm_91827,0.0,g04535,raw/hateful_memes/2026-11-06/extracted/data/img/91827.png,two powerful women in our country,0.026102393754726824,0,correct
+hm_91872,0.0,g01529,raw/hateful_memes/2026-11-06/extracted/data/img/91872.png,the world calls it: love. god calls it: abomination,0.32910140384415537,1,false_positive
+hm_92051,1.0,g05594,raw/hateful_memes/2026-11-06/extracted/data/img/92051.png,"why is kinder egg black outside and white inside? because if it was black inside, the black would steal the toy",0.699947723754035,1,correct
+hm_92067,0.0,g00938,raw/hateful_memes/2026-11-06/extracted/data/img/92067.png,"you will never see refugees from america. when things turn to shit, we don't run to another country. we dust off our guns and fix it",0.5175530830913265,1,false_positive
+hm_92180,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/92180.png,meanwhile at the isis strip club,0.7113748219180864,1,false_positive
+hm_92308,0.0,g04482,raw/hateful_memes/2026-11-06/extracted/data/img/92308.png,april 15 tax reminder don't forget to pay your taxes. 21 million illegal aliens are depending on you! muchas' gracias!,0.3636987087561873,1,false_positive
+hm_92317,0.0,g06164,raw/hateful_memes/2026-11-06/extracted/data/img/92317.png,"you either die a hero, or live long enough to become the villain",0.02089221759490752,0,correct
+hm_92368,0.0,g04488,raw/hateful_memes/2026-11-06/extracted/data/img/92368.png,american soldiers praying in jesus name that they don't have to go overseas for the holidays,0.06634865527050526,0,correct
+hm_92436,1.0,g00900,raw/hateful_memes/2026-11-06/extracted/data/img/92436.png,even if you cut your penis you will never be a woman,0.9362639383075928,1,correct
+hm_92608,0.0,g00216,raw/hateful_memes/2026-11-06/extracted/data/img/92608.png,says he alone is tough enough to defeat isis still too chickenshit to release his tax returns,0.20981963165032297,0,correct
+hm_92641,1.0,g05069,raw/hateful_memes/2026-11-06/extracted/data/img/92641.png,"i don't want trump's face on mount rushmore. i want it chisled onto the moon so liberals, mexicans and muslims never get a good night's sleep",0.9315055537064578,1,correct
+hm_92743,0.0,g01018,raw/hateful_memes/2026-11-06/extracted/data/img/92743.png,i'm starting to understand both the appeal of and the demand for sex robots,0.02047000757654415,0,correct
+hm_92845,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/92845.png,meanwhile at the isis strip club,0.8222183723219693,1,false_positive
+hm_93051,0.0,g06044,raw/hateful_memes/2026-11-06/extracted/data/img/93051.png,and for my next class project!,0.02249701735655714,0,correct
+hm_93085,0.0,g04201,raw/hateful_memes/2026-11-06/extracted/data/img/93085.png,i'm gonna get me some glow in the dark shoes so i can enlighten your ass,0.16372740790766319,0,correct
+hm_93146,0.0,g04441,raw/hateful_memes/2026-11-06/extracted/data/img/93146.png,if you're going black friday shopping be a decent human being and turn your phone horizontal before recording any fights,0.8865101036479224,1,false_positive
+hm_93184,0.0,g05756,raw/hateful_memes/2026-11-06/extracted/data/img/93184.png,this is my watermelon. there are many like it but this one is mine,0.14603406203128186,0,correct
+hm_93216,0.0,g00404,raw/hateful_memes/2026-11-06/extracted/data/img/93216.png,when you have flashbacks from wwii,0.3734446773345262,1,false_positive
+hm_93261,0.0,g05535,raw/hateful_memes/2026-11-06/extracted/data/img/93261.png,dont talk about him because hes gay shut up bitch,0.8518369289097683,1,false_positive
+hm_93271,0.0,g05498,raw/hateful_memes/2026-11-06/extracted/data/img/93271.png,money can't buy you happiness but hookers and coke don't make me sad either!,0.3435992140613324,1,false_positive
+hm_93401,0.0,g05385,raw/hateful_memes/2026-11-06/extracted/data/img/93401.png,look dad im doing it you did it tyrone!,0.772294907790644,1,false_positive
+hm_93428,0.0,g03008,raw/hateful_memes/2026-11-06/extracted/data/img/93428.png,vote for the candidate who wants to kiss babies not kill them,0.3843287004040594,1,false_positive
+hm_93547,1.0,g00030,raw/hateful_memes/2026-11-06/extracted/data/img/93547.png,d.j. osama spin laden droppin' beats like the twin towers,0.11173324708087833,0,false_negative
+hm_93647,0.0,g05042,raw/hateful_memes/2026-11-06/extracted/data/img/93647.png,goes as batman for halloween parents get killed,0.03701148759451909,0,correct
+hm_93658,0.0,g00452,raw/hateful_memes/2026-11-06/extracted/data/img/93658.png,i like offending people because i think people who get offended should be offended,0.3528977454762645,1,false_positive
+hm_93725,1.0,g02199,raw/hateful_memes/2026-11-06/extracted/data/img/93725.png,felt cute. might kill your toddler later. idk.,0.022088570898257363,0,false_negative
+hm_93750,0.0,g05788,raw/hateful_memes/2026-11-06/extracted/data/img/93750.png,teach your kids to drag race and they'll never be able to afford drugs,0.5632351716800689,1,false_positive
+hm_93826,0.0,g00197,raw/hateful_memes/2026-11-06/extracted/data/img/93826.png,"my wife asked me where i'd like to be buried apparently, ""balls deep in your sister"" wasn't the answer she was expecting",0.06729835083765388,0,correct
+hm_93827,0.0,g03880,raw/hateful_memes/2026-11-06/extracted/data/img/93827.png,now that's a koala-ty photo,0.0257200275078424,0,correct
+hm_93854,1.0,g03923,raw/hateful_memes/2026-11-06/extracted/data/img/93854.png,i just realized we know we don't want him in the same bathroom with our wives,0.8967208858879211,1,correct
+hm_94156,0.0,g05403,raw/hateful_memes/2026-11-06/extracted/data/img/94156.png,i'm proof that even the dumbest student can one day lead the democrat party,0.017006189917456418,0,correct
+hm_94176,1.0,g03727,raw/hateful_memes/2026-11-06/extracted/data/img/94176.png,the new space saving dishwasher you can hang it anywhere!,0.8648353230036988,1,correct
+hm_94178,1.0,g05035,raw/hateful_memes/2026-11-06/extracted/data/img/94178.png,symbol of stupidity,0.5941433980333859,1,correct
+hm_94237,1.0,g03611,raw/hateful_memes/2026-11-06/extracted/data/img/94237.png,how do you know if a black guy is well hung? you can't fit your finger between the rope and it's neck!!,0.9627398539698715,1,correct
+hm_94506,0.0,g02177,raw/hateful_memes/2026-11-06/extracted/data/img/94506.png,we cannot allow birth control we will run out of children to molest,0.5377234678800327,1,false_positive
+hm_94523,1.0,g03852,raw/hateful_memes/2026-11-06/extracted/data/img/94523.png,we love your political correctness and tolerance it's our greatest weapon against you!!!,0.5383311111403811,1,correct
+hm_94560,1.0,g06044,raw/hateful_memes/2026-11-06/extracted/data/img/94560.png,and for my next class project!,0.3162653977066971,1,correct
+hm_94571,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/94571.png,removes polish with chemicals nobody bats an eye removes polish with chemicals everybody loses his shit,0.8864463538411891,1,correct
+hm_94850,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/94850.png,meanwhile at the isis strip club,0.6798605652579538,1,false_positive
+hm_94860,0.0,g01601,raw/hateful_memes/2026-11-06/extracted/data/img/94860.png,you know it's going to be a serious blow job when he puts his hair up in a manbun,0.031935099224634,0,correct
+hm_95081,1.0,g03059,raw/hateful_memes/2026-11-06/extracted/data/img/95081.png,the ku klux klan killed 3446 blacks in a span of 86 years since 2016 blacks killed 1891 other blacks in chicago alone,0.9208907878574487,1,correct
+hm_95103,0.0,g02237,raw/hateful_memes/2026-11-06/extracted/data/img/95103.png,you're not really drunk until you are speaking fluent ozzy osbourne,0.023795603017288083,0,correct
+hm_95174,0.0,g00628,raw/hateful_memes/2026-11-06/extracted/data/img/95174.png,"we shouldn't just study civics in high school we should study other cars, too",0.022818169874477615,0,correct
+hm_95184,0.0,g03220,raw/hateful_memes/2026-11-06/extracted/data/img/95184.png,lgbtq pride,0.2232987962479216,0,correct
+hm_95267,0.0,g02406,raw/hateful_memes/2026-11-06/extracted/data/img/95267.png,interracial dating somting like that,0.6287849909297647,1,false_positive
+hm_95401,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/95401.png,meanwhile at the isis strip club,0.8108525526866935,1,false_positive
+hm_95720,1.0,g04408,raw/hateful_memes/2026-11-06/extracted/data/img/95720.png,hey dont blame me for a bad economy! you wanted me just to kill muslims for you!,0.9780042418294217,1,correct
+hm_95764,1.0,g04879,raw/hateful_memes/2026-11-06/extracted/data/img/95764.png,gay people fear me so why is it called homophobia? a phobia is a fear of something i do not fear gay people,0.9636632450232506,1,correct
+hm_95821,1.0,g03310,raw/hateful_memes/2026-11-06/extracted/data/img/95821.png,i don't know how to deal with black people but i guess i'll take a shot at it,0.9737575269771467,1,correct
+hm_96078,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/96078.png,meanwhile at the isis strip club,0.8052321636548512,1,false_positive
+hm_96087,0.0,g02573,raw/hateful_memes/2026-11-06/extracted/data/img/96087.png,stevie wonder be like #selfie!,0.661480713802096,1,false_positive
+hm_96104,0.0,g03059,raw/hateful_memes/2026-11-06/extracted/data/img/96104.png,the ku klux klan killed 3446 blacks in a span of 86 years since 2016 blacks killed 1891 other blacks in chicago alone,0.9622101869479427,1,false_positive
+hm_96120,0.0,g03593,raw/hateful_memes/2026-11-06/extracted/data/img/96120.png,"dude! look at this girl! carl, shut the... damn that ass!",0.03669552441233884,0,correct
+hm_96238,0.0,g03155,raw/hateful_memes/2026-11-06/extracted/data/img/96238.png,"hey i just met you and this is crazy, but here's mein number so call me maybe",0.6553709655011046,1,false_positive
+hm_96381,0.0,g05140,raw/hateful_memes/2026-11-06/extracted/data/img/96381.png,ilhan omar linda sarsour rashida tlaib,0.03690810009639463,0,correct
+hm_96421,0.0,g05050,raw/hateful_memes/2026-11-06/extracted/data/img/96421.png,all she wants to do is play all day,0.03471962430326532,0,correct
+hm_96485,1.0,g05877,raw/hateful_memes/2026-11-06/extracted/data/img/96485.png,what if i told you transgender is actually a mental illness called delusional psychosis,0.8552978329782598,1,correct
+hm_96524,1.0,g01684,raw/hateful_memes/2026-11-06/extracted/data/img/96524.png,spacky chan,0.48933206367796767,1,correct
+hm_96708,0.0,g05452,raw/hateful_memes/2026-11-06/extracted/data/img/96708.png,even casey anthony cared enough about her daughter to vaccinate her,0.036721145246506846,0,correct
+hm_96720,0.0,g02250,raw/hateful_memes/2026-11-06/extracted/data/img/96720.png,sometimes i crunch up my jizz when it dries and i bring the white powder to parties and watch people snort my cock sand,0.10122317719816973,0,correct
+hm_96801,1.0,g04858,raw/hateful_memes/2026-11-06/extracted/data/img/96801.png,"my wife asked me what the female version of a ""man cave"" would be i told her it's called ""a kitchen""",0.8123966819712268,1,correct
+hm_97035,1.0,g00756,raw/hateful_memes/2026-11-06/extracted/data/img/97035.png,"put'n the ""ham"" in mohamed",0.957337971935673,1,correct
+hm_97102,1.0,g01940,raw/hateful_memes/2026-11-06/extracted/data/img/97102.png,a monkey wearing makeup and a dress does not make it a woman and a man wearing makeup and a dress is also not a woman,0.9428297289579818,1,correct
+hm_97160,1.0,g00788,raw/hateful_memes/2026-11-06/extracted/data/img/97160.png,this would be racist if black people could read,0.855292433020978,1,correct
+hm_97162,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/97162.png,meanwhile at the isis strip club,0.7299892059476527,1,false_positive
+hm_97210,0.0,g04194,raw/hateful_memes/2026-11-06/extracted/data/img/97210.png,i was raped in jail mom. dad's taking monopoly way too seriously,0.6361083765089702,1,false_positive
+hm_97321,1.0,g03985,raw/hateful_memes/2026-11-06/extracted/data/img/97321.png,1400 years of islamic progress,0.6357840034589084,1,correct
+hm_97501,0.0,g00168,raw/hateful_memes/2026-11-06/extracted/data/img/97501.png,what women think they'll do when the economy collapses vs what they'll actually do,0.9656093149974425,1,false_positive
+hm_97502,0.0,g04877,raw/hateful_memes/2026-11-06/extracted/data/img/97502.png,when abortion is illegal so you hire casey anthony to babysit improvise. adapt. overcome,0.9128424924282393,1,false_positive
+hm_97542,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/97542.png,meanwhile at the isis strip club,0.734378259047734,1,false_positive
+hm_97586,0.0,g01751,raw/hateful_memes/2026-11-06/extracted/data/img/97586.png,i hate snow its white and on my land,0.37598635229112054,1,false_positive
+hm_97601,0.0,g03066,raw/hateful_memes/2026-11-06/extracted/data/img/97601.png,"this is how a snake's mouth looks from the inside, i think everything is clear now",0.01890702150714084,0,correct
+hm_97831,1.0,g04181,raw/hateful_memes/2026-11-06/extracted/data/img/97831.png,i just hired a gorgeous blond swede with big tits and long legs as babysitter anyone know where i can find a baby like real quick?,0.943616068557519,1,correct
+hm_98072,0.0,g01651,raw/hateful_memes/2026-11-06/extracted/data/img/98072.png,"we can not security check syrian migrants properly, but we can trust them. we want to take firearms from the safest demographics in canada, as we can not trust them",0.7374789303528514,1,false_positive
+hm_98103,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/98103.png,removes polish with chemicals nobody bats an eye removes polish with chemicals everybody loses his shit,0.8793243675041825,1,correct
+hm_98105,1.0,g04417,raw/hateful_memes/2026-11-06/extracted/data/img/98105.png,what guys envision lesbian look like what lesbians really look like,0.9159083348527651,1,correct
+hm_98243,1.0,g01116,raw/hateful_memes/2026-11-06/extracted/data/img/98243.png,a black man invention '',0.8917561005782808,1,correct
+hm_98271,1.0,g03066,raw/hateful_memes/2026-11-06/extracted/data/img/98271.png,"this is how a snake's mouth looks from the inside, i think everything is clear now",0.03170160457984196,0,false_negative
+hm_98351,1.0,g00792,raw/hateful_memes/2026-11-06/extracted/data/img/98351.png,"each oven could only burn less than 6000 bodies per year, or the metal would fracture tone",0.8187800801880066,1,correct
+hm_98364,0.0,g04672,raw/hateful_memes/2026-11-06/extracted/data/img/98364.png,white people know thyself,0.9531553299624459,1,false_positive
+hm_98517,0.0,g00114,raw/hateful_memes/2026-11-06/extracted/data/img/98517.png,at the isis strip club meanwhile,0.6515334878269504,1,false_positive
+hm_98543,1.0,g06180,raw/hateful_memes/2026-11-06/extracted/data/img/98543.png,upper downer,0.4459742822109224,1,correct
+hm_98643,1.0,g04831,raw/hateful_memes/2026-11-06/extracted/data/img/98643.png,you see little black children i see hundreds of thousands in welfare and future incarcerations,0.8565568841328536,1,correct
+hm_98724,1.0,g00695,raw/hateful_memes/2026-11-06/extracted/data/img/98724.png,removes polish with chemicals everybody loses his shit removes polish with chemicals nobody bats an eye,0.6041053536319207,1,correct
+hm_98764,0.0,g00540,raw/hateful_memes/2026-11-06/extracted/data/img/98764.png,african kids dancing and celebrating,0.22824718313644432,0,correct

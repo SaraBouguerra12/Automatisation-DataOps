@@ -1,0 +1,13 @@
+variant: fusion_retenue
+seed: 42
+best_val_auroc: 0.7397262094630515
+fusion:
+  dim: 128
+  heads: 8
+  layers: 2
+  dropout: 0.12280728504951048
+modality_dropout: 0.17237057894447588
+lambda_aux: 0.15579754426081674
+train:
+  lr: 3.135775732257744e-05
+  weight_decay: 0.00012562773503807024

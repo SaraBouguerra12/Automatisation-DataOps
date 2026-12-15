@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "mean_val_auroc": 0.8020760233918128,
+    "std_val_auroc": 0.003427889479077633,
+    "seeds": 3
+  },
+  "sans_cross_attention": {
+    "mean_val_auroc": 0.7741883749778488,
+    "std_val_auroc": 0.000684223813547257,
+    "seeds": 3
+  },
+  "sans_modality_dropout": {
+    "mean_val_auroc": 0.8061713627503102,
+    "std_val_auroc": 0.0032543369431961553,
+    "seeds": 3
+  },
+  "sans_perte_auxiliaire": {
+    "mean_val_auroc": 0.8037081339712918,
+    "std_val_auroc": 0.002392155465389131,
+    "seeds": 3
+  }
+}

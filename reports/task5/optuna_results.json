@@ -1,0 +1,17 @@
+{
+  "study_name": "task5_fusion_retenue",
+  "best_trial": 1,
+  "best_val_auroc": 0.7397262094630515,
+  "best_params": {
+    "fusion_dim": 128,
+    "heads": 8,
+    "layers": 2,
+    "dropout": 0.12280728504951048,
+    "modality_dropout": 0.17237057894447588,
+    "lambda_aux": 0.15579754426081674,
+    "learning_rate": 3.135775732257744e-05,
+    "weight_decay": 0.00012562773503807024
+  },
+  "best_epoch": 5,
+  "checkpoint": "C:\\Users\\PC\\projet_squelette_task3\\projet\\reports\\task5\\optuna_checkpoints\\trial_001\\fusion_retenue_seed42.pt"
+}
