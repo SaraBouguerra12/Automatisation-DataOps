@@ -1,0 +1,78 @@
+{
+  "model": "fusion_retenue",
+  "seed": 2,
+  "checkpoint": "fusion_retenue_seed2.pt",
+  "dataset": "test",
+  "source": "reports\\task5\\calibration_results.json",
+  "created_at": "2026-12-20T14:55:17.443836+00:00",
+  "n_samples": 900,
+  "threshold": 0.28,
+  "probability_distribution": {
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.30000000000000004,
+      0.4,
+      0.5,
+      0.6000000000000001,
+      0.7000000000000001,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "bin_counts": [
+      301,
+      52,
+      46,
+      40,
+      41,
+      34,
+      61,
+      90,
+      80,
+      155
+    ],
+    "mean": 0.45042875346417227,
+    "std": 0.36765284909546025,
+    "min": 0.015811624005436897,
+    "max": 0.9785599112510681,
+    "percentiles": {
+      "0": 0.015811624005436897,
+      "10": 0.02343208100646734,
+      "25": 0.045077431946992874,
+      "50": 0.44430913031101227,
+      "75": 0.8113711029291153,
+      "90": 0.9492480635643006,
+      "95": 0.9646870285272598,
+      "99": 0.9747153031826019,
+      "100": 0.9785599112510681
+    }
+  },
+  "prediction_distribution": {
+    "non_hate": 393,
+    "hate": 507,
+    "hate_rate": 0.5633333333333334
+  },
+  "true_class_distribution": {
+    "non_hate": 570,
+    "hate": 330
+  },
+  "calibration": {
+    "brier_score": 0.20435956120491028,
+    "ece": 0.1439640151295397
+  },
+  "modalities": {
+    "dataset": "test",
+    "n_samples": 900,
+    "image_present": 900,
+    "text_present": 900,
+    "image_missing": 0,
+    "text_missing": 0,
+    "image_missing_rate": 0.0,
+    "text_missing_rate": 0.0,
+    "status": "measured",
+    "source": "data/features/test_index.parquet",
+    "image_validation": "paths_resolved_from_data_root"
+  }
+}

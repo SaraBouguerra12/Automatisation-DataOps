@@ -11,7 +11,7 @@ torch = pytest.importorskip("torch")
 from src.common.config import ROOT  # noqa: E402
 from src.data.dataset import make_loader, model_inputs  # noqa: E402
 from src.models.config import deep_merge  # noqa: E402
-from src.models.multimodal import build_model, compute_loss, count_parameters  # noqa: E402
+from src.models.multimodal import build_model, compute_loss, count_parameters, modality_dropout  # noqa: E402
 
 VARIANTS = ["unimodal_image", "unimodal_text", "fusion_simple", "fusion_retenue"]
 
@@ -102,3 +102,36 @@ def test_auxiliary_loss_ignores_absent_modalities():
     keep = out["has_img"]
     expected = F.binary_cross_entropy_with_logits(out["logit_i"][keep], y[keep]) + F.binary_cross_entropy_with_logits(out["logit_t"], y)
     assert torch.allclose(parts["aux"], expected)
+
+
+def test_modality_dropout_preserves_single_available_modality():
+    torch.manual_seed(42)
+
+    n = 1000
+    p = 0.15
+
+    # Cas image seule
+    has_i = torch.ones(n, dtype=torch.bool)
+    has_t = torch.zeros(n, dtype=torch.bool)
+
+    out_i, out_t = modality_dropout(has_i, has_t, p)
+
+    assert out_i.all()
+    assert not out_t.any()
+
+    # Cas texte seul
+    has_i = torch.zeros(n, dtype=torch.bool)
+    has_t = torch.ones(n, dtype=torch.bool)
+
+    out_i, out_t = modality_dropout(has_i, has_t, p)
+
+    assert not out_i.any()
+    assert out_t.all()
+
+    # Cas image + texte : jamais les deux supprimés
+    has_i = torch.ones(n, dtype=torch.bool)
+    has_t = torch.ones(n, dtype=torch.bool)
+
+    out_i, out_t = modality_dropout(has_i, has_t, p)
+
+    assert (out_i | out_t).all()

@@ -4,3 +4,15 @@ transformers
 mlflow
 matplotlib
 psutil
+# Partie B et Tache 4 : dependances du modele et de l'API
+torch==2.15.0
+transformers==5.22.2
+mlflow==3.18.0
+matplotlib==3.11.2
+psutil==7.2.2
+
+# API FastAPI et tests HTTP
+fastapi==0.162.2
+uvicorn==0.54.0
+python-multipart==0.0.33
+httpx==0.29.0

@@ -21,3 +21,6 @@ mlartifacts/
 backend_api/moderation.db
 backend_api/uploads/
 
+
+# Base persistante locale de Moderation Studio
+backend_api/persistent/moderation.db

@@ -16,3 +16,8 @@ tqdm
 praw
 pytest
 flake8
+httpx==0.29.0
+
+# Monitoring API
+prometheus-client==0.27.0
+psutil==7.2.2

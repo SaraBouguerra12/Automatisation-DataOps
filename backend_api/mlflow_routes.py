@@ -1,4 +1,5 @@
-﻿from pathlib import Path
+﻿import os
+from pathlib import Path
 
 from fastapi import APIRouter, HTTPException
 from mlflow.tracking import MlflowClient
@@ -7,7 +8,7 @@ from mlflow.tracking import MlflowClient
 router = APIRouter(prefix="/mlflow", tags=["MLflow"])
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-TRACKING_URI = f"sqlite:///{PROJECT_ROOT.as_posix()}/mlflow.db"
+TRACKING_URI = os.getenv("MLFLOW_TRACKING_URI", f"sqlite:///{PROJECT_ROOT.as_posix()}/mlflow.db")
 EXPERIMENT_NAME = "moderation-multimodale"
 
 VARIANTS = [

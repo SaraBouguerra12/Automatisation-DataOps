@@ -1,0 +1,22 @@
+# API FastAPI
+fastapi==0.162.2
+uvicorn==0.54.0
+python-multipart==0.0.33
+
+# Deep Learning et modele multimodal
+torch==2.15.0
+transformers==5.22.2
+
+# MLflow Model Registry
+mlflow==3.18.0
+
+# Preprocessing et configuration
+numpy==2.4.6
+pandas==2.2.3
+PyYAML==6.0.3
+Pillow==13.0.0
+langdetect==1.0.9
+
+# Monitoring API
+prometheus-client==0.27.0
+psutil==7.2.2

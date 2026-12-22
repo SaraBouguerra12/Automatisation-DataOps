@@ -10,9 +10,12 @@ from src.models.heads import ClassificationHead
 
 
 def modality_dropout(has_i, has_t, p):
-    """Retire au hasard une modalité (jamais les deux à la fois) : robustesse et équilibre entre modalités."""
-    drop_i = torch.rand(has_i.shape, device=has_i.device) < p
-    drop_t = (torch.rand(has_t.shape, device=has_t.device) < p) & ~drop_i
+    """Retire aléatoirement une modalité uniquement si les deux sont présentes."""
+    both = has_i & has_t
+
+    drop_i = (torch.rand(has_i.shape, device=has_i.device) < p) & both
+    drop_t = (torch.rand(has_t.shape, device=has_t.device) < p) & both & ~drop_i
+
     return has_i & ~drop_i, has_t & ~drop_t
 
 

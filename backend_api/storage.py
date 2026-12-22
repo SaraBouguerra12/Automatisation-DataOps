@@ -1,3 +1,4 @@
+from contextlib import contextmanager
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
@@ -6,10 +7,16 @@ BACKEND_DIR = Path(__file__).resolve().parent
 DB_PATH = BACKEND_DIR / "moderation.db"
 
 
+@contextmanager
 def get_connection():
     connection = sqlite3.connect(DB_PATH)
     connection.row_factory = sqlite3.Row
-    return connection
+
+    try:
+        with connection:
+            yield connection
+    finally:
+        connection.close()
 
 
 def init_db():
@@ -32,6 +39,21 @@ def init_db():
                 reviewed_at TEXT
             )
         """)
+        # Migration compatible : les anciennes analyses restent non annot?es.
+        columns = {
+            row["name"]
+            for row in connection.execute(
+                "PRAGMA table_info(analyses)"
+            ).fetchall()
+        }
+
+        if "ground_truth" not in columns:
+            connection.execute("""
+                ALTER TABLE analyses
+                ADD COLUMN ground_truth INTEGER
+                CHECK (ground_truth IN (0, 1))
+            """)
+
         connection.execute("""
             CREATE INDEX IF NOT EXISTS idx_analyses_status
             ON analyses(status)
@@ -173,3 +195,99 @@ def get_dashboard_stats(recent_limit=5):
             "stats": dict(stats),
             "recent": [dict(row) for row in recent]
         }
+
+
+def set_ground_truth(analysis_id, ground_truth):
+    """Enregistre la classe de r?f?rence valid?e par un humain."""
+    if type(ground_truth) is not int or ground_truth not in (0, 1):
+        raise ValueError("ground_truth doit ?tre ?gal ? 0 ou 1.")
+
+    with get_connection() as connection:
+        cursor = connection.execute("""
+            UPDATE analyses
+            SET ground_truth = ?
+            WHERE id = ?
+        """, (ground_truth, analysis_id))
+
+        return cursor.rowcount > 0
+
+
+def get_performance_metrics():
+    """?value les pr?dictions uniquement sur les analyses annot?es."""
+    with get_connection() as connection:
+        total_count = connection.execute("""
+            SELECT COUNT(*) FROM analyses
+        """).fetchone()[0]
+
+        rows = connection.execute("""
+            SELECT label, ground_truth
+            FROM analyses
+            WHERE ground_truth IS NOT NULL
+            ORDER BY id
+        """).fetchall()
+
+    annotated_count = len(rows)
+    coverage = (
+        annotated_count / total_count
+        if total_count else 0.0
+    )
+
+    if annotated_count == 0:
+        return {
+            "status": "insufficient_data",
+            "total_count": total_count,
+            "annotated_count": 0,
+            "coverage": coverage,
+            "metrics": None,
+            "confusion_matrix": None,
+            "classes": {
+                "0": "non_hateful",
+                "1": "hateful"
+            }
+        }
+
+    tn = fp = fn = tp = 0
+
+    for row in rows:
+        predicted = int(row["label"])
+        actual = int(row["ground_truth"])
+
+        if predicted == 0 and actual == 0:
+            tn += 1
+        elif predicted == 1 and actual == 0:
+            fp += 1
+        elif predicted == 0 and actual == 1:
+            fn += 1
+        else:
+            tp += 1
+
+    accuracy = (tp + tn) / annotated_count
+    precision = tp / (tp + fp) if (tp + fp) else 0.0
+    recall = tp / (tp + fn) if (tp + fn) else 0.0
+    f1 = (
+        2 * precision * recall / (precision + recall)
+        if (precision + recall) else 0.0
+    )
+
+    return {
+        "status": "available",
+        "total_count": total_count,
+        "annotated_count": annotated_count,
+        "coverage": coverage,
+        "metrics": {
+            "accuracy": accuracy,
+            "precision": precision,
+            "recall": recall,
+            "f1": f1
+        },
+        "confusion_matrix": {
+            "true_negative": tn,
+            "false_positive": fp,
+            "false_negative": fn,
+            "true_positive": tp
+        },
+        "classes": {
+            "0": "non_hateful",
+            "1": "hateful"
+        }
+    }

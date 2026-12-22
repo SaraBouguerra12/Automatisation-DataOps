@@ -2,7 +2,7 @@
 
 from fastapi import APIRouter, HTTPException, Query
 from fastapi.responses import FileResponse
-from pydantic import BaseModel
+from pydantic import BaseModel, StrictInt
 
 from backend_api import storage
 
@@ -17,8 +17,12 @@ class ReviewUpdate(BaseModel):
     note: str | None = None
 
 
+class GroundTruthUpdate(BaseModel):
+    ground_truth: StrictInt
+
+
 def add_image_url(record):
-    record["image_url"] = f"/uploads/{record['image_filename']}"
+    record["image_url"] = f"/uploads/{record['image_filename']}" if record.get("image_filename") else None
     return record
 
 
@@ -104,3 +108,32 @@ def get_dashboard_stats():
         add_image_url(record) for record in data["recent"]
     ]
     return data
+
+
+@router.put("/reviews/{analysis_id}/ground-truth")
+def update_ground_truth(
+    analysis_id: int,
+    payload: GroundTruthUpdate
+):
+    try:
+        updated = storage.set_ground_truth(
+            analysis_id,
+            payload.ground_truth
+        )
+    except ValueError as exc:
+        raise HTTPException(
+            status_code=400,
+            detail=str(exc)
+        ) from exc
+
+    if not updated:
+        raise HTTPException(
+            status_code=404,
+            detail="Analyse introuvable."
+        )
+
+    return {
+        "id": analysis_id,
+        "ground_truth": payload.ground_truth,
+        "message": "Annotation humaine enregistree."
+    }

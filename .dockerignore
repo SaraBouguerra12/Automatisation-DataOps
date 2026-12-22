@@ -1,0 +1,41 @@
+.git/
+.venv/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Frontend
+moderation-studio/node_modules/
+moderation-studio/.output/
+moderation-studio/.wrangler/
+moderation-studio/dist/
+
+# Donnees et artefacts locaux : volumes Docker au runtime
+data/
+!data/logs/
+!data/logs/preprocess.json
+!data/logs/align.json
+!data/logs/run_summary.json
+mlflow.db
+mlartifacts/
+backend_api/moderation.db
+backend_api/uploads/
+models/*.pt
+
+# Sauvegardes et fichiers temporaires
+*.backup
+*.backup.*
+*.bak
+*.tmp
+.env
+
+
+# Sauvegardes locales de l'historique Docker
+reports/docker_backups/
+
+# Rapports et checkpoints historiques de la tâche 5
+reports/task5/
+
+# Base persistante locale : montee comme volume Docker
+backend_api/persistent/

@@ -1,4 +1,4 @@
-﻿import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
@@ -24,6 +24,7 @@ import {
   getReviews,
   getReviewImageUrl,
   updateReview,
+  setGroundTruth,
   type ReviewAction,
   type ReviewFilter,
   type ReviewRecord,
@@ -31,10 +32,7 @@ import {
 
 export const Route = createFileRoute("/revision")({
   head: () =>
-    pageHead(
-      "Révision humaine",
-      "Espace de révision des contenus signalés par le modèle.",
-    ),
+    pageHead("Révision humaine", "Espace de révision des contenus signalés par le modèle."),
   component: ReviewPage,
 });
 
@@ -99,13 +97,7 @@ function ReviewPage() {
     items.find((item) => item.id === selectedId) ?? items[0] ?? null;
 
   const reviewMutation = useMutation({
-    mutationFn: ({
-      id,
-      action,
-    }: {
-      id: number;
-      action: ReviewAction;
-    }) => updateReview(id, action),
+    mutationFn: ({ id, action }: { id: number; action: ReviewAction }) => updateReview(id, action),
 
     onSuccess: async (_data, variables) => {
       toast.success(getActionMessage(variables.action));
@@ -124,9 +116,35 @@ function ReviewPage() {
     },
   });
 
-  const canModerate =
-    selected?.decision === "review_required" &&
-    selected?.status === "pending";
+  const groundTruthMutation = useMutation({
+    mutationFn: ({ id, ground_truth }: { id: number; ground_truth: 0 | 1 }) =>
+      setGroundTruth(id, ground_truth),
+
+    onSuccess: async () => {
+      toast.success("Annotation de r?f?rence enregistr?e.");
+
+      await queryClient.invalidateQueries({ queryKey: ["reviews"] });
+      await queryClient.invalidateQueries({ queryKey: ["history"] });
+      await queryClient.invalidateQueries({ queryKey: ["performance"] });
+    },
+
+    onError: (error) => {
+      toast.error(error.message || "Impossible d'enregistrer l'annotation.");
+    },
+  });
+
+  function handleGroundTruth(ground_truth: 0 | 1) {
+    if (!selected || groundTruthMutation.isPending) {
+      return;
+    }
+
+    groundTruthMutation.mutate({
+      id: selected.id,
+      ground_truth,
+    });
+  }
+
+  const canModerate = selected?.decision === "review_required" && selected?.status === "pending";
 
   function handleAction(action: ReviewAction) {
     if (!selected || !canModerate || reviewMutation.isPending) {
@@ -160,9 +178,7 @@ function ReviewPage() {
               disabled={reviewsQuery.isFetching}
               title="Actualiser la file"
             >
-              <RefreshCw
-                className={reviewsQuery.isFetching ? "animate-spin" : ""}
-              />
+              <RefreshCw className={reviewsQuery.isFetching ? "animate-spin" : ""} />
             </Button>
           }
         >
@@ -198,11 +214,7 @@ function ReviewPage() {
                 title="Impossible de charger les contenus"
                 description={reviewsQuery.error.message}
               />
-              <Button
-                variant="outline"
-                className="w-full"
-                onClick={() => reviewsQuery.refetch()}
-              >
+              <Button variant="outline" className="w-full" onClick={() => reviewsQuery.refetch()}>
                 <RefreshCw />
                 Réessayer
               </Button>
@@ -228,16 +240,20 @@ function ReviewPage() {
                     aria-pressed={isSelected}
                     onClick={() => setSelectedId(item.id)}
                     className={`flex w-full gap-3 rounded-lg border p-3 text-left transition-colors ${
-                      isSelected
-                        ? "border-primary bg-accent"
-                        : "border-border hover:bg-muted/50"
+                      isSelected ? "border-primary bg-accent" : "border-border hover:bg-muted/50"
                     }`}
                   >
-                    <img
-                      src={getReviewImageUrl(item.image_url)}
-                      alt="Contenu à modérer"
-                      className="size-16 shrink-0 rounded-md border bg-muted object-cover"
-                    />
+                    {item.image_url ? (
+                      <img
+                        src={getReviewImageUrl(item.image_url)}
+                        alt="Contenu à modérer"
+                        className="size-16 shrink-0 rounded-md border bg-muted object-cover"
+                      />
+                    ) : (
+                      <div className="flex size-16 shrink-0 items-center justify-center rounded-md border bg-muted text-center text-[10px] text-muted-foreground">
+                        Image non fournie
+                      </div>
+                    )}
 
                     <div className="min-w-0 flex-1">
                       <div className="mb-1 flex items-center justify-between gap-2">
@@ -249,9 +265,7 @@ function ReviewPage() {
                         </span>
                       </div>
 
-                      <p className="line-clamp-2 text-sm text-muted-foreground">
-                        {item.text}
-                      </p>
+                      <p className="line-clamp-2 text-sm text-muted-foreground">{item.text}</p>
 
                       <div className="mt-2 flex items-center gap-1 text-xs text-muted-foreground">
                         <Clock className="size-3" />
@@ -277,27 +291,27 @@ function ReviewPage() {
         >
           {!selected ? (
             <EmptyState
-              title={
-                reviewsQuery.isPending
-                  ? "Chargement..."
-                  : "Aucun contenu sélectionné"
-              }
+              title={reviewsQuery.isPending ? "Chargement..." : "Aucun contenu sélectionné"}
               description="Sélectionnez un élément de la file pour afficher son image, son texte et la prédiction du modèle."
             />
           ) : (
             <div className="space-y-5">
               <div className="overflow-hidden rounded-lg border bg-muted/30">
-                <img
-                  src={getReviewImageUrl(selected.image_url)}
-                  alt="Image du contenu analysé"
-                  className="max-h-[350px] w-full object-contain"
-                />
+                {selected.image_url ? (
+                  <img
+                    src={getReviewImageUrl(selected.image_url)}
+                    alt="Image du contenu analysé"
+                    className="max-h-[350px] w-full object-contain"
+                  />
+                ) : (
+                  <div className="flex min-h-48 items-center justify-center text-sm text-muted-foreground">
+                    Image non fournie pour cette analyse.
+                  </div>
+                )}
               </div>
 
               <div>
-                <h3 className="mb-2 text-sm font-semibold text-foreground">
-                  Texte associé
-                </h3>
+                <h3 className="mb-2 text-sm font-semibold text-foreground">Texte associé</h3>
                 <p className="whitespace-pre-wrap break-words rounded-lg border bg-muted/30 p-4 text-sm text-foreground">
                   {selected.text}
                 </p>
@@ -305,38 +319,28 @@ function ReviewPage() {
 
               <div className="grid gap-3 sm:grid-cols-2">
                 <div className="rounded-lg border p-4">
-                  <p className="text-xs text-muted-foreground">
-                    Classification du modèle
-                  </p>
+                  <p className="text-xs text-muted-foreground">Classification du modèle</p>
                   <p className="mt-1 font-semibold text-foreground">
-                    {selected.label === 1
-                      ? "Contenu haineux"
-                      : "Contenu non haineux"}
+                    {selected.label === 1 ? "Contenu haineux" : "Contenu non haineux"}
                   </p>
                 </div>
 
                 <div className="rounded-lg border p-4">
-                  <p className="text-xs text-muted-foreground">
-                    Probabilité prédite
-                  </p>
+                  <p className="text-xs text-muted-foreground">Probabilité prédite</p>
                   <p className="mt-1 text-xl font-semibold tabular-nums text-foreground">
                     {formatPercent(selected.probability)}
                   </p>
                 </div>
 
                 <div className="rounded-lg border p-4">
-                  <p className="text-xs text-muted-foreground">
-                    Seuil de décision
-                  </p>
+                  <p className="text-xs text-muted-foreground">Seuil de décision</p>
                   <p className="mt-1 font-semibold text-foreground">
                     {formatPercent(selected.threshold)}
                   </p>
                 </div>
 
                 <div className="rounded-lg border p-4">
-                  <p className="text-xs text-muted-foreground">
-                    Statut de révision
-                  </p>
+                  <p className="text-xs text-muted-foreground">Statut de révision</p>
                   <p className="mt-1 font-semibold text-foreground">
                     {getStatusLabel(selected.status)}
                   </p>
@@ -348,9 +352,7 @@ function ReviewPage() {
                   <ImageIcon className="size-4" />
                   Informations du modèle
                 </div>
-                <p className="mt-2 text-xs text-muted-foreground">
-                  Modèle : {selected.model_name}
-                </p>
+                <p className="mt-2 text-xs text-muted-foreground">Modèle : {selected.model_name}</p>
                 <p className="mt-1 text-xs text-muted-foreground">
                   Version : {selected.model_version}
                 </p>
@@ -361,9 +363,7 @@ function ReviewPage() {
 
               {selected.review_note && (
                 <div className="rounded-lg border p-4">
-                  <p className="text-sm font-semibold text-foreground">
-                    Note de révision
-                  </p>
+                  <p className="text-sm font-semibold text-foreground">Note de révision</p>
                   <p className="mt-1 whitespace-pre-wrap text-sm text-muted-foreground">
                     {selected.review_note}
                   </p>
@@ -371,9 +371,47 @@ function ReviewPage() {
               )}
 
               <div className="border-t pt-4">
-                <p className="mb-3 text-sm font-semibold text-foreground">
-                  Décision du modérateur
+                <p className="mb-2 text-sm font-semibold text-foreground">
+                  Annotation de reference
                 </p>
+                <p className="mb-3 text-xs text-muted-foreground">
+                  Indiquez la veritable classe du contenu pour evaluer les performances du modele.
+                </p>
+
+                <p className="mb-3 text-sm">
+                  Etiquette actuelle :{" "}
+                  <span className="font-semibold">
+                    {selected.ground_truth === null
+                      ? "Non annote"
+                      : selected.ground_truth === 1
+                        ? "Haineux"
+                        : "Non haineux"}
+                  </span>
+                </p>
+
+                <div className="flex flex-wrap gap-2">
+                  <Button
+                    variant={selected.ground_truth === 0 ? "default" : "outline"}
+                    disabled={groundTruthMutation.isPending}
+                    onClick={() => handleGroundTruth(0)}
+                  >
+                    <Check />
+                    Non haineux (0)
+                  </Button>
+
+                  <Button
+                    variant={selected.ground_truth === 1 ? "default" : "outline"}
+                    disabled={groundTruthMutation.isPending}
+                    onClick={() => handleGroundTruth(1)}
+                  >
+                    <X />
+                    Haineux (1)
+                  </Button>
+                </div>
+              </div>
+
+              <div className="border-t pt-4">
+                <p className="mb-3 text-sm font-semibold text-foreground">Décision du modérateur</p>
 
                 {!canModerate && (
                   <p className="mb-3 text-xs text-muted-foreground">
@@ -402,9 +440,7 @@ function ReviewPage() {
                   <Button
                     variant="outline"
                     disabled={!canModerate || reviewMutation.isPending}
-                    onClick={() =>
-                      handleAction("verification_requested")
-                    }
+                    onClick={() => handleAction("verification_requested")}
                   >
                     <HelpCircle />
                     Demander une vérification

@@ -1,0 +1,63 @@
+{
+  "created_at": "2026-12-20T17:52:04.466581+00:00",
+  "dataset": "validation",
+  "n_samples": 900,
+  "threshold": 0.28,
+  "device": "cpu",
+  "protocol": {
+    "same_sample_ids": true,
+    "same_labels": true,
+    "test_set_used": false
+  },
+  "champion": {
+    "name": "champion",
+    "checkpoint": "models\\fusion_retenue_seed2.pt",
+    "checkpoint_sha256": "f7618f2e0b20f39856c83b10a724f4fc40e7062f418f8cb717d28d83b082ac8e",
+    "run_id": "66f501c6277d4fa99ec8b47d46ba19ee",
+    "seed": 2,
+    "checkpoint_epoch": 5,
+    "checkpoint_val_auroc": 0.8059941520467836,
+    "n_samples": 900,
+    "sample_ids_sha256": "79251c780560f1ccdf3ff82cb3755446598697fb6dd524e65469e6784f5669a1",
+    "metrics": {
+      "auroc": 0.8059941520467836,
+      "average_precision": 0.710517819700099,
+      "f1": 0.6715151515151515,
+      "accuracy": 0.6988888888888889
+    }
+  },
+  "challenger": {
+    "name": "challenger",
+    "checkpoint": "models\\challengers\\fusion_retenue_seed4.pt",
+    "checkpoint_sha256": "dda0843e08ee5bb0b57b9c0ee57a5a1dc8edd7a6e8a59aa22932af78f49c2a76",
+    "run_id": "a4f693bdbe2c4f45943088f8957819de",
+    "seed": 4,
+    "checkpoint_epoch": 3,
+    "checkpoint_val_auroc": 0.7964673046251993,
+    "n_samples": 900,
+    "sample_ids_sha256": "79251c780560f1ccdf3ff82cb3755446598697fb6dd524e65469e6784f5669a1",
+    "metrics": {
+      "auroc": 0.7964673046251993,
+      "average_precision": 0.69498416180132,
+      "f1": 0.6203423967774421,
+      "accuracy": 0.5811111111111111
+    }
+  },
+  "deltas_challenger_minus_champion": {
+    "auroc": -0.009526847421584272,
+    "average_precision": -0.015533657898778919,
+    "f1": -0.051172754737709436,
+    "accuracy": -0.11777777777777776
+  },
+  "acceptance_rule": {
+    "auroc_delta_min": 0.0,
+    "f1_delta_min": 0.0,
+    "conditions": [
+      "Challenger AUROC >= Champion AUROC",
+      "Challenger F1 >= Champion F1"
+    ]
+  },
+  "decision": "REJECTED",
+  "promotion_performed": false,
+  "decision_reason": "Le Challenger présente une régression en AUROC ou en F1."
+}
