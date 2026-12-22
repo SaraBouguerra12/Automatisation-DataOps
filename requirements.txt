@@ -21,3 +21,10 @@ httpx==0.29.0
 # Monitoring API
 prometheus-client==0.27.0
 psutil==7.2.2
+
+# API FastAPI et dependances MLflow
+fastapi==0.162.2
+uvicorn==0.54.0
+python-multipart==0.0.33
+transformers==5.22.2
+mlflow==3.18.0
