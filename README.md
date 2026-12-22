@@ -423,15 +423,22 @@ Il assure :
 | Méthode | Endpoint | Description |
 |---|---|---|
 | GET | `/health` | État de l'API et du modèle |
+| GET | `/model-info` | Informations sur le modèle chargé |
 | POST | `/predict` | Analyse multimodale d'une publication |
 | GET | `/dashboard/stats` | Statistiques du tableau de bord |
 | GET | `/reviews` | Liste des éléments à réviser |
 | GET | `/reviews/{analysis_id}` | Détail d'une analyse |
 | PATCH | `/reviews/{analysis_id}` | Mise à jour d'une décision humaine |
+| PUT | `/reviews/{analysis_id}/ground-truth` | Enregistrement de la classe réelle annotée |
 | GET | `/history` | Historique des analyses |
 | GET | `/uploads/{filename}` | Accès aux images stockées |
 | GET | `/mlflow/experiments` | Informations sur les expériences MLflow |
 | GET | `/data/quality` | Indicateurs de qualité des données |
+| GET | `/monitoring/drift` | Surveillance des changements de distribution |
+| GET | `/monitoring/performance` | Évaluation sur les analyses annotées |
+| GET | `/metrics` | Métriques techniques au format Prometheus |
+
+**Remarque :** `/metrics` est accessible via l'API, mais n'apparaît pas dans la documentation OpenAPI.
 
 ## Vérification de l'API
 
@@ -501,6 +508,13 @@ Elle permet d'interagir avec le modèle, de consulter les analyses, de suivre le
 - Validation ou rejet d'une décision.
 - Demande de vérification complémentaire.
 - Conservation de l'historique des décisions.
+- Annotation indépendante de la classe réelle :
+  - `0` : non haineux.
+  - `1` : haineux.
+- Enregistrement et consultation de la classe réelle annotée.
+- Utilisation des annotations pour évaluer les performances du modèle.
+
+**Important :** la classe réelle (`ground_truth`) est indépendante de la décision de modération. Elle permet de comparer les prédictions du modèle aux annotations humaines sans modifier le statut de révision de l'analyse.
 
 ### 4. Expériences ML
 
@@ -606,6 +620,52 @@ cd moderation-studio
 
 npm ci
 ```
+### Déploiement avec Docker Compose
+
+Le backend peut également être exécuté dans un conteneur Docker à l'aide de Docker Compose.
+
+**Prérequis :**
+- Docker Desktop installé et démarré.
+- Docker Compose disponible.
+- Ressources du modèle et cache Hugging Face disponibles.
+
+**Construire et démarrer le conteneur :**
+
+```powershell
+docker compose up --build -d
+```
+
+**Vérifier l'état du conteneur :**
+
+```powershell
+docker compose ps
+```
+
+**Consulter les logs :**
+
+```powershell
+docker compose logs -f moderation-api
+```
+
+L'API est accessible sur :
+
+`http://127.0.0.1:8004`
+
+Documentation interactive :
+
+`http://127.0.0.1:8004/docs`
+
+**Arrêter le service :**
+
+```powershell
+docker compose down
+```
+
+La configuration utilise le modèle enregistré dans MLflow sous le nom `moderation-fusion-retenue`, avec l'alias `champion`.
+
+Des volumes assurent la persistance de la base SQLite, des artefacts MLflow et du cache Hugging Face.
+
+**Note :** le chemin local du cache Hugging Face défini dans `docker-compose.yml` doit être adapté à la machine utilisée.
 
 Configurer l'URL du backend dans la variable d'environnement `VITE_API_BASE_URL` si nécessaire.
 
@@ -670,6 +730,51 @@ npx tsc --noEmit
 ```powershell
 npm test
 ```
+### Vérification du monitoring
+
+Les endpoints de monitoring permettent de contrôler les changements de distribution et les performances calculées à partir des annotations humaines.
+
+```powershell
+# Détection du drift
+Invoke-RestMethod "http://127.0.0.1:8004/monitoring/drift"
+
+# Évaluation sur les annotations humaines
+Invoke-RestMethod "http://127.0.0.1:8004/monitoring/performance"
+
+# Métriques Prometheus
+Invoke-RestMethod "http://127.0.0.1:8004/metrics"
+```
+
+Le monitoring du drift repose notamment sur :
+
+- Le Population Stability Index (PSI) des probabilités prédites.
+- Le taux d'images manquantes.
+- Le taux de textes manquants.
+- Le taux de prédictions de contenus haineux.
+
+Une fenêtre d'au moins 30 observations est nécessaire pour effectuer l'analyse.
+
+Les métriques de performance (accuracy, precision, recall et F1-score) sont calculées uniquement à partir des analyses annotées avec une classe réelle (`ground_truth`).
+
+Leur interprétation dépend du nombre et de la représentativité des annotations disponibles.
+
+### Vérification du déploiement Docker
+
+```powershell
+# État du service
+docker compose ps
+
+# Vérification de l'API
+Invoke-RestMethod "http://127.0.0.1:8004/health"
+
+# Informations sur le modèle
+Invoke-RestMethod "http://127.0.0.1:8004/model-info"
+
+# Consultation des logs
+docker compose logs --tail 100 moderation-api
+```
+
+Ces vérifications permettent de contrôler le démarrage du conteneur, la disponibilité de l'API et le chargement du modèle.
 
 Les rapports et résultats de validation sont conservés dans le répertoire `reports/`.
 
@@ -705,10 +810,76 @@ Les principaux livrables du projet comprennent :
 | Validation du modèle retenu | `reports/validation_fusion_retenue_seed2.json` |
 | API de modération | `backend_api/` |
 | Interface web | `moderation-studio/` |
+| Détection du drift | `backend_api/drift.py` |
+| Évaluation sur annotations humaines | `backend_api/storage.py`, `backend_api/performance.py` |
+| Monitoring et métriques techniques | `backend_api/monitoring.py` |
+| Configuration Docker | `Dockerfile`, `docker-compose.yml` |
+| Rapports de monitoring | `reports/monitoring/` |
 
 ---
+# 9. 📡 Monitoring, évaluation et déploiement (Task 6)
 
-## 🔮 Perspectives d'amélioration
+Cette étape étend la plateforme de modération avec des mécanismes de surveillance, d'évaluation humaine et de déploiement conteneurisé.
+
+## 9.1 Surveillance du drift
+
+Un système de détection du drift permet de surveiller les changements dans les données traitées par le modèle.
+
+Les indicateurs suivis sont :
+
+- Le Population Stability Index (PSI) des probabilités prédites.
+- Le taux d'images manquantes.
+- Le taux de textes manquants.
+- Le taux de prédictions de contenus haineux.
+
+L'analyse utilise une baseline de référence et une fenêtre récente d'observations. Les seuils permettent de signaler les situations normales, préoccupantes ou critiques.
+
+Une fenêtre d'au moins 30 observations est nécessaire pour effectuer l'analyse.
+
+Une alerte de drift indique un changement de distribution et ne constitue pas, à elle seule, une preuve de dégradation des performances du modèle.
+
+## 9.2 Évaluation à partir des annotations humaines
+
+La plateforme permet d'associer une classe réelle à chaque analyse :
+
+- `0` : non haineux.
+- `1` : haineux.
+
+Ces annotations sont indépendantes des décisions de modération et servent à comparer les prédictions aux classes réelles.
+
+Les indicateurs calculés sont :
+
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- Matrice de confusion (TN, FP, FN, TP).
+- Taux de couverture des annotations.
+
+Les résultats dépendent du nombre et de la représentativité des données annotées. Une couverture faible ne permet pas de tirer des conclusions fiables sur les performances globales du modèle.
+
+## 9.3 Déploiement avec Docker
+
+Le backend FastAPI peut être exécuté dans un conteneur Docker construit à partir du `Dockerfile` et orchestré avec Docker Compose.
+
+La configuration comprend :
+
+- Une image Docker dédiée à l'API.
+- Un environnement Python 3.11.
+- Une API exécutée sur le port interne `8000`, exposé sur le port `8004` de l'hôte.
+- Le chargement du modèle enregistré dans MLflow sous l'alias `champion`.
+- La persistance de la base SQLite et des artefacts MLflow par volumes.
+- Un healthcheck pour vérifier la disponibilité de l'API.
+- Une exécution du service avec un utilisateur non privilégié.
+
+## 9.4 Observabilité
+
+L'API expose des métriques techniques au format Prometheus via `/metrics`, en complément des endpoints de monitoring du drift et des performances.
+
+Cette architecture constitue une base pour suivre l'activité de la plateforme et faciliter son évolution vers un environnement de production.
+---
+
+# 10. 🔮 Perspectives d'amélioration
 
 Plusieurs évolutions peuvent être envisagées :
 
@@ -723,7 +894,7 @@ Plusieurs évolutions peuvent être envisagées :
 
 ---
 
-## 👩‍💻 Équipe projet
+# 11. 👩‍💻 Équipe projet
 
 Projet réalisé dans le cadre du cycle ingénieur AI & Data Science à l'Université SESAME.
 
