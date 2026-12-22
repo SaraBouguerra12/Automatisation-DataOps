@@ -137,12 +137,18 @@ flowchart TD
 ```text
 Automatisation-DataOps/
 │
+├── .github/
+│   └── workflows/
+│
 ├── backend_api/
 │   ├── main.py
 │   ├── storage.py
 │   ├── review_routes.py
 │   ├── mlflow_routes.py
-│   └── data_routes.py
+│   ├── data_routes.py
+│   ├── drift.py                  # Task 6 : détection du drift
+│   ├── performance.py            # Task 6 : évaluation des performances
+│   └── monitoring.py             # Task 6 : métriques Prometheus
 │
 ├── moderation-studio/
 │   ├── public/
@@ -153,7 +159,9 @@ Automatisation-DataOps/
 │   │   ├── hooks/
 │   │   ├── lib/
 │   │   ├── routes/
+│   │   │   └── revision.tsx      # Task 6 : annotation de la classe réelle
 │   │   ├── services/
+│   │   │   └── reviewService.ts  # Task 6 : gestion du ground_truth
 │   │   └── test/
 │   ├── package.json
 │   └── vite.config.ts
@@ -173,7 +181,9 @@ Automatisation-DataOps/
 ├── reports/
 │   ├── results_table.md
 │   ├── metrics.json
-│   └── validation_fusion_retenue_seed2.json
+│   ├── validation_fusion_retenue_seed2.json
+│   └── monitoring/
+│       └── dev_balanced_sample.json
 │
 ├── scripts/
 │   ├── evaluate_validation.py
@@ -187,10 +197,17 @@ Automatisation-DataOps/
 │
 ├── tests/
 │
+├── Dockerfile                    # Task 6 : image Docker de l'API
+├── .dockerignore                 # Task 6 : fichiers exclus du build
+├── docker-compose.yml            # Task 6 : orchestration du conteneur
 ├── dvc.yaml
 ├── requirements.txt
+├── requirements-api.txt          # Dépendances de l'API
 ├── requirements-fusion.txt
+├── Makefile
+├── pytest.ini
 ├── .gitignore
+├── .dvcignore
 └── README.md
 ```
 
