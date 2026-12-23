@@ -1,0 +1,32 @@
+﻿services:
+  moderation-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: moderation-api:task6-compose
+    container_name: moderation-api-task6-compose
+    ports:
+      - "8004:8000"
+    environment:
+      MLFLOW_TRACKING_URI: sqlite:////app/mlflow-docker.db
+      MLFLOW_REGISTRY_URI: sqlite:////app/mlflow-docker.db
+      MLFLOW_MODEL_NAME: moderation-fusion-retenue
+      MLFLOW_MODEL_ALIAS: champion
+      MODEL_INFERENCE_FORMAT: checkpoint
+      HF_HOME: /home/app/.cache/huggingface
+    volumes:
+      - ./mlflow-docker.db:/app/mlflow-docker.db
+      - ./mlartifacts-docker:/app/mlartifacts-docker
+      - ./backend_api/persistent/moderation.db:/app/backend_api/moderation.db
+      - C:/Users/PC/.cache/huggingface:/home/app/.cache/huggingface:ro
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
